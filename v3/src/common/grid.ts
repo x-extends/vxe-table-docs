@@ -547,6 +547,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.aside.menu.tableExpandMode', routerLink: { name: 'ComponentGridExpandMode' } },
         // 展保持全部展开状态开模式
         { i18nKey: 'app.aside.menu.tableKeepAllExpandedMode', routerLink: { name: 'ComponentGridExpandKeepAll' } },
+        // 懒加载
+        { i18nKey: 'app.aside.menu.tableExpandLazy', routerLink: { name: 'ComponentGridExpandLazy' } },
         // 实现弹窗选择到子表格
         { i18nKey: 'app.aside.menu.tableModalSelectToChildTable', routerLink: { name: 'ComponentGridExpandSelectModalTable' } },
         // 实现联动复选框

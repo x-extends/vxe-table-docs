@@ -1040,6 +1040,7 @@ export const gridRouteConfig: RouteRecordConfig = {
           component: () => import('@/views/grid/expand/mode/CodeExample.vue')
         },
         { path: 'keepAll', name: 'ComponentGridExpandKeepAll', component: () => import('@/views/grid/expand/keepAll/CodeExample.vue') },
+        { path: 'lazy', name: 'ComponentGridExpandLazy', component: () => import('@/views/grid/expand/lazy/CodeExample.vue') },
         {
           path: 'selectModalTable',
           name: 'ComponentGridExpandSelectModalTable',
