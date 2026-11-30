@@ -1,6 +1,10 @@
 <template>
   <div>
     <vxe-button status="success" @click="resultEvent">获取数据</vxe-button>
+    <vxe-tip status="primary" title="操作说明" icon="vxe-icon-question-circle-fill">
+      <div>拖拽排序：鼠标拖拽可以将数据拖拽移动到任意节点中</div>
+      <div>拖拽到子级：鼠标拖拽的同时按住 Ctrl 键或 Command 键移动到子级</div>
+    </vxe-tip>
     <vxe-grid ref="gridRef" v-bind="gridOptions"></vxe-grid>
   </div>
 </template>
