@@ -70,7 +70,7 @@
   },
   "devDependencies": {
     "archiver": "~8.0.0",
-    "concurrently": "^10.0.6",
+    "concurrently": "^10.0.7",
     "del": "~6.0.0",
     "uglify-js": "3.19.3",
     "xe-utils": "^4.3.0"
