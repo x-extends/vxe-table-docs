@@ -21,7 +21,9 @@
 
               emptyCell: '　',
               table: {
+                fit: true,
                 showHeader: true,
+                animat: true,
                 delayHover: 250,
                 autoResize: true,
                 // minHeight: null,
@@ -123,10 +125,12 @@
                 },
                 customConfig: {
                   // enabled: false,
+                  storeDriver: 'localStorage',
                   allowVisible: true,
                   allowResizable: true,
                   allowFixed: true,
                   allowSort: true,
+                  allowAlign: true,
                   showSortDragButton: true,
                   showFooter: true,
                   placement: 'top-right',
@@ -135,9 +139,11 @@
                     visible: true,
                     resizable: true,
                     sort: true,
-                    fixed: true
-                    // rowGroup: false,
-                    // aggFunc: false
+                    fixed: true,
+                    align: true,
+                    headerAlign: true,
+                    footerAlign: true,
+                    aggFunc: true
                   },
                   // autoAggGroupValues: false,
                   //  checkMethod () {},
@@ -173,18 +179,18 @@
                   destroyOnClose: true,
                   multiple: true,
                   showIcon: true,
-                  maxHeight: 280
+                  maxHeight: 320
                 },
                 floatingFilterConfig: {
                   // enabled: false
                 },
                 aggregateConfig: {
                   padding: true,
+                  placement: 'left',
                   rowField: 'id',
                   parentField: '_X_ROW_PARENT_KEY',
                   childrenField: '_X_ROW_CHILDREN',
                   mapChildrenField: '_X_ROW_CHILD_LIST',
-                  indent: 20,
                   showIcon: true,
                   maxGroupSize: 4,
                   showAggFuncTitle: true
@@ -196,8 +202,9 @@
                   childrenField: 'children',
                   hasChildField: 'hasChild',
                   mapChildrenField: '_X_ROW_CHILD',
-                  indent: 20,
+                  // indent: 20,
                   showIcon: true,
+                  // lineType: 'dashed',
                   showRootLine: true
                 },
                 expandConfig: {
@@ -207,9 +214,11 @@
                 },
                 editConfig: {
                   // mode: 'cell',
+                  // cache: true,
                   showIcon: true,
                   showAsterisk: true,
-                  autoFocus: true
+                  autoFocus: true,
+                  isReuseKeep: true
                 },
                 importConfig: {
                   _typeMaps: {
@@ -227,8 +236,7 @@
                     txt: 1
                   }
                 },
-                printConfig: {
-                },
+                printConfig: {},
                 mouseConfig: {
                   extension: true
                 },
@@ -238,6 +246,7 @@
                 },
                 areaConfig: {
                   autoClear: true,
+                  overlapMode: 'stack',
                   selectCellByHeader: true,
                   selectCellByBody: true,
                   extendDirection: {
@@ -270,16 +279,14 @@
                   oSize: 0
                 },
                 scrollbarConfig: {
-                  // width: 14,
-                  // height: 14,
-                  x: {
-                    // position: 'bottom',
-                    visible: true
-                  },
-                  y: {
-                    // position: 'right',
-                    visible: true
-                  }
+                  // xConfig: {
+                  //   // position: 'bottom',
+                  //   // visible: true
+                  // },
+                  // yConfig: {
+                  //   // position: 'right',
+                  //   // visible: true
+                  // }
                 },
                 undoRedoHistoryConfig: {
                   stackSize: 50
