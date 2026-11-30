@@ -7,5 +7,13 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="grid/scrollbar/useScrollbar/position/Demo2">
+      <template #tip>
+        <vxe-tip status="primary">
+          表尾数据
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>

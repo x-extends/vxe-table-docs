@@ -22,6 +22,7 @@ interface RowVO {
 const gridOptions = reactive<VxeWithRequired<VxeGridProps<RowVO>, 'scrollbarConfig'>>({
   border: true,
   height: 300,
+  showFooter: true,
   useScrollbar: true,
   scrollbarConfig: {
     autoHide: true
@@ -44,6 +45,9 @@ const gridOptions = reactive<VxeWithRequired<VxeGridProps<RowVO>, 'scrollbarConf
     { id: 10008, name: 'Test8', role: 'PM', sex: 'Women', age: 32, address: 'Shanghai' },
     { id: 10009, name: 'Test9', role: 'Develop', sex: 'Women', age: 44, address: 'Shanghai' },
     { id: 10010, name: 'Test10', role: 'Develop', sex: 'Man', age: 39, address: 'Shanghai' }
+  ],
+  footerData: [
+    { seq: '合计', name: '222', age: '555', attr2: '555', role: '111' }
   ]
 })
 </script>
