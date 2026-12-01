@@ -47,8 +47,8 @@ export default Vue.extend({
           ]
         },
         {
-          field: 'g1',
-          title: '分组1',
+          field: 'g2',
+          title: '分组2',
           slots: {
             header: 'g2_header'
           },
