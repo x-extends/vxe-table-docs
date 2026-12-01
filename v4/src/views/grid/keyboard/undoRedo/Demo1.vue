@@ -53,6 +53,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     showStatus: true
   },
   columns: [
+    { type: 'checkbox', width: 60 },
     { type: 'seq', width: 70 },
     { field: 'name', title: 'Name', editRender: { name: 'VxeInput' } },
     { field: 'sex', title: 'Sex', editRender: { name: 'VxeInput' } },

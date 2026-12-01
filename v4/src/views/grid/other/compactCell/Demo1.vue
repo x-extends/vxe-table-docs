@@ -24,8 +24,11 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   height: 500,
   size: 'mini',
   cellConfig: {
-    // padding: false,
-    height: 30
+    height: 30,
+    padding: {
+      top: false,
+      bottom: false
+    }
   },
   editConfig: {
     trigger: 'click',
