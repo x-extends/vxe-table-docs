@@ -6,5 +6,21 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="grid/rowDrag/template/tip/Demo2">
+      <template #tip>
+        <vxe-tip status="primary">
+          自定义 <ApiLink name="grid" prop="row-drag-config" />.<ApiLink name="grid" prop="slots" />.<ApiLink name="grid" prop="tip" /> 插槽模板
+        </vxe-tip>
+      </template>
+    </CodeLight>
+
+    <CodeLight path="grid/rowDrag/template/tip/Demo3">
+      <template #tip>
+        <vxe-tip status="primary">
+          自定义 <ApiLink name="grid" prop="row-drag-config" />.<ApiLink name="grid" prop="slots" />.<ApiLink name="grid" prop="tip" /> JSX 插槽模板
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>

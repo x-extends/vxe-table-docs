@@ -1,8 +1,11 @@
 <template>
   <div>
     <vxe-grid v-bind="gridOptions">
-      <template #dragColTip="{ column }">
-        <div>正在移动列：<span style="color: red">{{ column.title }} / {{ column.field }}</span></div>
+      <template #column-drag-tip="{ column }">
+        <div class="my-table-col-drag-tip">
+          <div class="my-table-col-drag-text">移动列：{{ column.title }}</div>
+          <div class="my-table-col-drag-hint">（按 Ctrl / Command 键移动到子列）</div>
+        </div>
       </template>
     </vxe-grid>
   </div>
@@ -14,11 +17,11 @@ import type { VxeGridProps } from 'vxe-table'
 
 interface RowVO {
   id: number
+  parentId: number | null
   name: string
-  role: string
-  sex: string
-  age: number
-  address: string
+  type: string
+  size: number
+  date: string
 }
 
 export default Vue.extend({
@@ -31,23 +34,49 @@ export default Vue.extend({
       columnConfig: {
         drag: true
       },
+      treeConfig: {
+        transform: true,
+        rowField: 'id',
+        parentField: 'parentId'
+      },
       columnDragConfig: {
-        slots: {
-          tip: 'dragColTip'
-        }
+        isCrossDrag: true,
+        isSelfToChildDrag: true,
+        isToChildDrag: true
       },
       columns: [
-        { field: 'name', title: 'Name' },
-        { field: 'role', title: 'Role' },
-        { field: 'sex', title: 'Sex' },
-        { field: 'age', title: 'Age' },
-        { field: 'address', title: 'Address' }
+        { field: 'seq', type: 'seq', width: 90 },
+        { field: 'name', title: 'Name', minWidth: 300, treeNode: true },
+        {
+          title: '分组1',
+          field: 'group1',
+          children: [
+            { field: 'size', title: 'Size' },
+            { field: 'type', title: 'Type' }
+          ]
+        },
+        { field: 'attr1', title: 'Attr1' },
+        { field: 'date', title: 'Date' }
       ],
       data: [
-        { id: 10001, name: 'Test1', role: 'Develop', sex: 'Man', age: 28, address: 'test abc' },
-        { id: 10002, name: 'Test2', role: 'Test', sex: 'Women', age: 22, address: 'Guangzhou' },
-        { id: 10003, name: 'Test3', role: 'PM', sex: 'Man', age: 32, address: 'Shanghai' },
-        { id: 10004, name: 'Test4', role: 'Designer', sex: 'Women', age: 24, address: 'Shanghai' }
+        { id: 10000, parentId: null, name: 'Test1', type: 'mp3', size: 1024, date: '2020-08-01' },
+        { id: 10050, parentId: null, name: 'Test2', type: 'mp4', size: 0, date: '2021-04-01' },
+        { id: 24300, parentId: 10050, name: 'Test3', type: 'avi', size: 1024, date: '2020-03-01' },
+        { id: 20045, parentId: 24300, name: 'Test4', type: 'html', size: 600, date: '2021-04-01' },
+        { id: 10053, parentId: 24300, name: 'Test5', type: 'avi', size: 0, date: '2021-04-01' },
+        { id: 24330, parentId: 10053, name: 'Test6', type: 'txt', size: 25, date: '2021-10-01' },
+        { id: 21011, parentId: 10053, name: 'Test7', type: 'pdf', size: 512, date: '2020-01-01' },
+        { id: 22200, parentId: 10053, name: 'Test8', type: 'js', size: 1024, date: '2021-06-01' },
+        { id: 23666, parentId: null, name: 'Test9', type: 'xlsx', size: 2048, date: '2020-11-01' },
+        { id: 23677, parentId: 23666, name: 'Test10', type: 'js', size: 1024, date: '2021-06-01' },
+        { id: 23671, parentId: 23677, name: 'Test11', type: 'js', size: 1024, date: '2021-06-01' },
+        { id: 23672, parentId: 23677, name: 'Test12', type: 'js', size: 1024, date: '2021-06-01' },
+        { id: 23688, parentId: 23666, name: 'Test13', type: 'js', size: 1024, date: '2021-06-01' },
+        { id: 23681, parentId: 23688, name: 'Test14', type: 'js', size: 1024, date: '2021-06-01' },
+        { id: 23682, parentId: 23688, name: 'Test15', type: 'js', size: 1024, date: '2021-06-01' },
+        { id: 24555, parentId: null, name: 'Test16', type: 'avi', size: 224, date: '2020-10-01' },
+        { id: 24566, parentId: 24555, name: 'Test17', type: 'js', size: 1024, date: '2021-06-01' },
+        { id: 24577, parentId: 24555, name: 'Test18', type: 'js', size: 1024, date: '2021-06-01' }
       ]
     }
 
@@ -57,3 +86,16 @@ export default Vue.extend({
   }
 })
 </script>
+
+<style lang="scss" scoped>
+.my-table-col-drag-tip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.my-table-col-drag-hint {
+  color: red;
+  font-size: 12px;
+  padding-left: 16px;
+}
+</style>

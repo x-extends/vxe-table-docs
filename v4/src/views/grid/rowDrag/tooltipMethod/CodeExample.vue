@@ -7,5 +7,13 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="grid/rowDrag/tooltipMethod/Demo2">
+      <template #tip>
+        <vxe-tip status="primary">
+          自定义 <ApiLink name="grid" prop="row-drag-tip" /> 插槽模板
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>
