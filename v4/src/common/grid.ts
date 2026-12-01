@@ -597,6 +597,8 @@ export const gridNavConfig: NavVO = {
             { i18nKey: 'app.aside.menu.tableFullFilter', routerLink: { name: 'ComponentGridFilterFloatingFull' } },
             // 分组表头
             { i18nKey: 'app.aside.menu.tableGroupHeader', routerLink: { name: 'ComponentGridFilterFloatingGroup' } },
+            // 自定义样式
+            { i18nKey: 'app.aside.menu.tableFloatingClassName', routerLink: { name: 'ComponentGridFilterFloatingClassName' } },
             // 自定义插槽模板
             { i18nKey: 'app.aside.menu.tableCustomSlotTemplate', routerLink: { name: 'ComponentGridFilterFloatingTemplate' } }
           ]
