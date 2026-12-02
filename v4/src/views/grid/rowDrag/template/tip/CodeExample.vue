@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="grid/rowDrag/template/tip/Demo1">
+    <CodeLight path="grid/rowDrag/template/tip/Demo1" preview-path="/resource/docsImg/table_row_drag_template_tip.gif">
       <template #tip>
         <vxe-tip status="primary" title="自定义拖拽提示插槽">
         </vxe-tip>
