@@ -12,7 +12,7 @@ export default new Vuex.Store({
     packName: process.env.VUE_APP_PACKAGE_NAME,
     pluginDocsUrl: `${process.env.VUE_APP_SITE_BASE_URL}pluginDocs/table/`,
     pluginApiUrl: `${process.env.VUE_APP_SITE_BASE_URL}plugins/`,
-    resBaseUrl: process.env.VUE_APP_RES_URL,
+    resBaseUrl: process.env.VUE_APP_SITE_BASE_URL,
     siteBaseUrl: process.env.VUE_APP_SITE_BASE_URL,
     apiBaseUrl: process.env.VUE_APP_SERVEICE_API_URL,
     pubApiBaseUrl: process.env.VUE_APP_PUBLIC_API_URL,
