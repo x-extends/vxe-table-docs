@@ -340,6 +340,7 @@ export const gridRouteConfig: RouteRecordConfig = {
             { path: 'position', name: 'ComponentGridFilterFloatingPosition', component: () => import('@/views/grid/filter/floating/position/CodeExample.vue') },
             { path: 'full', name: 'ComponentGridFilterFloatingFull', component: () => import('@/views/grid/filter/floating/full/CodeExample.vue') },
             { path: 'group', name: 'ComponentGridFilterFloatingGroup', component: () => import('@/views/grid/filter/floating/group/CodeExample.vue') },
+            { path: 'remote', name: 'ComponentGridFilterFloatingRemote', component: () => import('@/views/grid/filter/floating/remote/CodeExample.vue') },
             { path: 'className', name: 'ComponentGridFilterFloatingClassName', component: () => import('@/views/grid/filter/floating/className/CodeExample.vue') },
             { path: 'template', name: 'ComponentGridFilterFloatingTemplate', component: () => import('@/views/grid/filter/floating/template/CodeExample.vue') }
           ]
