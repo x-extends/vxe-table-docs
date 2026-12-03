@@ -344,6 +344,8 @@ export const gridRouteConfig: RouteRecordConfig = {
             { path: 'template', name: 'ComponentGridFilterFloatingTemplate', component: () => import('@/views/grid/filter/floating/template/CodeExample.vue') }
           ]
         },
+        { path: 'transfer', name: 'ComponentGridFilterTransfer', component: () => import('@/views/grid/filter/transfer/CodeExample.vue') },
+        { path: 'maxHeight', name: 'ComponentGridFilterMaxHeight', component: () => import('@/views/grid/filter/maxHeight/CodeExample.vue') },
         {
           path: 'template',
           children: [

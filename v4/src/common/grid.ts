@@ -603,6 +603,10 @@ export const gridNavConfig: NavVO = {
             { i18nKey: 'app.aside.menu.tableCustomSlotTemplate', routerLink: { name: 'ComponentGridFilterFloatingTemplate' } }
           ]
         },
+        // 挂载到 body 中
+        { i18nKey: 'app.aside.menu.tableFilterTransfer', routerLink: { name: 'ComponentGridFilterTransfer' } },
+        // 最大高度
+        { i18nKey: 'app.aside.menu.tableFilterMaxHeight', routerLink: { name: 'ComponentGridFilterMaxHeight' } },
         {
           // 自定义插槽模板
           i18nKey: 'app.aside.menu.tableCustomSlotTemplate',

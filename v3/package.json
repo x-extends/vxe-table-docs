@@ -27,7 +27,7 @@
     "vue-router": "^3.5.1",
     "vxe-design": "~3.0.3",
     "vxe-pc-ui": "~3.21.13",
-    "vxe-table": "~3.26.8",
+    "vxe-table": "~3.26.9",
     "xe-utils": "^4.3.0"
   },
   "devDependencies": {
