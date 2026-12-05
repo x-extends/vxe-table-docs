@@ -4,3 +4,4 @@ allowBuilds:
   "es5-ext": true
   "yorkie": true
   esbuild: true
+  ant-design-vue: false

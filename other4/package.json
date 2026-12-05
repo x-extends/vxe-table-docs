@@ -85,6 +85,8 @@
   },
   "allowScripts": {
     "@parcel/watcher": true,
-    "esbuild": true
+    "core-js": true,
+    "esbuild": true,
+    "vue-demi": true
   }
 }
