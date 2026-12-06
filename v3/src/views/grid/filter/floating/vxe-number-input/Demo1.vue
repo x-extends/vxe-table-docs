@@ -32,7 +32,7 @@ export default Vue.extend({
       },
       columns: [
         { field: 'name', title: 'Name' },
-        { field: 'sex', title: 'Sex' },
+        { field: 'role', title: 'Role' },
         { field: 'age', title: '整数', filterRender: { name: 'VxeNumberInput', props: { type: 'integer', clearable: true } } },
         { field: 'num1', title: '数值', filterRender: { name: 'VxeNumberInput', props: { clearable: true } } }
       ],

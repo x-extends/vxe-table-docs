@@ -27,7 +27,7 @@ export default Vue.extend({
       },
       columns: [
         { field: 'name', title: 'Name', filterRender: { name: 'VxeInput', props: { clearable: true } } },
-        { field: 'sex', title: 'Sex' },
+        { field: 'role', title: 'Role', filterRender: { name: 'VxeInput', props: { clearable: true } } },
         { field: 'age', title: 'Age' },
         { field: 'date', title: 'Date' }
       ],
