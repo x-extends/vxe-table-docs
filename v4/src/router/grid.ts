@@ -1656,7 +1656,8 @@ export const gridRouteConfig: RouteRecordConfig = {
           path: 'vxe-upload',
           name: 'ComponentGridCellRenderVxeUpload',
           component: () => import('@/views/grid/cellRender/vxe-upload/CodeExample.vue')
-        }
+        },
+        { path: 'allEdit', name: 'ComponentGridCellRenderAllEdit', component: () => import('@/views/grid/cellRender/allEdit/CodeExample.vue') }
       ]
     },
     {

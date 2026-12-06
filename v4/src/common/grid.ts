@@ -958,7 +958,9 @@ export const gridNavConfig: NavVO = {
         // 实现自定义渲染器
         { i18nKey: 'app.aside.menu.tableImplementCustomRenderer', routerLink: { name: 'GlobalRendererTableDefaultReApi' } },
         // 集成第三方扩展插件
-        { i18nKey: 'app.aside.menu.tableIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/grid/cell/el-switch`, linkTarget: '_blank' }
+        { i18nKey: 'app.aside.menu.tableIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/grid/cell/el-switch`, linkTarget: '_blank' },
+        // 实现全部单元格可编辑
+        { i18nKey: 'app.aside.menu.tableAllCellsEditable', routerLink: { name: 'ComponentGridCellRenderAllEdit' } }
       ]
     },
     {

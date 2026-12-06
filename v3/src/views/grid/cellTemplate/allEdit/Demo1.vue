@@ -54,7 +54,18 @@ export default Vue.extend({
         { id: 10006, name: 'Test6', nickname: '', role: 'Test', age: 39 },
         { id: 10007, name: 'Test7', nickname: '', role: 'Develop', age: 22 },
         { id: 10008, name: 'Test8', nickname: '', role: 'Develop', age: 29 },
-        { id: 10009, name: 'Test9', nickname: '', role: 'Test', age: 22 }
+        { id: 10009, name: 'Test9', nickname: '', role: 'Test', age: 22 },
+        { id: 10010, name: 'Test10', nickname: '', role: 'PM', age: 33 },
+        { id: 10011, name: 'Test11', nickname: '', role: 'Develop', age: 45 },
+        { id: 10012, name: 'Test12', nickname: '', role: 'Test', age: 27 },
+        { id: 10013, name: 'Test13', nickname: '', role: 'Develop', age: 31 },
+        { id: 10014, name: 'Test14', nickname: '', role: 'PM', age: 50 },
+        { id: 10015, name: 'Test15', nickname: '', role: 'Test', age: 24 },
+        { id: 10016, name: 'Test16', nickname: '', role: 'Develop', age: 36 },
+        { id: 10017, name: 'Test17', nickname: '', role: 'Test', age: 28 },
+        { id: 10018, name: 'Test18', nickname: '', role: 'PM', age: 42 },
+        { id: 10019, name: 'Test19', nickname: '', role: 'Develop', age: 25 },
+        { id: 10020, name: 'Test20', nickname: '', role: 'Test', age: 34 }
       ]
     }
 

@@ -587,8 +587,10 @@ export const gridNavConfig: NavVO = {
           children: [
             { title: 'VxeInput', routerLink: { name: 'ComponentGridFilterFloatingVxeInput' } },
             { title: 'VxeNumberInput', routerLink: { name: 'ComponentGridFilterFloatingVxeNumberInput' } },
-            { title: 'VxeSelect', routerLink: { name: 'ComponentGridFilterFloatingVxeSelect' } },
             { title: 'VxeDatePicker', routerLink: { name: 'ComponentGridFilterFloatingVxeDatePicker' } },
+            { title: 'VxeDateRangePicker', routerLink: { name: 'ComponentGridFilterFloatingVxeDateRangePicker' } },
+            { title: 'VxeSelect', routerLink: { name: 'ComponentGridFilterFloatingVxeSelect' } },
+            { title: 'VxeTreeSelect', routerLink: { name: 'ComponentGridFilterFloatingVxeTreeSelect' } },
             // 显示图标
             { i18nKey: 'app.aside.menu.tableShowIcon', routerLink: { name: 'ComponentGridFilterFloatingShowIcon' } },
             // 显示位置
@@ -956,7 +958,9 @@ export const gridNavConfig: NavVO = {
         // 实现自定义渲染器
         { i18nKey: 'app.aside.menu.tableImplementCustomRenderer', routerLink: { name: 'GlobalRendererTableDefaultReApi' } },
         // 集成第三方扩展插件
-        { i18nKey: 'app.aside.menu.tableIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/grid/cell/el-switch`, linkTarget: '_blank' }
+        { i18nKey: 'app.aside.menu.tableIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/grid/cell/el-switch`, linkTarget: '_blank' },
+        // 实现全部单元格可编辑
+        { i18nKey: 'app.aside.menu.tableAllCellsEditable', routerLink: { name: 'ComponentGridCellRenderAllEdit' } }
       ]
     },
     {
