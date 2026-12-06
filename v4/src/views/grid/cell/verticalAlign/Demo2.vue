@@ -26,14 +26,15 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     keyField: 'id'
   },
   mergeCells: [
-    { row: 1, col: 2, rowspan: 3, colspan: 2 }
+    { row: 1, col: 1, rowspan: 3, colspan: 2 },
+    { row: 2, col: 3, rowspan: 3, colspan: 1 }
   ],
   columns: [
     { type: 'seq' },
     { field: 'name', title: 'Name' },
-    { field: 'role', title: 'Role', verticalAlign: 'top' },
-    { field: 'sex', title: 'Sex' },
-    { field: 'address', title: 'Address', verticalAlign: 'top' }
+    { field: 'role', title: 'Role', verticalAlign: 'center' },
+    { field: 'sex', title: 'Sex', verticalAlign: 'top' },
+    { field: 'address', title: 'Address' }
   ],
   data: [
     { id: 10001, name: 'Test1', role: 'Develop', sex: 'Man', age: 28, address: 'test abc' },
