@@ -587,8 +587,10 @@ export const gridNavConfig: NavVO = {
           children: [
             { title: 'VxeInput', routerLink: { name: 'ComponentGridFilterFloatingVxeInput' } },
             { title: 'VxeNumberInput', routerLink: { name: 'ComponentGridFilterFloatingVxeNumberInput' } },
-            { title: 'VxeSelect', routerLink: { name: 'ComponentGridFilterFloatingVxeSelect' } },
             { title: 'VxeDatePicker', routerLink: { name: 'ComponentGridFilterFloatingVxeDatePicker' } },
+            { title: 'VxeDateRangePicker', routerLink: { name: 'ComponentGridFilterFloatingVxeDateRangePicker' } },
+            { title: 'VxeSelect', routerLink: { name: 'ComponentGridFilterFloatingVxeSelect' } },
+            { title: 'VxeTreeSelect', routerLink: { name: 'ComponentGridFilterFloatingVxeTreeSelect' } },
             // 显示图标
             { i18nKey: 'app.aside.menu.tableShowIcon', routerLink: { name: 'ComponentGridFilterFloatingShowIcon' } },
             // 显示位置

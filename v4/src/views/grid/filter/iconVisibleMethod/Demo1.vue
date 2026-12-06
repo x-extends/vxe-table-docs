@@ -47,7 +47,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
       filterMultiple: false,
       filters: [
         { label: 'Man', value: 'Man' },
-        { label: 'Woman', value: 'Woman' }
+        { label: 'Women', value: 'Women' }
       ]
     },
     {
@@ -62,16 +62,16 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     { field: 'address', title: 'Address' }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'Develop', sex: 'Woman', age: 28, address: 'test abc' },
+    { id: 10001, name: 'Test1', role: 'Develop', sex: 'Women', age: 28, address: 'test abc' },
     { id: 10002, name: 'Test2', role: 'Test', sex: 'Man', age: 22, address: 'Guangzhou' },
-    { id: 10003, name: 'Test3', role: 'PM', sex: 'Woman', age: 32, address: 'Shanghai' },
+    { id: 10003, name: 'Test3', role: 'PM', sex: 'Women', age: 32, address: 'Shanghai' },
     { id: 10004, name: 'Test4', role: 'Designer', sex: 'Man', age: 54, address: 'Shanghai' },
     { id: 10005, name: 'Test5', role: 'Develop', sex: 'Man', age: 44, address: 'Guangzhou' },
-    { id: 10006, name: 'Test6', role: 'Develop', sex: 'Woman', age: 24, address: 'Shanghai' },
+    { id: 10006, name: 'Test6', role: 'Develop', sex: 'Women', age: 24, address: 'Shanghai' },
     { id: 10007, name: 'Test7', role: 'Test', sex: 'Man', age: 52, address: 'test abc' },
-    { id: 10008, name: 'Test8', role: 'PM', sex: 'Woman', age: 34, address: 'Guangzhou' },
+    { id: 10008, name: 'Test8', role: 'PM', sex: 'Women', age: 34, address: 'Guangzhou' },
     { id: 10009, name: 'Test9', role: 'PM', sex: 'Man', age: 24, address: 'test abc' },
-    { id: 100010, name: 'Test10', role: 'Develop', sex: 'Woman', age: 24, address: 'Shanghai' }
+    { id: 100010, name: 'Test10', role: 'Develop', sex: 'Women', age: 24, address: 'Shanghai' }
   ]
 })
 </script>

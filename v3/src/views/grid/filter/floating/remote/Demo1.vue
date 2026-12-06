@@ -58,14 +58,14 @@ export default Vue.extend({
             },
             options: [
               { label: 'Man', value: '1' },
-              { label: 'Woman', value: '0' }
+              { label: 'Women', value: '0' }
             ]
           },
           cellRender: {
             name: 'FormatSelect',
             options: [
               { label: 'Man', value: '1' },
-              { label: 'Woman', value: '0' }
+              { label: 'Women', value: '0' }
             ]
           }
         },

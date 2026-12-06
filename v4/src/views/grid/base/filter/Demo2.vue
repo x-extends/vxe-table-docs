@@ -33,7 +33,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
           filterMultiple: false,
           filters: [
             { label: 'Man', value: 'Man' },
-            { label: 'Woman', value: 'Woman' }
+            { label: 'Women', value: 'Women' }
           ]
         },
         {
@@ -52,9 +52,9 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     { field: 'time', title: 'Time', width: 300 }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'Develop', sex: 'Woman', age: 28, address: 'test abc' },
+    { id: 10001, name: 'Test1', role: 'Develop', sex: 'Women', age: 28, address: 'test abc' },
     { id: 10002, name: 'Test2', role: 'Test', sex: 'Man', age: 22, address: 'Guangzhou' },
-    { id: 10003, name: 'Test3', role: 'PM', sex: 'Woman', age: 32, address: 'Shanghai' },
+    { id: 10003, name: 'Test3', role: 'PM', sex: 'Women', age: 32, address: 'Shanghai' },
     { id: 10004, name: 'Test4', role: 'Designer', sex: 'Man', age: 24, address: 'Shanghai' }
   ]
 })
