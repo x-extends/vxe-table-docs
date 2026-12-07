@@ -1515,6 +1515,7 @@ export const gridRouteConfig: RouteRecordConfig = {
       path: 'permission',
       component: RouteLayout,
       children: [
+        { path: 'column', name: 'ComponentGridPermissionColumn', component: () => import('@/views/grid/permission/column/CodeExample.vue') },
         { path: 'menu', name: 'ComponentGridPermissionMenu', component: () => import('@/views/grid/permission/menu/CodeExample.vue') }
       ]
     },

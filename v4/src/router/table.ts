@@ -1096,6 +1096,14 @@ export const tableRouteConfig: RouteRecordConfig = {
       ]
     },
     {
+      path: 'permission',
+      component: RouteLayout,
+      children: [
+        { path: 'column', name: 'ComponentTablePermissionColumn', component: () => import('@/views/table/permission/column/CodeExample.vue') },
+        { path: 'menu', name: 'ComponentTablePermissionMenu', component: () => import('@/views/table/permission/menu/CodeExample.vue') }
+      ]
+    },
+    {
       path: 'keyboard',
       component: RouteLayout,
       children: [

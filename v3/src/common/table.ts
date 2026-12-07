@@ -590,6 +590,16 @@ export const tableNavConfig: NavVO = {
           ]
         },
         {
+          // 权限码
+          i18nKey: 'app.aside.menu.tablePermissionCode',
+          children: [
+            // 列权限
+            { i18nKey: 'app.aside.menu.tableColumnPermissionCode', routerLink: { name: 'ComponentTablePermissionColumn' } },
+            // 右键菜单权限
+            { i18nKey: 'app.aside.menu.tableMenuPermissionCode', routerLink: { name: 'ComponentTablePermissionMenu' } }
+          ]
+        },
+        {
           // 单元格 - 渲染 - 配置式
           i18nKey: 'app.aside.menu.tableCellRenderConfig',
           children: [

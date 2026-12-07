@@ -1,0 +1,14 @@
+<template>
+  <div>
+    <CodeLight path="table/permission/column/Demo1">
+      <template #tip>
+        <vxe-tip status="primary" title="权限码">
+          通过给邮件菜单选项配置 <ApiLink name="column" prop="permissionCode" /> 权限码后，会根据权限来自动隐藏
+        </vxe-tip>
+        <vxe-tip status="success">
+          查看<vxe-link status="primary" :router-link="{name: 'StartPermission'}">全局权限控制</vxe-link>
+        </vxe-tip>
+      </template>
+    </CodeLight>
+  </div>
+</template>
