@@ -16,13 +16,13 @@
             import { VxeUI } from 'vxe-pc-ui'
             // VxeUI 是 Vxe 库通用全局实例
 
-            // 模拟用户路由权限数据
+            // 模拟 pinia 或 vuex 的用户路由权限数据
             const userRouteMaps = {
               HomePage: true,
               UserManagePage: true,
               SystemManagePage: true
             }
-            // 模拟用户无操作权限数据
+            // 模拟 pinia 或 vuex 的用户无操作权限数据
             const userBtnMaps = {
               AddUserBtn1: true,
               DeleteUserBtn1: true
