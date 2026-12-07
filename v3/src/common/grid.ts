@@ -104,6 +104,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.aside.menu.tableHtmlType', routerLink: { name: 'ComponentGridBaseHtml' } },
         // 列配置
         { i18nKey: 'app.aside.menu.tableColumnConfig', routerLink: { name: 'ComponentGridBaseColumns' } },
+        // 权限码
+        { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentGridBasePermissionCode' } },
         // 完整案例
         { i18nKey: 'app.aside.menu.tableFullExample', routerLink: { name: 'ComponentGridBaseFull' } },
         // 获取表格数据

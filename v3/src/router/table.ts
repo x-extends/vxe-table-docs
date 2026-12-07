@@ -219,11 +219,8 @@ export const tableRouteConfig: RouteRecordConfig = {
           name: 'ComponentTableBaseHtml',
           component: () => import('@/views/table/base/html/CodeExample.vue')
         },
-        {
-          path: 'full',
-          name: 'ComponentTableBaseFull',
-          component: () => import('@/views/table/base/full/CodeExample.vue')
-        }
+        { path: 'permissionCode', name: 'ComponentTableBasePermissionCode', component: () => import('@/views/table/base/permissionCode/CodeExample.vue') },
+        { path: 'full', name: 'ComponentTableBaseFull', component: () => import('@/views/table/base/full/CodeExample.vue') }
       ]
     },
     {

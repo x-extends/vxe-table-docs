@@ -107,6 +107,8 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.aside.menu.tableTitleSuffixIcon', routerLink: { name: 'ComponentTableBaseTitleSuffix' }, keywords: 'title-suffix' },
             // HTML 类型
             { i18nKey: 'app.aside.menu.tableHtmlType', routerLink: { name: 'ComponentTableBaseHtml' }, keywords: 'html' },
+            // 权限码
+            { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentTableBasePermissionCode' } },
             // 完整案例
             { i18nKey: 'app.aside.menu.tableFullExample', routerLink: { name: 'ComponentTableBaseFull' } }
           ]

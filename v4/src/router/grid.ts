@@ -230,11 +230,8 @@ export const gridRouteConfig: RouteRecordConfig = {
           name: 'ComponentGridBaseColumns',
           component: () => import('@/views/grid/base/columns/CodeExample.vue')
         },
-        {
-          path: 'full',
-          name: 'ComponentGridBaseFull',
-          component: () => import('@/views/grid/base/full/CodeExample.vue')
-        },
+        { path: 'permissionCode', name: 'ComponentGridBasePermissionCode', component: () => import('@/views/grid/base/permissionCode/CodeExample.vue') },
+        { path: 'full', name: 'ComponentGridBaseFull', component: () => import('@/views/grid/base/full/CodeExample.vue') },
         { path: 'getData', name: 'ComponentGridBaseGetData', component: () => import('@/views/grid/base/getData/CodeExample.vue') },
         { path: 'getColumn', name: 'ComponentGridBaseGetColumn', component: () => import('@/views/grid/base/getColumn/CodeExample.vue') }
       ]
