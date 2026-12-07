@@ -1512,6 +1512,13 @@ export const gridRouteConfig: RouteRecordConfig = {
       ]
     },
     {
+      path: 'permission',
+      component: RouteLayout,
+      children: [
+        { path: 'menu', name: 'ComponentGridPermissionMenu', component: () => import('@/views/grid/permission/menu/CodeExample.vue') }
+      ]
+    },
+    {
       path: 'validate',
       component: RouteLayout,
       children: [

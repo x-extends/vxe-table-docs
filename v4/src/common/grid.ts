@@ -924,6 +924,14 @@ export const gridNavConfig: NavVO = {
       ]
     },
     {
+      // 权限码
+      i18nKey: 'app.aside.menu.tablePermissionCode',
+      children: [
+        // VxeText 文本
+        { i18nKey: 'app.aside.menu.tableMenuPermissionCode', routerLink: { name: 'ComponentGridPermissionMenu' } }
+      ]
+    },
+    {
       // 单元格 - 渲染 - 配置式
       i18nKey: 'app.aside.menu.tableCellRenderConfig',
       children: [
