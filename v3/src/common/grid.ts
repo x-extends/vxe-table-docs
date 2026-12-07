@@ -661,6 +661,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.aside.menu.tableSyncPermissionControl', routerLink: { name: 'ComponentGridMenuPrivilege' } },
         // 异步权限控制
         { i18nKey: 'app.aside.menu.tableAsyncPermissionControl', routerLink: { name: 'ComponentGridMenuLoading' } },
+        // 权限码
+        { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentGridMenuPermissionCode' } },
         // 设置宽度
         { i18nKey: 'app.aside.menu.tableSetWidth', routerLink: { name: 'ComponentGridMenuWidth' } },
         // 自定义样式

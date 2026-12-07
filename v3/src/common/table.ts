@@ -410,6 +410,8 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.aside.menu.tableFullContextMenu', routerLink: { name: 'ComponentTableMenuFull' } },
             // 同步权限控制
             { i18nKey: 'app.aside.menu.tableSyncPermissionControl', routerLink: { name: 'ComponentTableMenuPrivilege' } },
+            // 权限码
+            { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentTableMenuPermissionCode' } },
             // 便捷配置 Code 插件
             { i18nKey: 'app.aside.menu.tableConvenientCodePlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-menu/table/full` }
           ]

@@ -1086,6 +1086,7 @@ export const gridRouteConfig: RouteRecordConfig = {
           name: 'ComponentGridMenuPrivilege',
           component: () => import('@/views/grid/menu/privilege/CodeExample.vue')
         },
+        { path: 'permissionCode', name: 'ComponentGridMenuPermissionCode', component: () => import('@/views/grid/menu/permissionCode/CodeExample.vue') },
         { path: 'width', name: 'ComponentGridMenuWidth', component: () => import('@/views/grid/menu/width/CodeExample.vue') },
         { path: 'className', name: 'ComponentGridMenuClassName', component: () => import('@/views/grid/menu/className/CodeExample.vue') }
       ]

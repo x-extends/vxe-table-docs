@@ -755,7 +755,8 @@ export const tableRouteConfig: RouteRecordConfig = {
           path: 'privilege',
           name: 'ComponentTableMenuPrivilege',
           component: () => import('@/views/table/menu/privilege/CodeExample.vue')
-        }
+        },
+        { path: 'permissionCode', name: 'ComponentTableMenuPermissionCode', component: () => import('@/views/table/menu/permissionCode/CodeExample.vue') }
       ]
     },
     {

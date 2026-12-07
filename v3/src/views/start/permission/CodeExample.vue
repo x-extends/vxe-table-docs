@@ -16,11 +16,16 @@
             import { VxeUI } from 'vxe-pc-ui'
             // VxeUI 是 Vxe 库通用全局实例
 
-            // 后端获取用户路由权限数据
+            // 模拟用户路由权限数据
             const userRouteMaps = {
-              'HomePage': true,
-              'UserManagePage': true,
-              'SystemManagePage': true
+              HomePage: true,
+              UserManagePage: true,
+              SystemManagePage: true
+            }
+            // 模拟用户无操作权限数据
+            const userBtnMaps = {
+              AddUserBtn1: true,
+              DeleteUserBtn1: true
             }
 
             VxeUI.setConfig({
@@ -29,13 +34,21 @@
                 if (userRouteMaps[code]) {
                   return {
                     // 是否可视
-                    visible: false,
+                    visible: true,
                     // 是否禁用
                     disabled: false
                   }
                 }
+                if (userBtnMaps[code]) {
+                  return {
+                    // 是否可视
+                    visible: true,
+                    // 是否禁用
+                    disabled: true
+                  }
+                }
                 return {
-                  visible: true,
+                  visible: false,
                   disabled: false
                 }
               }

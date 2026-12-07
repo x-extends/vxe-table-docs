@@ -52,16 +52,16 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     header: {
       options: [
         [
-          { code: 'exportAll', name: '导出所有.csv', prefixConfig: { icon: 'vxe-icon-download' }, visible: true, disabled: false }
+          { code: 'exportAll', name: '导出所有.csv', prefixConfig: { icon: 'vxe-icon-download' } }
         ]
       ]
     },
     body: {
       options: [
         [
-          { code: 'copy', name: '复制内容（Ctrl+C）', prefixConfig: { icon: 'vxe-icon-copy' }, visible: true, disabled: false },
-          { code: 'clear', name: '清除内容', visible: true, disabled: false },
-          { code: 'reload', name: '刷新表格', visible: true, disabled: false }
+          { code: 'copy', name: '复制内容（Ctrl+C）', prefixConfig: { icon: 'vxe-icon-copy' } },
+          { code: 'clear', name: '清除内容' },
+          { code: 'reload', name: '刷新表格' }
         ],
         [
           {
@@ -75,15 +75,15 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
           }
         ],
         [
-          { code: 'myPrint', name: '打印（Ctrl+P）', prefixConfig: { icon: 'vxe-icon-print' }, visible: true, disabled: false },
-          { code: 'myExport', name: '导出.csv', prefixConfig: { icon: 'vxe-icon-download' }, visible: true, disabled: false }
+          { code: 'myPrint', name: '打印（Ctrl+P）', prefixConfig: { icon: 'vxe-icon-print' } },
+          { code: 'myExport', name: '导出.csv', prefixConfig: { icon: 'vxe-icon-download' } }
         ]
       ]
     },
     footer: {
       options: [
         [
-          { code: 'exportAll', name: '导出所有.csv', prefixConfig: { icon: 'vxe-icon-download' }, visible: true, disabled: false }
+          { code: 'exportAll', name: '导出所有.csv', prefixConfig: { icon: 'vxe-icon-download' } }
         ]
       ]
     }
