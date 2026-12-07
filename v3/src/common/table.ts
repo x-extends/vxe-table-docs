@@ -1,4 +1,4 @@
-import { NavVO, otherUrl } from './nav'
+import { NavVO, otherUrl, vxeVersion } from './nav'
 import { gridNavConfig } from './grid'
 
 export const tableNavConfig: NavVO = {
@@ -1127,6 +1127,8 @@ export const tableNavConfig: NavVO = {
         { i18nKey: 'app.aside.menu.tableExportXlsxPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-export-xlsx/table/export`, linkTarget: '_blank' },
         // 导出 PDF 插件
         { i18nKey: 'app.aside.menu.tableExportPdfPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-export-pdf/table/export`, linkTarget: '_blank' },
+        // 甘特图扩展
+        { i18nKey: 'app.aside.menu.tableExportGantt', linkUrl: `https://gantt.vxeui.com/v${vxeVersion}/`, linkTarget: '_blank' },
         // 更多第三方扩展插件
         { i18nKey: 'app.aside.menu.tableMoreThirdPartyPlugins', isPlugin: true, linkUrl: `${otherUrl}`, linkTarget: '_blank' }
       ]
