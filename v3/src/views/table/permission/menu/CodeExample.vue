@@ -2,7 +2,7 @@
   <div>
     <CodeLight path="table/permission/menu/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="权限码">
+        <vxe-tip status="primary" title="右键菜单权限">
           通过给邮件菜单选项配置 <ApiLink name="column" prop="permissionCode" /> 权限码后，会根据权限来自动隐藏
         </vxe-tip>
         <vxe-tip status="success">
