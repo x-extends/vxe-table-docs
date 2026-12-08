@@ -1634,6 +1634,11 @@ export const gridRouteConfig: RouteRecordConfig = {
           component: () => import('@/views/grid/cellRender/vxe-checkbox-group/CodeExample.vue')
         },
         {
+          path: 'vxe-button',
+          name: 'ComponentGridCellRenderVxeButton',
+          component: () => import('@/views/grid/cellRender/vxe-button/CodeExample.vue')
+        },
+        {
           path: 'vxe-button-group',
           name: 'ComponentGridCellRenderVxeButtonGroup',
           component: () => import('@/views/grid/cellRender/vxe-button-group/CodeExample.vue')

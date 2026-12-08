@@ -951,6 +951,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.aside.menu.tableVxeCheckbox', routerLink: { name: 'ComponentGridCellRenderVxeCheckbox' } },
         // VxeCheckboxGroup 复选组
         { i18nKey: 'app.aside.menu.tableVxeCheckboxGroup', routerLink: { name: 'ComponentGridCellRenderVxeCheckboxGroup' } },
+        // VxeButton 按钮
+        { i18nKey: 'app.aside.menu.tableVxeButton', routerLink: { name: 'ComponentGridCellRenderVxeButton' } },
         // VxeButtonGroup 按钮组
         { i18nKey: 'app.aside.menu.tableVxeButtonGroup', routerLink: { name: 'ComponentGridCellRenderVxeButtonGroup' } },
         // VxeImage 图片

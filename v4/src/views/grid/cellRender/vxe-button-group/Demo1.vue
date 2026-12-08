@@ -42,6 +42,51 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
           }
         }
       }
+    },
+    {
+      title: '下拉按钮组',
+      width: 300,
+      cellRender: {
+        name: 'VxeButtonGroup',
+        props: {
+          mode: 'text'
+        },
+        options: [
+          { content: '查看', name: 'view' },
+          {
+            content: '下拉按钮A',
+            name: 'A',
+            options: [
+              { name: 'A1', content: '下拉按钮1' },
+              { name: 'A2', content: '下拉按钮2' },
+              { name: 'A3', content: '下拉按钮3' }
+            ]
+          },
+          {
+            content: '下拉按钮B',
+            status: 'error',
+            name: 'B',
+            options: [
+              { name: 'B1', content: '下拉按钮1', status: 'success' },
+              { name: 'B2', content: '下拉按钮2', status: 'primary' }
+            ]
+          }
+        ],
+        events: {
+          click (cellParams, params) {
+            VxeUI.modal.message({
+              content: `点击了 ${params.name}`,
+              status: 'success'
+            })
+          },
+          dropdownClick (cellParams, params) {
+            VxeUI.modal.message({
+              content: `点击了下拉按钮 ${params.name}`,
+              status: 'success'
+            })
+          }
+        }
+      }
     }
   ],
   data: [
