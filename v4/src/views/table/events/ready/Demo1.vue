@@ -39,6 +39,6 @@ const rowConfig = reactive<VxeTablePropTypes.RowConfig>({
 
 const readyEvent: VxeTableEvents.Ready = ({ $table }) => {
   console.log('ready 表格准备就绪')
-  $table.setCheckboxRowKey('10002', true)
+  $table.setCheckboxRowByKey('10002', true)
 }
 </script>

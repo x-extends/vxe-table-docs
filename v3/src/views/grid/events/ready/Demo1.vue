@@ -48,7 +48,7 @@ export default Vue.extend({
   methods: {
     readyEvent ({ $grid }) {
       console.log('ready 表格准备就绪')
-      $grid.setCheckboxRowKey('10002', true)
+      $grid.setCheckboxRowByKey('10002', true)
     }
   }
 })
