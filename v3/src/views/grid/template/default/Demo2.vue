@@ -20,27 +20,20 @@ interface RowVO {
   address: string
 }
 
+const formatSex = (row: RowVO) => {
+  return row.sex === '1' ? '男' : '女'
+}
+
+const openDetail = (row: RowVO) => {
+  VxeUI.modal.message({
+    status: 'success',
+    content: `点击了${row.name}`
+  })
+}
+
 export default Vue.extend({
   data () {
-    const gridOptions: VxeGridProps<RowVO> = {}
-
-    return {
-      gridOptions
-    }
-  },
-  methods: {
-    formatSex  (row: RowVO) {
-      return row.sex === '1' ? '男' : '女'
-    },
-    openDetail (row: RowVO) {
-      VxeUI.modal.message({
-        status: 'success',
-        content: `点击了${row.name}`
-      })
-    }
-  },
-  created () {
-    this.gridOptions = {
+    const gridOptions: VxeGridProps<RowVO> = {
       border: true,
       showOverflow: true,
       columns: [
@@ -49,7 +42,7 @@ export default Vue.extend({
           field: 'imgUrl',
           title: 'imgUrl',
           slots: {
-            default: ({ row }) => {
+            default ({ row }) {
               return <vxe-image src={row.imgUrl} width="36" height="30"></vxe-image>
             }
           }
@@ -58,16 +51,8 @@ export default Vue.extend({
           field: 'name',
           title: 'Name',
           slots: {
-            default: ({ row }) => {
-              return <vxe-button
-                mode="text"
-                onClick={
-                  () => {
-                    this.openDetail(row)
-                  }
-                }>
-                点击{ row.name }
-              </vxe-button>
+            default ({ row }) {
+              return <vxe-button mode="text" onClick={ () => openDetail(row) }>点击{ row.name }</vxe-button>
             }
           }
         },
@@ -79,7 +64,7 @@ export default Vue.extend({
               title: 'Sex',
               slots: {
                 default: ({ row }) => {
-                  return <span>{ this.formatSex(row) }</span>
+                  return <span>{ formatSex(row) }</span>
                 }
               }
             },
@@ -107,6 +92,10 @@ export default Vue.extend({
         { id: 10002, name: 'Test2', role: 'Test', sex: '1', age: 22, num: 34, imgUrl: 'https://vxeui.com/resource/img/fj581.jpeg', address: 'Guangzhou' },
         { id: 10003, name: 'Test3', role: 'PM', sex: '0', age: 32, num: 12, imgUrl: 'https://vxeui.com/resource/img/fj581.jpeg', address: 'Shanghai' }
       ]
+    }
+
+    return {
+      gridOptions
     }
   }
 })
