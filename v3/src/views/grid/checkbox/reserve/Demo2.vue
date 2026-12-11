@@ -118,6 +118,8 @@ export default Vue.extend({
       if ($grid) {
         const selectRecords = $grid.getCheckboxRecords()
         const selectReserveRecords = $grid.getCheckboxReserveRecords()
+        console.log(selectRecords)
+        console.log(selectReserveRecords)
         VxeUI.modal.message({
           content: `总共勾选： ${selectRecords.length + selectReserveRecords.length} 条，当前页勾选：${selectRecords.length} 条，已保留勾选：${selectReserveRecords.length} 条`,
           status: 'success'
