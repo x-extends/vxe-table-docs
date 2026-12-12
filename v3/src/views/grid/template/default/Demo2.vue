@@ -93,7 +93,6 @@ export default Vue.extend({
         { id: 10003, name: 'Test3', role: 'PM', sex: '0', age: 32, num: 12, imgUrl: 'https://vxeui.com/resource/img/fj581.jpeg', address: 'Shanghai' }
       ]
     }
-
     return {
       gridOptions
     }
