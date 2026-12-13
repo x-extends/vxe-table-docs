@@ -1,5 +1,6 @@
-import { NavVO, otherUrl } from './nav'
-import { tableNavConfig } from './table'
+import { NavVO, otherUrl } from '@/common/nav'
+
+import { tableNavConfig } from './components/table'
 
 export const navConfigList: NavVO[] = [
   { title: '切换 v4.x 旧版文档', icon: 'vxe-icon-swap', linkUrl: '/v4_old', linkTarget: '_self' },
