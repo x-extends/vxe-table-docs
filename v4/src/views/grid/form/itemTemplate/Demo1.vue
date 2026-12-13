@@ -23,7 +23,7 @@
 
 <script lang="ts" setup>
 import { reactive } from 'vue'
-import { VxeGridProps, VxeGridPropTypes, VxeWithRequired } from 'vxe-table'
+import { VxeGridProps, VxeWithRequired } from 'vxe-table'
 import XEUtils from 'xe-utils'
 
 interface RowVO {

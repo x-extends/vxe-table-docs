@@ -48,7 +48,7 @@ const gridOptions2 = reactive<VxeGridProps<RowVO>>({
   columns: [
     { type: 'checkbox', width: 70 },
     { field: 'role', title: 'Role' },
-    { field: 'address', title: 'address' }
+    { field: 'address', title: 'Address' }
   ],
   data: [
     { id: 10001, name: 'Test1', role: 'Develop', sex: 'Man', age: 28, address: 'test abc' },
@@ -64,7 +64,7 @@ const gridOptions3 = reactive<VxeGridProps<RowVO>>({
     { type: 'radio', width: 70 },
     { field: 'name', title: 'Name' },
     { field: 'age', title: 'Age' },
-    { field: 'address', title: 'address' }
+    { field: 'address', title: 'Address' }
   ],
   data: [
     { id: 10001, name: 'Test1', role: 'Develop', sex: 'Man', age: 28, address: 'test abc' },
