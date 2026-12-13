@@ -1,4 +1,4 @@
-import { NavVO, otherUrl } from '@/common/nav'
+import { NavVO } from '@/common/nav'
 
 import { tableNavConfig } from './components/table'
 

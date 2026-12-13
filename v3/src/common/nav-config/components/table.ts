@@ -1,5 +1,4 @@
 import { NavVO, otherUrl, vxeVersion } from '@/common/nav'
-
 import { gridNavConfig } from './grid'
 
 export const tableNavConfig: NavVO = {

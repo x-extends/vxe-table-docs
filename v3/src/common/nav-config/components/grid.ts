@@ -1,4 +1,4 @@
-import { NavVO, otherUrl } from '../../navmon/nav'
+import { NavVO, otherUrl } from '@/common/nav'
 
 export const gridNavConfig: NavVO = {
   // Grid 配置式表格
