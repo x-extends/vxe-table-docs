@@ -1,4 +1,4 @@
-import { RouteRecordConfig } from './conf'
+import { RouteRecordConfig } from '../conf'
 
 import RouteLayout from '@/components/RouteLayout.vue'
 
