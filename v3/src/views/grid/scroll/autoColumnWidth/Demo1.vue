@@ -59,8 +59,8 @@ export default Vue.extend({
         dataList.push({
           id: 10000 + i,
           name: i === 30 ? `TestTestTest${i}` : i === 50 ? `TTTTTTTTTTTTTTTTTTTTT${i}` : `Test${i}`,
-          nickname: i === 100 ? `NameNameNameNameName${i}` : i === 100 ? `UUUUUUUUUUUUUUUUUUUUUUUUUUUU${i}` : `Name${i}`,
-          role: i === 150 ? `DeveloperDeveloperDeveloper${i}` : i === 150 ? `DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD${i}` : `Developer${i}`,
+          nickname: i === 100 ? `NameNameNameNameName${i}` : i === 120 ? `UUUUUUUUUUUUUUUUUUUUUUUUUUUU${i}` : `Name${i}`,
+          role: i === 130 ? `DeveloperDeveloperDeveloper${i}` : i === 150 ? `DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD${i}` : `Developer${i}`,
           sex: '男',
           age: 18,
           date: '2018-01-01',
