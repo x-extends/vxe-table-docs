@@ -37,7 +37,8 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     name: [
       { required: true, content: '必须填写' },
       {
-        validator ({ cellValue }) {
+        validator ({ row, column, cellValue }) {
+          console.log(row.id + '触发校验：' + column.field)
           if (cellValue && (cellValue.length < 3 || cellValue.length > 50)) {
             return new Error('名称长度在 3 到 50 个字符之间')
           }
@@ -46,7 +47,8 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     ],
     role: [
       {
-        validator ({ row }) {
+        validator ({ column, row }) {
+          console.log(row.id + '触发校验：' + column.field)
           const cellValue = row.role
           // 模拟服务端校验
           return new Promise((resolve, reject) => {
