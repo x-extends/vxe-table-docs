@@ -1,5 +1,5 @@
 <template>
-  <vxe-pulldown v-model="showPopup" class="user-select-pulldown" trigger="manual" show-popup-shadow>
+  <vxe-pulldown v-model="showPopup" class="user-select-pulldown" :popup-config="{ trigger: 'manual' }" show-popup-shadow>
     <template #default>
       <vxe-input :model-value="modelValue" prefix-icon="vxe-icon-user" @focus="focusEvent"></vxe-input>
     </template>
