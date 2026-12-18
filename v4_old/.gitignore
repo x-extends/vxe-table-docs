@@ -23,6 +23,14 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+# AI tools - local state
+.dsh-acl-recovery/
+.workbuddy/
+.codex/
+.cursor/
+.gemini/
+.qwen/
+
 # Editor directories and files
 .eslintcache
 .idea
