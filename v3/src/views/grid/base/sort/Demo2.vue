@@ -30,14 +30,14 @@ export default Vue.extend({
         { type: 'seq', width: 70 },
         {
           field: 'name',
-          title: 'Name',
+          title: '姓名',
           sortable: true,
           sortBy ({ row }) {
             // 按名称长度进行排序
             return row.name.length
           }
         },
-        { field: 'num', title: 'Num', sortable: true },
+        { field: 'num', title: '数量', sortable: true },
         {
           field: 'num1',
           title: '字符串',

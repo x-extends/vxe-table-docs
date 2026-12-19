@@ -31,15 +31,15 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'userInfo.name', title: 'Name' },
-    { field: 'other[0].sex', title: 'Sex' },
-    { field: 'userInfo.age', title: 'Age' },
+    { field: 'userInfo.name', title: '姓名' },
+    { field: 'other[0].sex', title: '性别' },
+    { field: 'userInfo.age', title: '年龄' },
     { field: 'other[1].more.content', title: 'Html', type: 'html', showOverflow: true },
-    { field: 'role', title: 'Role', showOverflow: true }
+    { field: 'role', title: '岗位', showOverflow: true }
   ],
   data: [
     {
-      userInfo: { name: 'Test1', age: 22 },
+      userInfo: { name: '张三1', age: 22 },
       other: [
         { sex: '女' },
         { more: { content: '<div><span style="color: red">我是 Htmp 片段</span></div>' } }
@@ -47,7 +47,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
       role: '设计师'
     },
     {
-      userInfo: { name: 'Test2', age: 28 },
+      userInfo: { name: '李四2', age: 28 },
       other: [
         { sex: '男' },
         { more: { content: '<img height="40" src="https://vxeui.com/resource/img/546.gif">' } }
@@ -55,7 +55,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
       role: '后端'
     },
     {
-      userInfo: { name: 'Test3', age: 20 },
+      userInfo: { name: '王五3', age: 20 },
       other: [
         { sex: '女' },
         { more: { content: '<img height="40" src="https://n.sinaimg.cn/sinacn17/w120h120/20180314/89fc-fyscsmv5911424.gif">' } }
@@ -63,7 +63,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
       role: '程序员鼓励师'
     },
     {
-      userInfo: { name: 'Test4', age: 26 },
+      userInfo: { name: '赵六4', age: 26 },
       other: [
         { sex: '男' },
         { more: { content: '<a href="https://github.com/x-extends/vxe-table">我是链接</a>' } }

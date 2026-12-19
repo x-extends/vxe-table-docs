@@ -35,22 +35,22 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name', minWidth: 200 },
+        { field: 'name', title: '姓名', minWidth: 200 },
         { field: 'imgList', title: '图片组', width: 300, cellRender: imgListCellRender }
       ],
       data: [
         {
           id: 10001,
-          name: 'Test1',
-          role: 'Develop',
+          name: '张三1',
+          role: '开发工程师',
           imgList: [
             'https://vxeui.com/resource/img/fj581.jpeg'
           ]
         },
         {
           id: 10002,
-          name: 'Test2',
-          role: 'Test',
+          name: '李四2',
+          role: '测试工程师',
           imgList: [
             'https://vxeui.com/resource/img/fj577.jpg',
             'https://vxeui.com/resource/img/fj581.jpeg',
@@ -60,8 +60,8 @@ export default Vue.extend({
         },
         {
           id: 10003,
-          name: 'Test3',
-          role: 'PM',
+          name: '王五3',
+          role: '产品经理',
           imgList: [
             'https://vxeui.com/resource/img/fj577.jpg',
             'https://vxeui.com/resource/img/fj573.jpeg'

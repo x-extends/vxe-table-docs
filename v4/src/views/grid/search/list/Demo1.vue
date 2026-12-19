@@ -25,16 +25,16 @@ interface RowVO {
 
 const filterName = ref('')
 const tableAllData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', role: 'Develop', sex: '0', age: 28, amount: 888, address: 'test abc' },
-  { id: 10002, name: 'Test2', role: 'Test', sex: '1', age: 22, amount: 666, address: 'Guangzhou' },
-  { id: 10003, name: 'Test3', role: 'PM', sex: '1', age: 32, amount: 89, address: 'Shanghai' },
-  { id: 10004, name: 'Test4', role: 'Designer', sex: '0', age: 23, amount: 1000, address: 'test abc' },
-  { id: 10005, name: 'Test5', role: 'Develop', sex: '0', age: 30, amount: 999, address: 'Shanghai' },
-  { id: 10006, name: 'Test6', role: 'Designer', sex: '0', age: 21, amount: 998, address: 'test abc' },
-  { id: 10007, name: 'Test7', role: 'Test', sex: '1', age: 29, amount: 2000, address: 'test abc' },
-  { id: 10008, name: 'Test8', role: 'Develop', sex: '1', age: 35, amount: 999, address: 'test abc' },
-  { id: 10009, name: 'Test9', role: 'Test', sex: '1', age: 26, amount: 2000, address: 'test abc' },
-  { id: 100010, name: 'Test10', role: 'Develop', sex: '1', age: 21, amount: 666, address: 'test abc' }
+  { id: 10001, name: '张三1', role: '开发工程师', sex: '0', age: 28, amount: 888, address: '上海市浦东新区' },
+  { id: 10002, name: '李四2', role: '测试工程师', sex: '1', age: 22, amount: 666, address: '广州市天河区' },
+  { id: 10003, name: '王五3', role: '产品经理', sex: '1', age: 32, amount: 89, address: '上海市浦东新区' },
+  { id: 10004, name: '赵六4', role: '设计师', sex: '0', age: 23, amount: 1000, address: '上海市浦东新区' },
+  { id: 10005, name: '张三5', role: '开发工程师', sex: '0', age: 30, amount: 999, address: '上海市浦东新区' },
+  { id: 10006, name: '李四6', role: '设计师', sex: '0', age: 21, amount: 998, address: '上海市浦东新区' },
+  { id: 10007, name: '王五7', role: '测试工程师', sex: '1', age: 29, amount: 2000, address: '上海市浦东新区' },
+  { id: 10008, name: '赵六8', role: '开发工程师', sex: '1', age: 35, amount: 999, address: '上海市浦东新区' },
+  { id: 10009, name: '张三9', role: '测试工程师', sex: '1', age: 26, amount: 2000, address: '上海市浦东新区' },
+  { id: 100010, name: '李四10', role: '开发工程师', sex: '1', age: 21, amount: 666, address: '上海市浦东新区' }
 ])
 
 const gridOptions = reactive<VxeGridProps<RowVO>>({
@@ -48,10 +48,10 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name', type: 'html' },
-    { field: 'sex', title: 'Sex', type: 'html' },
-    { field: 'age', title: 'Age', type: 'html' },
-    { field: 'address', title: 'Address', type: 'html' }
+    { field: 'name', title: '姓名', type: 'html' },
+    { field: 'sex', title: '性别', type: 'html' },
+    { field: 'age', title: '年龄', type: 'html' },
+    { field: 'address', title: '地址', type: 'html' }
   ],
   data: []
 })

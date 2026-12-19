@@ -31,21 +31,21 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   mergeCells: [],
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name' },
-    { field: 'sex', title: 'Sex', sortable: true },
-    { field: 'age', title: 'Age', sortable: true },
-    { field: 'role', title: 'Role', sortable: true },
-    { field: 'address', title: 'Address' }
+    { field: 'name', title: '姓名' },
+    { field: 'sex', title: '性别', sortable: true },
+    { field: 'age', title: '年龄', sortable: true },
+    { field: 'role', title: '岗位', sortable: true },
+    { field: 'address', title: '地址' }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'Develop', sex: 'Man', age: 46, attr3: 22, attr4: 100, attr5: 66, attr6: 86, address: 'Guangzhou' },
-    { id: 10002, name: 'Test2', role: 'PM', sex: 'Women', age: 46, attr3: 0, attr4: 0, attr5: 0, attr6: 0, address: 'Shenzheng' },
-    { id: 10003, name: 'Test3', role: 'PM', sex: 'Man', age: 38, attr3: 22, attr4: 0, attr5: 0, attr6: 0, address: 'Shanghai' },
-    { id: 10004, name: 'Test4', role: 'Designer', sex: 'Women', age: 38, attr3: 0, attr4: 0, attr5: 0, attr6: 0, address: 'Guangzhou' },
-    { id: 10005, name: 'Test5', role: 'Designer', sex: 'Women', age: 28, attr3: 0, attr4: 0, attr5: 0, attr6: 0, address: 'Shenzheng' },
-    { id: 10006, name: 'Test6', role: 'Designer', sex: 'Man', age: 28, attr3: 0, attr4: 0, attr5: 0, attr6: 0, address: 'Guangzhou' },
-    { id: 10007, name: 'Test7', role: 'Test', sex: 'Women', age: 28, attr3: 0, attr4: 0, attr5: 0, attr6: 0, address: 'Guangzhou' },
-    { id: 10008, name: 'Test8', role: 'Test', sex: 'Man', age: 30, attr3: 0, attr4: 0, attr5: 0, attr6: 0, address: 'Guangzhou' }
+    { id: 10001, name: '张三1', role: '开发工程师', sex: '男', age: 46, attr3: 22, attr4: 100, attr5: 66, attr6: 86, address: '广州市天河区' },
+    { id: 10002, name: '李四2', role: '产品经理', sex: '女', age: 46, attr3: 0, attr4: 0, attr5: 0, attr6: 0, address: '深圳市南山区' },
+    { id: 10003, name: '王五3', role: '产品经理', sex: '男', age: 38, attr3: 22, attr4: 0, attr5: 0, attr6: 0, address: '上海市浦东新区' },
+    { id: 10004, name: '赵六4', role: '设计师', sex: '女', age: 38, attr3: 0, attr4: 0, attr5: 0, attr6: 0, address: '广州市天河区' },
+    { id: 10005, name: '张三5', role: '设计师', sex: '女', age: 28, attr3: 0, attr4: 0, attr5: 0, attr6: 0, address: '深圳市南山区' },
+    { id: 10006, name: '李四6', role: '设计师', sex: '男', age: 28, attr3: 0, attr4: 0, attr5: 0, attr6: 0, address: '广州市天河区' },
+    { id: 10007, name: '王五7', role: '测试工程师', sex: '女', age: 28, attr3: 0, attr4: 0, attr5: 0, attr6: 0, address: '广州市天河区' },
+    { id: 10008, name: '赵六8', role: '测试工程师', sex: '男', age: 30, attr3: 0, attr4: 0, attr5: 0, attr6: 0, address: '广州市天河区' }
   ]
 })
 

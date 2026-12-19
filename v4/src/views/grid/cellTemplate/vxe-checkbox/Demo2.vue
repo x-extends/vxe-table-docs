@@ -32,7 +32,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name', minWidth: 200 },
+    { field: 'name', title: '姓名', minWidth: 200 },
     {
       field: 'checked1',
       title: '复选框1',
@@ -55,9 +55,9 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'Develop', checked1: false, checked2: false },
-    { id: 10002, name: 'Test2', role: 'Test', checked1: true, checked2: false },
-    { id: 10003, name: 'Test3', role: 'PM', checked1: false, checked2: true }
+    { id: 10001, name: '张三1', role: '开发工程师', checked1: false, checked2: false },
+    { id: 10002, name: '李四2', role: '测试工程师', checked1: true, checked2: false },
+    { id: 10003, name: '王五3', role: '产品经理', checked1: false, checked2: true }
   ]
 })
 </script>

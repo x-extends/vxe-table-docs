@@ -11,8 +11,8 @@
 
     <CodeLight path="grid/proxy/query/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          同时加载表尾数据
+        <vxe-tip status="primary" title="同时加载表尾数据">
+          <div>同时加载表尾数据</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -16,6 +16,7 @@
     </p>
     <p>
       <vxe-button status="primary" @click="addEvent">新增</vxe-button>
+      <vxe-button status="success" @click="saveEvent">保存</vxe-button>
     </p>
     <vxe-grid ref="gridRef" v-bind="gridOptions"></vxe-grid>
   </div>
@@ -125,6 +126,17 @@ export default Vue.extend({
         const record = {}
         const { row: newRow } = await $grid.insert(record)
         $grid.setEditCell(newRow, 'name')
+      }
+    },
+    async saveEvent () {
+      const $grid = this.$refs.gridRef as VxeGridInstance<RowVO>
+      if ($grid) {
+        const errMap = await $grid.fullValidate(true)
+        if (errMap) {
+          VxeUI.modal.message({ status: 'error', content: '校验不通过！' })
+        } else {
+          VxeUI.modal.message({ status: 'success', content: '校验成功！' })
+        }
       }
     }
   },

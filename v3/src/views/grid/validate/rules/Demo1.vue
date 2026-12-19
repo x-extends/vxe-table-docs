@@ -55,29 +55,29 @@ export default Vue.extend({
       columns: [
         { type: 'checkbox', fixed: 'left', width: 60 },
         { type: 'seq', fixed: 'left', width: 70 },
-        { field: 'name', title: 'Name', fixed: 'left', width: 180, editRender: { name: 'VxeInput' } },
+        { field: 'name', title: '姓名', fixed: 'left', width: 180, editRender: { name: 'VxeInput' } },
         {
           field: 'group1',
           title: '基础信息',
           children: [
-            { field: 'nickname', title: 'Nickname', minWidth: 260, editRender: { name: 'VxeInput' } },
-            { field: 'role', title: 'Role', minWidth: 260, editRender: { name: 'VxeInput' } }
+            { field: 'nickname', title: '昵称', minWidth: 260, editRender: { name: 'VxeInput' } },
+            { field: 'role', title: '岗位', minWidth: 260, editRender: { name: 'VxeInput' } }
           ]
         },
-        { field: 'sex', title: 'Sex', minWidth: 300, editRender: { name: 'VxeInput' } },
+        { field: 'sex', title: '性别', minWidth: 300, editRender: { name: 'VxeInput' } },
         { field: 'attr1', title: 'Attr1', minWidth: 250, editRender: { name: 'VxeInput' } },
         { field: 'attr2', title: 'Attr2', minWidth: 300, editRender: { name: 'VxeInput' } },
-        { field: 'address', title: 'Address', minWidth: 500, editRender: { name: 'VxeInput' } },
-        { field: 'age', title: 'Age', minWidth: 200, editRender: { name: 'VxeInput' } },
-        { field: 'date', title: 'Date', fixed: 'right', width: 160, editRender: { name: 'VxeInput' } }
+        { field: 'address', title: '地址', minWidth: 500, editRender: { name: 'VxeInput' } },
+        { field: 'age', title: '年龄', minWidth: 200, editRender: { name: 'VxeInput' } },
+        { field: 'date', title: '日期', fixed: 'right', width: 160, editRender: { name: 'VxeInput' } }
       ],
       data: [
-        { id: 10001, name: 'Test1', role: 'Develop', sex: '0', age: null, address: 'test abc' },
-        { id: 10002, name: '', role: 'Test', sex: '1', age: 22, address: 'Guangzhou' },
-        { id: 10003, name: 'Test3', role: 'PM', sex: '', age: null, address: 'Shanghai' },
-        { id: 10004, name: 'Test4', role: 'Designer', sex: '', age: 23, address: 'test abc' },
-        { id: 10005, name: '', role: '', sex: '1', age: 30, address: 'Shanghai' },
-        { id: 10006, name: 'Test6', role: 'Designer', sex: '1', age: 21, address: 'test abc' }
+        { id: 10001, name: '张三1', role: '开发工程师', sex: '0', age: null, address: '上海市浦东新区' },
+        { id: 10002, name: '', role: '测试工程师', sex: '1', age: 22, address: '广州市天河区' },
+        { id: 10003, name: '王五3', role: '产品经理', sex: '', age: null, address: '上海市浦东新区' },
+        { id: 10004, name: '赵六4', role: '设计师', sex: '', age: 23, address: '上海市浦东新区' },
+        { id: 10005, name: '', role: '', sex: '1', age: 30, address: '上海市浦东新区' },
+        { id: 10006, name: '李四6', role: '设计师', sex: '1', age: 21, address: '上海市浦东新区' }
       ]
     }
 

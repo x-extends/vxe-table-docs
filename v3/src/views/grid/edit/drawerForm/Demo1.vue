@@ -58,8 +58,8 @@ export default Vue.extend({
     const sexItemRender: VxeFormItemPropTypes.ItemRender<RowVO, VxeSelectProps> = {
       name: 'VxeSelect',
       options: [
-        { label: '女', value: 'Women' },
-        { label: '男', value: 'Man' }
+        { label: '女', value: '女' },
+        { label: '男', value: '男' }
       ]
     }
 
@@ -81,7 +81,7 @@ export default Vue.extend({
         ]
       },
       items: [
-        { field: 'name', title: '名称', span: 12, itemRender: { name: 'VxeInput' } },
+        { field: 'name', title: '姓名', span: 12, itemRender: { name: 'VxeInput' } },
         { field: 'nickname', title: '昵称', span: 12, itemRender: { name: 'VxeInput' } },
         { field: 'sex', title: '性别', span: 12, itemRender: sexItemRender },
         { field: 'age', title: '年龄', span: 12, itemRender: { name: 'VxeNumberInput' } },
@@ -98,16 +98,16 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name' },
-        { field: 'sex', title: 'Sex' },
-        { field: 'age', title: 'Age' },
+        { field: 'name', title: '姓名' },
+        { field: 'sex', title: '性别' },
+        { field: 'age', title: '年龄' },
         { title: '操作', width: 100, slots: { default: 'action' } }
       ],
       data: [
-        { id: 10001, name: 'Test1', nickname: '', role: 'Develop', sex: '', age: 28, address: 'test abc' },
-        { id: 10002, name: 'Test2', nickname: 'Test 2', role: 'Test', sex: '', age: null, address: 'Guangzhou' },
-        { id: 10003, name: 'Test3', nickname: '', role: 'PM', sex: 'Man', age: null, address: 'Shanghai' },
-        { id: 10004, name: 'Test4', nickname: 'Test 4', role: 'Designer', sex: '', age: 24, address: 'Shanghai' }
+        { id: 10001, name: '张三1', nickname: '', role: '开发工程师', sex: '', age: 28, address: '上海市浦东新区' },
+        { id: 10002, name: '李四2', nickname: '昵称2', role: '测试工程师', sex: '', age: null, address: '广州市天河区' },
+        { id: 10003, name: '王五3', nickname: '', role: '产品经理', sex: '男', age: null, address: '上海市浦东新区' },
+        { id: 10004, name: '赵六4', nickname: '昵称4', role: '设计师', sex: '', age: 24, address: '上海市浦东新区' }
       ]
     }
 

@@ -36,11 +36,11 @@ export default Vue.extend({
         gt: 0
       },
       columns: [
-        { field: 'nickname', title: 'Nickname' },
-        { field: 'name', title: 'Name', dragSort: true },
-        { field: 'role', title: 'Role' },
-        { field: 'sex', title: 'Sex' },
-        { field: 'age', title: 'Age' }
+        { field: 'nickname', title: '昵称' },
+        { field: 'name', title: '姓名', dragSort: true },
+        { field: 'role', title: '岗位' },
+        { field: 'sex', title: '性别' },
+        { field: 'age', title: '年龄' }
       ],
       data: [],
       footerData: [
@@ -60,8 +60,8 @@ export default Vue.extend({
         dataList.push({
           id: 10000 + i,
           nickname: 'Nickname' + i,
-          name: 'Test' + i,
-          role: 'Developer',
+          name: ['张三', '李四', '王五', '赵六'][i % 4] + (i + 1),
+          role: '开发工程师',
           sex: '男',
           age: 18
         })

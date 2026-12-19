@@ -54,11 +54,11 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   scrollbarConfig,
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name' },
-    { field: 'nickname', title: 'Nickname' },
-    { field: 'sex', title: 'Sex' },
-    { field: 'age', title: 'Age' },
-    { field: 'address', title: 'Address' }
+    { field: 'name', title: '姓名' },
+    { field: 'nickname', title: '昵称' },
+    { field: 'sex', title: '性别' },
+    { field: 'age', title: '年龄' },
+    { field: 'address', title: '地址' }
   ],
   data: []
 })
@@ -77,12 +77,12 @@ const loadList = () => {
     for (let i = 0; i < 5000; i++) {
       list.push({
         id: 100000 + i,
-        name: 'Test' + i,
+        name: ['张三', '李四', '王五', '赵六'][i % 4] + (i + 1),
         nickname: 'T' + i,
-        role: 'Develop',
-        sex: 'Man',
+        role: '开发工程师',
+        sex: '男',
         age: 28,
-        address: 'Shenzhen' + i
+        address: '深圳市南山区' + i
       })
     }
     gridOptions.loading = false

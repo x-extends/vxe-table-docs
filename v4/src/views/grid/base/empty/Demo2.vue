@@ -27,10 +27,10 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   border: true,
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name' },
-    { field: 'sex', title: 'Sex' },
-    { field: 'age', title: 'Age' },
-    { field: 'address', title: 'Address', showOverflow: true }
+    { field: 'name', title: '姓名' },
+    { field: 'sex', title: '性别' },
+    { field: 'age', title: '年龄' },
+    { field: 'address', title: '地址', showOverflow: true }
   ],
   data: []
 })

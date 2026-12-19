@@ -64,16 +64,16 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name', minWidth: 300, treeNode: true, dragSort: true },
-        { field: 'size', title: 'Size' },
-        { field: 'type', title: 'Type' },
-        { field: 'date', title: 'Date' }
+        { field: 'name', title: '姓名', minWidth: 300, treeNode: true, dragSort: true },
+        { field: 'size', title: '尺寸' },
+        { field: 'type', title: '类型' },
+        { field: 'date', title: '日期' }
       ],
       data: [
-        { id: 10000, parentId: null, name: 'Test1', type: 'mp3', size: 1024, date: '2020-08-01', hasChild: true },
-        { id: 10050, parentId: null, name: 'Test2', type: 'mp4', size: 0, date: '2021-04-01', hasChild: false },
-        { id: 23666, parentId: null, name: 'Test9', type: 'xlsx', size: 2048, date: '2020-11-01', hasChild: true },
-        { id: 24555, parentId: null, name: 'Test16', type: 'avi', size: 224, date: '2020-10-01', hasChild: true }
+        { id: 10000, parentId: null, name: '张三1', type: 'mp3', size: 1024, date: '2020-08-01', hasChild: true },
+        { id: 10050, parentId: null, name: '李四2', type: 'mp4', size: 0, date: '2021-04-01', hasChild: false },
+        { id: 23666, parentId: null, name: '张三9', type: 'xlsx', size: 2048, date: '2020-11-01', hasChild: true },
+        { id: 24555, parentId: null, name: '赵六16', type: 'avi', size: 224, date: '2020-10-01', hasChild: true }
       ]
     }
 

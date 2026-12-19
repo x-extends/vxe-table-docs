@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="grid/rowGroup/checkbox/base/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="复选框">
+        <vxe-tip status="primary" title="行分组场景下使用复选框选择">
+          <div>行分组场景下使用复选框选择</div>
         </vxe-tip>
       </template>
     </CodeLight>

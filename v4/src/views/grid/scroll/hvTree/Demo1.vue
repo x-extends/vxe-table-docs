@@ -56,10 +56,10 @@ const gridOptions = reactive<VxeWithRequired<VxeGridProps<RowVO>, 'treeConfig'>>
   },
   columns: [
     { type: 'seq', width: 60 },
-    { type: 'checkbox', title: 'Name', minWidth: 300, treeNode: true },
-    { field: 'id', title: 'Id', width: 100 },
+    { type: 'checkbox', title: '姓名', minWidth: 300, treeNode: true },
+    { field: 'id', title: 'ID', width: 100 },
     { field: 'parentId', title: 'Parent Id', width: 100 },
-    { field: 'describe', title: 'Describe', width: 400 },
+    { field: 'describe', title: '描述', width: 400 },
     { field: 'startTime', title: 'Start Time', width: 320 },
     { field: 'endTime', title: 'End Time', width: 320 },
     { field: 'attr1', title: 'Attr1', width: 320 },

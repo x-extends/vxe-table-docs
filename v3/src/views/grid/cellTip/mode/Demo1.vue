@@ -57,18 +57,18 @@ export default Vue.extend({
       footerTooltipConfig,
       columns: [
         { field: 'seq', type: 'seq', width: 70 },
-        { field: 'name', title: '名称', minWidth: 140 },
-        { field: 'role', title: '角色' },
+        { field: 'name', title: '姓名', minWidth: 140 },
+        { field: 'role', title: '岗位' },
         { field: 'date', title: '日期日期日期日期日期日期日期日期日期日期日期日期日期', width: 200 },
-        { field: 'rate', title: 'Rate' },
+        { field: 'rate', title: '费率' },
         { field: 'address', title: '地址', width: 200 }
       ],
       data: [
-        { name: 'Test1', role: '前端', date: '2020-02-14', rate: 5, address: '地址 地址 地址地址地址 地址 地址地址' },
-        { name: 'Test2', role: '后端', date: '2020-02-22', rate: 2, address: '地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址' },
-        { name: 'Test3', role: '前端', date: '2020-01-01', rate: 0, address: '地址 地址 地址' },
-        { name: 'Test4', role: '设计师', date: '2020-02-23', rate: 1, address: '地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址' },
-        { name: 'Test5', role: '前端', date: '2020-01-20', rate: 3, address: '地址 地址 地址 地址 地址地址' }
+        { name: '张三1', role: '前端', date: '2020-02-14', rate: 5, address: '地址 地址 地址地址地址 地址 地址地址' },
+        { name: '李四2', role: '后端', date: '2020-02-22', rate: 2, address: '地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址' },
+        { name: '王五3', role: '前端', date: '2020-01-01', rate: 0, address: '地址 地址 地址' },
+        { name: '赵六4', role: '设计师', date: '2020-02-23', rate: 1, address: '地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址' },
+        { name: '张三5', role: '前端', date: '2020-01-20', rate: 3, address: '地址 地址 地址 地址 地址地址' }
       ],
       footerData: [
         { seq: '合计', name: '111111111111', rate: '3333333333333333333333333333333333333333', address: '222222222222222222222222222222222222222222222222222222222222222222222222222222222' }

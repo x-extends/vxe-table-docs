@@ -68,19 +68,19 @@ export default Vue.extend({
       },
       columns: [
         { field: 'seq', type: 'seq', width: 70 },
-        { field: 'name', title: '名称' },
-        { field: 'role', title: '角色' },
-        { field: 'date', title: 'Date' },
-        { field: 'rate', title: 'Rate' },
-        { field: 'address', title: 'Address', width: 160 },
-        { type: 'html', field: 'content', title: 'Content', width: 200 }
+        { field: 'name', title: '姓名' },
+        { field: 'role', title: '岗位' },
+        { field: 'date', title: '日期' },
+        { field: 'rate', title: '费率' },
+        { field: 'address', title: '地址', width: 160 },
+        { type: 'html', field: 'content', title: '内容', width: 200 }
       ],
       data: [
-        { name: 'Test1', role: '前端', date: '2020-02-28', rate: 5, address: 'address1', content: 'xxxxx1<br>换行换行11111111111' },
-        { name: 'Test2', role: '后端', date: '2020-02-22', rate: 2, address: 'address2', content: 'xxxxx1<br>换行换行2' },
-        { name: 'Test3', role: '前端', date: '2020-01-01', rate: 0, address: 'address3', content: 'xxxxx1<br>换行换行<br>3333' },
-        { name: 'Test4', role: '设计师', date: '2020-02-23', rate: 1, address: 'address4', content: 'xxxxx1<br>换行换行4' },
-        { name: 'Test5', role: '前端', date: '2020-01-20', rate: 3, address: 'address5', content: 'xxxxx1<br>换行换行55' }
+        { name: '张三1', role: '前端', date: '2020-02-28', rate: 5, address: 'address1', content: 'xxxxx1<br>换行换行11111111111' },
+        { name: '李四2', role: '后端', date: '2020-02-22', rate: 2, address: 'address2', content: 'xxxxx1<br>换行换行2' },
+        { name: '王五3', role: '前端', date: '2020-01-01', rate: 0, address: 'address3', content: 'xxxxx1<br>换行换行<br>3333' },
+        { name: '赵六4', role: '设计师', date: '2020-02-23', rate: 1, address: 'address4', content: 'xxxxx1<br>换行换行4' },
+        { name: '张三5', role: '前端', date: '2020-01-20', rate: 3, address: 'address5', content: 'xxxxx1<br>换行换行55' }
       ],
       footerData: [
         { seq: '合计', date: '2020-09-05', rate: 999.8 }

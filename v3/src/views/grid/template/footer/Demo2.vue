@@ -1,6 +1,6 @@
 <template>
   <div>
-    <vxe-grid v-bind="gridOptions" :footerData="footerData"></vxe-grid>
+    <vxe-grid v-bind="gridOptions" :footer-data="footerData"></vxe-grid>
   </div>
 </template>
 
@@ -36,11 +36,11 @@ export default Vue.extend({
       showFooter: true,
       columns: [
         { field: 'seq', type: 'seq', width: 70 },
-        { field: 'name', title: 'Name' },
-        { field: 'sex', title: 'Sex' },
+        { field: 'name', title: '姓名' },
+        { field: 'sex', title: '性别' },
         {
           field: 'num',
-          title: 'Number',
+          title: '数量',
           slots: {
             footer: ({ row }) => {
               return <span style="color: red">￥{ row.num }元</span>
@@ -49,19 +49,19 @@ export default Vue.extend({
         },
         {
           field: 'age',
-          title: 'Age',
+          title: '年龄',
           slots: {
             footer () {
               return <span style="color: blue">{sumNum(gridOptions.data, 'age')}元</span>
             }
           }
         },
-        { field: 'address', title: 'Address' }
+        { field: 'address', title: '地址' }
       ],
       data: [
-        { id: 10001, name: 'Test1', role: 'Develop', sex: '0', age: 28, num: 234, address: 'test abc' },
-        { id: 10002, name: 'Test2', role: 'Test', sex: '1', age: 22, num: 34, address: 'Guangzhou' },
-        { id: 10003, name: 'Test3', role: 'PM', sex: '0', age: 32, num: 12, address: 'Shanghai' }
+        { id: 10001, name: '张三1', role: '开发工程师', sex: '0', age: 28, num: 234, address: '上海市浦东新区' },
+        { id: 10002, name: '李四2', role: '测试工程师', sex: '1', age: 22, num: 34, address: '广州市天河区' },
+        { id: 10003, name: '王五3', role: '产品经理', sex: '0', age: 32, num: 12, address: '上海市浦东新区' }
       ]
     }
 

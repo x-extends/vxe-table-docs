@@ -23,31 +23,31 @@ interface RowVO {
 }
 
 const allList = [
-  { id: 10000, parentId: null, name: 'Test1', type: 'mp3', size: '1024', date: '2020-08-01' },
-  { id: 10050, parentId: null, name: 'Test2', type: 'mp4', size: '0', date: '2021-04-01' },
-  { id: 24300, parentId: null, name: 'Test3', type: 'avi', size: '1024', date: '2020-03-01' },
-  { id: 20045, parentId: null, name: 'Test4', type: 'html', size: '600', date: '2021-04-01' },
-  { id: 10053, parentId: null, name: 'Test5', type: 'avi', size: '0', date: '2021-04-01' },
-  { id: 24330, parentId: null, name: 'Test6', type: 'txt', size: '25', date: '2021-10-01' },
-  { id: 21011, parentId: null, name: 'Test7', type: 'pdf', size: '512', date: '2020-01-01' },
-  { id: 22200, parentId: null, name: 'Test8', type: 'js', size: '1024', date: '2021-06-01' },
-  { id: 23666, parentId: null, name: 'Test9', type: 'xlsx', size: '2048', date: '2020-11-01' },
-  { id: 23677, parentId: null, name: 'Test9', type: 'js', size: '1024', date: '2021-06-01' },
-  { id: 23671, parentId: null, name: 'Test3', type: 'js', size: '1024', date: '2021-06-01' },
-  { id: 23672, parentId: null, name: 'Test6', type: 'js', size: '1024', date: '2021-06-01' },
-  { id: 23688, parentId: null, name: 'Test8', type: 'js', size: '1024', date: '2021-06-01' },
-  { id: 23681, parentId: null, name: 'Test2', type: 'js', size: '1024', date: '2021-06-01' },
-  { id: 23682, parentId: null, name: 'Test8', type: 'js', size: '1024', date: '2021-06-01' },
-  { id: 24555, parentId: null, name: 'Test1', type: 'avi', size: '224', date: '2020-10-01' },
-  { id: 24566, parentId: null, name: 'Test2', type: 'js', size: '1024', date: '2021-06-01' },
-  { id: 24577, parentId: null, name: 'Test1', type: 'js', size: '1024', date: '2021-06-01' }
+  { id: 10000, parentId: null, name: '张三1', type: 'mp3', size: '1024', date: '2020-08-01' },
+  { id: 10050, parentId: null, name: '李四2', type: 'mp4', size: '0', date: '2021-04-01' },
+  { id: 24300, parentId: null, name: '王五3', type: 'avi', size: '1024', date: '2020-03-01' },
+  { id: 20045, parentId: null, name: '赵六4', type: 'html', size: '600', date: '2021-04-01' },
+  { id: 10053, parentId: null, name: '张三5', type: 'avi', size: '0', date: '2021-04-01' },
+  { id: 24330, parentId: null, name: '李四6', type: 'txt', size: '25', date: '2021-10-01' },
+  { id: 21011, parentId: null, name: '王五7', type: 'pdf', size: '512', date: '2020-01-01' },
+  { id: 22200, parentId: null, name: '赵六8', type: 'js', size: '1024', date: '2021-06-01' },
+  { id: 23666, parentId: null, name: '张三9', type: 'xlsx', size: '2048', date: '2020-11-01' },
+  { id: 23677, parentId: null, name: '张三9', type: 'js', size: '1024', date: '2021-06-01' },
+  { id: 23671, parentId: null, name: '王五3', type: 'js', size: '1024', date: '2021-06-01' },
+  { id: 23672, parentId: null, name: '李四6', type: 'js', size: '1024', date: '2021-06-01' },
+  { id: 23688, parentId: null, name: '赵六8', type: 'js', size: '1024', date: '2021-06-01' },
+  { id: 23681, parentId: null, name: '李四2', type: 'js', size: '1024', date: '2021-06-01' },
+  { id: 23682, parentId: null, name: '赵六8', type: 'js', size: '1024', date: '2021-06-01' },
+  { id: 24555, parentId: null, name: '张三1', type: 'avi', size: '224', date: '2020-10-01' },
+  { id: 24566, parentId: null, name: '李四2', type: 'js', size: '1024', date: '2021-06-01' },
+  { id: 24577, parentId: null, name: '张三1', type: 'js', size: '1024', date: '2021-06-01' }
 ]
 
 const allColumns: VxeGridPropTypes.Columns = [
-  { field: 'name', title: 'Name', treeNode: true },
-  { field: 'size', title: 'Size' },
-  { field: 'type', title: 'Type' },
-  { field: 'date', title: 'Date' }
+  { field: 'name', title: '姓名', treeNode: true },
+  { field: 'size', title: '尺寸' },
+  { field: 'type', title: '类型' },
+  { field: 'date', title: '日期' }
 ]
 
 const gridOptions = reactive<VxeWithRequired<VxeGridProps<RowVO>, 'treeConfig'>>({

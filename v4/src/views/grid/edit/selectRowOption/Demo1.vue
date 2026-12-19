@@ -37,18 +37,18 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name', editRender: { name: 'input' } },
-    { field: 'role', title: 'Role', editRender: {}, slots: { edit: 'roleEdit', default: 'roleDefault' } },
-    { field: 'age', title: 'Age', editRender: { name: 'input' } }
+    { field: 'name', title: '姓名', editRender: { name: 'input' } },
+    { field: 'role', title: '岗位', editRender: {}, slots: { edit: 'roleEdit', default: 'roleDefault' } },
+    { field: 'age', title: '年龄', editRender: { name: 'input' } }
   ],
   data: [
     {
       id: 10001,
-      name: 'Test1',
+      name: '张三1',
       role: '11',
-      sex: 'Man',
+      sex: '男',
       age: 28,
-      address: 'test abc',
+      address: '上海市浦东新区',
       roleOptions: [
         { label: '前端人员', value: '11' },
         { label: '后端人员', value: '12' }
@@ -56,11 +56,11 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     },
     {
       id: 10002,
-      name: 'Test2',
+      name: '李四2',
       role: '21',
-      sex: 'Women',
+      sex: '女',
       age: 22,
-      address: 'Guangzhou',
+      address: '广州市天河区',
       roleOptions: [
         { label: '产品经理', value: '21' },
         { label: '部门经理', value: '22' }
@@ -68,11 +68,11 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     },
     {
       id: 10003,
-      name: 'Test3',
+      name: '王五3',
       role: '33',
-      sex: 'Man',
+      sex: '男',
       age: 32,
-      address: 'Shanghai',
+      address: '上海市浦东新区',
       roleOptions: [
         { label: '设计师', value: '31' },
         { label: '美工', value: '33' }
@@ -80,11 +80,11 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     },
     {
       id: 10004,
-      name: 'Test4',
+      name: '赵六4',
       role: '41',
-      sex: 'Women',
+      sex: '女',
       age: 24,
-      address: 'Shanghai',
+      address: '上海市浦东新区',
       roleOptions: [
         { label: '测试人员', value: '41' },
         { label: '测试组长', value: '42' }

@@ -2,19 +2,25 @@
   <div>
     <CodeLight path="grid/base/loading/Demo1">
       <template #tip>
-        <vxe-tip status="primary">通过设置 <ApiLink name="grid" prop="loading"/> 属性可以使用自带的加载效果</vxe-tip>
+        <vxe-tip status="primary" title="加载中">
+          <div>通过设置 <ApiLink name="table" prop="loading"/> 属性可以使用自带的加载效果</div>
+        </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="grid/base/loading/Demo2">
       <template #tip>
-        <vxe-tip status="primary">修改加载中图标及文字</vxe-tip>
+        <vxe-tip status="primary" title="修改加载中图标及文字">
+          <div>修改加载中图标及文字</div>
+        </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="grid/base/loading/Demo3">
       <template #tip>
-        <vxe-tip status="primary">自定义加载中插槽</vxe-tip>
+        <vxe-tip status="primary" title="自定义加载中插槽">
+          <div>自定义加载中插槽</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

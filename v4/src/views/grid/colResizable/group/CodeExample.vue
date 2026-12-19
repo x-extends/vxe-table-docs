@@ -2,13 +2,17 @@
   <div>
     <CodeLight path="grid/colResizable/group/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="分组表头列宽拖动">分组表头拖动</vxe-tip>
+        <vxe-tip status="primary" title="分组表头列宽拖动">
+          <div>分组表头拖动</div>
+        </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="grid/colResizable/group/Demo2">
       <template #tip>
-        <vxe-tip status="primary">左右冻结列的分组表头拖动</vxe-tip>
+        <vxe-tip status="primary" title="左右冻结列的分组表头拖动">
+          <div>左右冻结列的分组表头拖动</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

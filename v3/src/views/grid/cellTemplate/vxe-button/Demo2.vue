@@ -32,16 +32,16 @@ export default Vue.extend({
       },
       columns: [],
       data: [
-        { id: 10001, name: 'Test1', role: 'Develop' },
-        { id: 10002, name: 'Test2', role: 'Test' },
-        { id: 10003, name: 'Test3', role: 'PM' },
-        { id: 10004, name: 'Test4', role: 'PM' },
-        { id: 10005, name: 'Test5', role: 'Develop' },
-        { id: 10006, name: 'Test6', role: 'Test' },
-        { id: 10007, name: 'Test7', role: 'Test' },
-        { id: 10008, name: 'Test8', role: 'Develop' },
-        { id: 10009, name: 'Test9', role: 'Develop' },
-        { id: 100010, name: 'Test10', role: 'PM' }
+        { id: 10001, name: '张三1', role: '开发工程师' },
+        { id: 10002, name: '李四2', role: '测试工程师' },
+        { id: 10003, name: '王五3', role: '产品经理' },
+        { id: 10004, name: '赵六4', role: '产品经理' },
+        { id: 10005, name: '张三5', role: '开发工程师' },
+        { id: 10006, name: '李四6', role: '测试工程师' },
+        { id: 10007, name: '王五7', role: '测试工程师' },
+        { id: 10008, name: '赵六8', role: '开发工程师' },
+        { id: 10009, name: '张三9', role: '开发工程师' },
+        { id: 100010, name: '李四10', role: '产品经理' }
       ]
     }
 
@@ -53,7 +53,7 @@ export default Vue.extend({
   created () {
     this.gridOptions.columns = [
       { type: 'seq', width: 70 },
-      { field: 'name', title: 'Name', minWidth: 200 },
+      { field: 'name', title: '姓名', minWidth: 200 },
       {
         title: '按钮1',
         width: 200,

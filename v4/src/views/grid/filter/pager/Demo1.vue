@@ -43,29 +43,29 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   pagerConfig: pageVO,
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name', minWidth: 300 },
+    { field: 'name', title: '姓名', minWidth: 300 },
     {
       field: 'role',
-      title: 'Role',
+      title: '岗位',
       width: 240,
       filters: [
-        { label: 'Develop', value: 'Develop' },
-        { label: 'Test', value: 'Test' },
-        { label: 'PM', value: 'PM' },
-        { label: 'Designer', value: 'Designer' }
+        { label: '开发工程师', value: '开发工程师' },
+        { label: '测试工程师', value: '测试工程师' },
+        { label: '产品经理', value: '产品经理' },
+        { label: '设计师', value: '设计师' }
       ]
     },
     {
       field: 'sex',
-      title: 'Sex',
+      title: '性别',
       width: 200,
       filters: [
-        { label: 'Man', value: 'Man' },
-        { label: 'Women', value: 'Women' }
+        { label: '男', value: '男' },
+        { label: '女', value: '女' }
       ]
     },
-    { field: 'age', title: 'Age', width: 200 },
-    { field: 'address', title: 'Address', width: 300 }
+    { field: 'age', title: '年龄', width: 200 },
+    { field: 'address', title: '地址', width: 300 }
   ],
   data: []
 })
@@ -73,36 +73,36 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
 // 模拟后端接口
 const loadList = () => {
   const mockList = [
-    { id: 10001, name: 'Test1', role: 'Develop', sex: 'Man', age: 28, num: '3.8', num2: '3.8', address: 'test abc' },
-    { id: 10002, name: 'Test2', role: 'Test', sex: 'Women', age: 22, num: '511', num2: '511', address: 'Guangzhou' },
-    { id: 10003, name: 'Test3', role: 'PM', sex: 'Man', age: 32, num: '12.8', num2: '12.8', address: 'Shanghai' },
-    { id: 10004, name: 'Test4', role: 'Designer', sex: 'Women', age: 23, num: '103', num2: '103', address: 'test abc' },
-    { id: 10005, name: 'Test5', role: 'Develop', sex: 'Women', age: 30, num: '56', num2: '56', address: 'Shanghai' },
-    { id: 10006, name: 'Test6', role: 'Designer', sex: 'Women', age: 21, num: '49', num2: '49', address: 'test abc' },
-    { id: 10007, name: 'Test7', role: 'Test', sex: 'Man', age: 29, num: '400.9', num2: '400.9', address: 'test abc' },
-    { id: 10008, name: 'Test8', role: 'Develop', sex: 'Man', age: 48, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10009, name: 'Test9', role: 'Develop', sex: 'Man', age: 35, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10010, name: 'Test10', role: 'Develop', sex: 'Women', age: 29, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10011, name: 'Test11', role: 'Develop', sex: 'Man', age: 35, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10012, name: 'Test12', role: 'Test', sex: 'Man', age: 35, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10013, name: 'Test13', role: 'Develop', sex: 'Man', age: 23, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10014, name: 'Test14', role: 'Develop', sex: 'Women', age: 21, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10015, name: 'Test15', role: 'Develop', sex: 'Women', age: 35, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10016, name: 'Test16', role: 'Test', sex: 'Man', age: 35, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10017, name: 'Test17', role: 'Develop', sex: 'Man', age: 28, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10018, name: 'Test18', role: 'PM', sex: 'Women', age: 35, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10019, name: 'Test19', role: 'Designer', sex: 'Man', age: 35, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10020, name: 'Test20', role: 'Develop', sex: 'Man', age: 35, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10021, name: 'Test21', role: 'Designer', sex: 'Man', age: 51, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10022, name: 'Test22', role: 'PM', sex: 'Women', age: 64, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10023, name: 'Test23', role: 'PM', sex: 'Man', age: 67, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10024, name: 'Test24', role: 'Develop', sex: 'Women', age: 45, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10023, name: 'Test25', role: 'PM', sex: 'Man', age: 35, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10025, name: 'Test23', role: 'Develop', sex: 'Man', age: 59, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10026, name: 'Test26', role: 'Designer', sex: 'Women', age: 53, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10027, name: 'Test27', role: 'Develop', sex: 'Man', age: 35, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10028, name: 'Test28', role: 'Designer', sex: 'Man', age: 30, num: '5000', num2: '5000', address: 'test abc' },
-    { id: 10029, name: 'Test29', role: 'Test', sex: 'Man', age: 25, num: '5000', num2: '5000', address: 'test abc' }
+    { id: 10001, name: '张三1', role: '开发工程师', sex: '男', age: 28, num: '3.8', num2: '3.8', address: '上海市浦东新区' },
+    { id: 10002, name: '李四2', role: '测试工程师', sex: '女', age: 22, num: '511', num2: '511', address: '广州市天河区' },
+    { id: 10003, name: '王五3', role: '产品经理', sex: '男', age: 32, num: '12.8', num2: '12.8', address: '上海市浦东新区' },
+    { id: 10004, name: '赵六4', role: '设计师', sex: '女', age: 23, num: '103', num2: '103', address: '上海市浦东新区' },
+    { id: 10005, name: '张三5', role: '开发工程师', sex: '女', age: 30, num: '56', num2: '56', address: '上海市浦东新区' },
+    { id: 10006, name: '李四6', role: '设计师', sex: '女', age: 21, num: '49', num2: '49', address: '上海市浦东新区' },
+    { id: 10007, name: '王五7', role: '测试工程师', sex: '男', age: 29, num: '400.9', num2: '400.9', address: '上海市浦东新区' },
+    { id: 10008, name: '赵六8', role: '开发工程师', sex: '男', age: 48, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10009, name: '张三9', role: '开发工程师', sex: '男', age: 35, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10010, name: '李四10', role: '开发工程师', sex: '女', age: 29, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10011, name: '王五11', role: '开发工程师', sex: '男', age: 35, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10012, name: '赵六12', role: '测试工程师', sex: '男', age: 35, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10013, name: '张三13', role: '开发工程师', sex: '男', age: 23, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10014, name: '李四14', role: '开发工程师', sex: '女', age: 21, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10015, name: '王五15', role: '开发工程师', sex: '女', age: 35, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10016, name: '赵六16', role: '测试工程师', sex: '男', age: 35, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10017, name: '张三17', role: '开发工程师', sex: '男', age: 28, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10018, name: '李四18', role: '产品经理', sex: '女', age: 35, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10019, name: '王五19', role: '设计师', sex: '男', age: 35, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10020, name: '赵六20', role: '开发工程师', sex: '男', age: 35, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10021, name: '张三21', role: '设计师', sex: '男', age: 51, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10022, name: '李四22', role: '产品经理', sex: '女', age: 64, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10023, name: '王五23', role: '产品经理', sex: '男', age: 67, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10024, name: '赵六24', role: '开发工程师', sex: '女', age: 45, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10023, name: '张三25', role: '产品经理', sex: '男', age: 35, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10025, name: '王五23', role: '开发工程师', sex: '男', age: 59, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10026, name: '李四26', role: '设计师', sex: '女', age: 53, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10027, name: '王五27', role: '开发工程师', sex: '男', age: 35, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10028, name: '赵六28', role: '设计师', sex: '男', age: 30, num: '5000', num2: '5000', address: '上海市浦东新区' },
+    { id: 10029, name: '张三29', role: '测试工程师', sex: '男', age: 25, num: '5000', num2: '5000', address: '上海市浦东新区' }
   ]
 
   gridOptions.loading = true

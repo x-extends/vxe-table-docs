@@ -57,13 +57,13 @@ export default Vue.extend({
       ],
       columns: [
         { field: 'seq', type: 'seq', width: 70, fixed: 'left' },
-        { field: 'name', title: 'Name', minWidth: 300 },
+        { field: 'name', title: '姓名', minWidth: 300 },
         {
           title: '分组1',
           children: [
-            { field: 'role', title: 'Role', minWidth: 300 },
-            { field: 'sex', title: 'Sex', minWidth: 300 },
-            { field: 'age', title: 'Age', minWidth: 300 }
+            { field: 'role', title: '岗位', minWidth: 300 },
+            { field: 'sex', title: '性别', minWidth: 300 },
+            { field: 'age', title: '年龄', minWidth: 300 }
           ]
         },
         {
@@ -188,11 +188,11 @@ export default Vue.extend({
       for (let i = 0; i < size; i++) {
         dataList.push({
           id: 10000 + i,
-          name: 'Test' + i,
-          role: i % 3 ? 'Developer' : ' DeveloperDeveloper DeveloperDeveloper DeveloperDeveloper DeveloperDeveloper DeveloperDeveloper',
+          name: ['张三', '李四', '王五', '赵六'][i % 4] + (i + 1),
+          role: i % 3 ? '开发工程师' : ' 开发工程师开发工程师 开发工程师开发工程师 开发工程师开发工程师 开发工程师开发工程师 开发工程师开发工程师',
           sex: '男',
           age: 20,
-          address: 'Address abc',
+          address: '上海市浦东新区',
           col90: '90-' + i,
           col91: '91-' + i,
           col92: '92-' + i,

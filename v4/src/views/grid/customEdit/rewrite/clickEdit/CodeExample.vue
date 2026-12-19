@@ -3,7 +3,7 @@
     <CodeLight path="grid/customEdit/rewrite/clickEdit/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="点击编辑">
-          放弃内置的行编辑功能，通过自定义实现点击单元格编辑功能
+          <div>放弃内置的行编辑功能，通过自定义实现点击单元格编辑功能</div>
         </vxe-tip>
         <vxe-tip status="error" title="小提示">
           <div>放弃内置的编辑功能后，将不能使用内置的 CRUD 相关的所有方法及数据校验等功能</div>
@@ -13,8 +13,8 @@
 
     <CodeLight path="grid/customEdit/rewrite/clickEdit/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          通过条件控制是否允许编辑
+        <vxe-tip status="primary" title="通过条件控制是否允许编辑">
+          <div>通过条件控制是否允许编辑</div>
         </vxe-tip>
         <vxe-tip status="error" title="小提示">
           <div>放弃内置的编辑功能后，将不能使用内置的 CRUD 相关的所有方法及数据校验等功能</div>

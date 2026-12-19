@@ -30,9 +30,9 @@ export default Vue.extend({
         multiple: true
       },
       options: [
-        { label: 'Develop', value: 'develop' },
-        { label: 'Test', value: 'test' },
-        { label: 'PM', value: 'pm' }
+        { label: '开发工程师', value: 'develop' },
+        { label: '测试工程师', value: 'test' },
+        { label: '产品经理', value: 'pm' }
       ]
     }
 
@@ -54,19 +54,19 @@ export default Vue.extend({
       columns: [
         { type: 'checkbox', width: 60 },
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name', editRender: { name: 'VxeInput' } },
-        { field: 'roleList', title: 'Role', editRender: roleListEditRender },
-        { field: 'sex', title: 'Sex', editRender: { name: 'VxeInput' } },
-        { field: 'age', title: 'Age', editRender: { name: 'VxeInput' } },
-        { field: 'date', title: 'Date', editRender: { name: 'VxeInput' } }
+        { field: 'name', title: '姓名', editRender: { name: 'VxeInput' } },
+        { field: 'roleList', title: '岗位', editRender: roleListEditRender },
+        { field: 'sex', title: '性别', editRender: { name: 'VxeInput' } },
+        { field: 'age', title: '年龄', editRender: { name: 'VxeInput' } },
+        { field: 'date', title: '日期', editRender: { name: 'VxeInput' } }
       ],
       data: [
-        { id: 10001, name: 'Test1', roleList: ['develop'], sex: '0', age: 28, address: 'test abc' },
-        { id: 10002, name: '', roleList: ['develop', 'test'], sex: '1', age: 22, address: 'Guangzhou' },
-        { id: 10003, name: 'Test3', roleList: ['pm'], sex: '', age: 32, address: 'Shanghai' },
-        { id: 10004, name: 'Test4', roleList: ['develop'], sex: '', age: 23, address: 'test abc' },
-        { id: 10005, name: '', roleList: [], sex: '1', age: 30, address: 'Shanghai' },
-        { id: 10006, name: 'Test6', roleList: ['pm'], sex: '1', age: 21, address: 'test abc' }
+        { id: 10001, name: '张三1', roleList: ['develop'], sex: '0', age: 28, address: '上海市浦东新区' },
+        { id: 10002, name: '', roleList: ['develop', 'test'], sex: '1', age: 22, address: '广州市天河区' },
+        { id: 10003, name: '王五3', roleList: ['pm'], sex: '', age: 32, address: '上海市浦东新区' },
+        { id: 10004, name: '赵六4', roleList: ['develop'], sex: '', age: 23, address: '上海市浦东新区' },
+        { id: 10005, name: '', roleList: [], sex: '1', age: 30, address: '上海市浦东新区' },
+        { id: 10006, name: '李四6', roleList: ['pm'], sex: '1', age: 21, address: '上海市浦东新区' }
       ]
     }
 

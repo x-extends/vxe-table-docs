@@ -51,14 +51,14 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name', minWidth: 200 },
+    { field: 'name', title: '姓名', minWidth: 200 },
     { field: 'hobby1', title: '只读', width: 300, cellRender: hobby1CellRender },
     { field: 'hobby2', title: '编辑', width: 300, cellRender: hobby2CellRender }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'Develop', hobby1: '', hobby2: '3' },
-    { id: 10002, name: 'Test2', role: 'Test', hobby1: '2', hobby2: '' },
-    { id: 10003, name: 'Test3', role: 'PM', hobby1: '1', hobby2: '2' }
+    { id: 10001, name: '张三1', role: '开发工程师', hobby1: '', hobby2: '3' },
+    { id: 10002, name: '李四2', role: '测试工程师', hobby1: '2', hobby2: '' },
+    { id: 10003, name: '王五3', role: '产品经理', hobby1: '1', hobby2: '2' }
   ]
 })
 </script>

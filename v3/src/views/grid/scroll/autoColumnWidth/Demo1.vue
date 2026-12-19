@@ -33,13 +33,13 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name', width: 'auto' },
-        { field: 'nickname', title: 'Nickname', width: 'auto' },
-        { field: 'role', title: 'Role', width: 'auto' },
-        { field: 'sex', title: 'Sex', width: 80 },
-        { field: 'age', title: 'Age', width: 80 },
-        { field: 'date', title: 'date', minWidth: 120 },
-        { field: 'address', title: 'Address', minWidth: 120 }
+        { field: 'name', title: '姓名', width: 'auto' },
+        { field: 'nickname', title: '昵称', width: 'auto' },
+        { field: 'role', title: '岗位', width: 'auto' },
+        { field: 'sex', title: '性别', width: 80 },
+        { field: 'age', title: '年龄', width: 80 },
+        { field: 'date', title: '日期', minWidth: 120 },
+        { field: 'address', title: '地址', minWidth: 120 }
       ],
       data: []
     }
@@ -58,13 +58,13 @@ export default Vue.extend({
       for (let i = 0; i < size; i++) {
         dataList.push({
           id: 10000 + i,
-          name: i === 30 ? `TestTestTest${i}` : i === 50 ? `TTTTTTTTTTTTTTTTTTTTT${i}` : `Test${i}`,
+          name: i === 30 ? `张三张三张三${i}` : i === 50 ? `TTTTTTTTTTTTTTTTTTTTT${i}` : `${['张三', '李四', '王五', '赵六'][i % 4]}${i + 1}`,
           nickname: i === 100 ? `NameNameNameNameName${i}` : i === 120 ? `UUUUUUUUUUUUUUUUUUUUUUUUUUUU${i}` : `Name${i}`,
-          role: i === 130 ? `DeveloperDeveloperDeveloper${i}` : i === 150 ? `DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD${i}` : `Developer${i}`,
+          role: i === 130 ? `开发工程师开发工程师开发工程师${i}` : i === 150 ? `DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD${i}` : `开发工程师${i}`,
           sex: '男',
           age: 18,
           date: '2018-01-01',
-          address: 'address'
+          address: '上海市浦东新区'
         })
       }
       this.gridOptions.data = dataList

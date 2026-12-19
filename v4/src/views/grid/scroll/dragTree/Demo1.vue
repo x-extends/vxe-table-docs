@@ -48,8 +48,8 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   columns: [
     { type: 'checkbox', width: 60 },
     { type: 'seq', width: 300, treeNode: true, dragSort: true },
-    { field: 'id', title: 'Id' },
-    { field: 'name', title: 'Name' }
+    { field: 'id', title: 'ID' },
+    { field: 'name', title: '姓名' }
   ],
   data: []
 })

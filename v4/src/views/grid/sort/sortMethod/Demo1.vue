@@ -42,9 +42,9 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name' },
-    { field: 'role', title: 'Role', sortable: true },
-    { field: 'num', title: 'Num', sortable: true },
+    { field: 'name', title: '姓名' },
+    { field: 'role', title: '岗位', sortable: true },
+    { field: 'num', title: '数量', sortable: true },
     { field: 'num2', title: 'Num2', sortable: true }
   ],
   data: [

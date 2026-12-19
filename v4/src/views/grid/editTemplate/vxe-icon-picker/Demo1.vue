@@ -41,12 +41,12 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name', minWidth: 180, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
+    { field: 'name', title: '姓名', minWidth: 180, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
     { field: 'icon', title: '图标', width: 100, editRender: {}, slots: { edit: 'icon_edit', default: 'icon_default' } }
   ],
   data: [
-    { id: 10001, name: 'Test1', icon: '', iconList: [] },
-    { id: 10002, name: 'Test2', icon: 'vxe-icon-home', iconList: [] }
+    { id: 10001, name: '张三1', icon: '', iconList: [] },
+    { id: 10002, name: '李四2', icon: 'vxe-icon-home', iconList: [] }
   ]
 })
 </script>

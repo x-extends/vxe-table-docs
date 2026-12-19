@@ -33,16 +33,16 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name' },
-    { field: 'sex', title: 'Sex' },
-    { field: 'age', title: 'Age' },
-    { field: 'address', title: 'Address', showOverflow: true }
+    { field: 'name', title: '姓名' },
+    { field: 'sex', title: '性别' },
+    { field: 'age', title: '年龄' },
+    { field: 'address', title: '地址', showOverflow: true }
   ],
   data: [
-    { name: 'Test1', role: 'Develop', sex: 'Man', age: 28, content: 'test abc' },
-    { name: 'Test2', role: 'Test', sex: 'Women', age: 41, content: 'Guangzhou' },
-    { name: 'Test3', role: 'PM', sex: 'Man', age: 32, content: 'Shanghai' },
-    { name: 'Test4', role: 'Designer', sex: 'Women', age: 24, content: 'Shanghai' }
+    { name: '张三1', role: '开发工程师', sex: '男', age: 28, content: '上海市浦东新区' },
+    { name: '李四2', role: '测试工程师', sex: '女', age: 41, content: '广州市天河区' },
+    { name: '王五3', role: '产品经理', sex: '男', age: 32, content: '上海市浦东新区' },
+    { name: '赵六4', role: '设计师', sex: '女', age: 24, content: '上海市浦东新区' }
   ]
 })
 

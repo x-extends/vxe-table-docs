@@ -38,8 +38,8 @@ export default Vue.extend({
           startAndEnd: []
         },
         items: [
-          { field: 'name', title: 'Name', itemRender: { name: 'VxeInput' } },
-          { field: 'num', title: 'Num', itemRender: { name: 'VxeNumberInput' } },
+          { field: 'name', title: '姓名', itemRender: { name: 'VxeInput' } },
+          { field: 'num', title: '数量', itemRender: { name: 'VxeNumberInput' } },
           { field: 'startAndEnd', title: '开始日期-结束日期', itemRender: { name: 'VxeDateRangePicker' } },
           {
             itemRender: {
@@ -54,20 +54,20 @@ export default Vue.extend({
       },
       columns: [
         { field: 'seq', type: 'seq', width: 70 },
-        { field: 'name', title: 'Name' },
-        { field: 'sex', title: 'Sex' },
-        { field: 'num', title: 'Num' },
-        { field: 'address', title: 'Address' }
+        { field: 'name', title: '姓名' },
+        { field: 'sex', title: '性别' },
+        { field: 'num', title: '数量' },
+        { field: 'address', title: '地址' }
       ],
       data: [
-        { id: '10001', name: 'Test1', role: 'Develop', sex: 'Man', num: '28', address: 'test abc', startAndEnd: [] },
-        { id: '10002', name: 'Test2', role: 'Test', sex: 'Women', num: '22', address: 'Guangzhou', startAndEnd: [] },
-        { id: '10003', name: 'Test3', role: 'PM', sex: 'Man', num: '32', address: 'Shanghai', startAndEnd: [] },
-        { id: '10004', name: 'Test4', role: 'Designer', sex: 'Women', num: '24', address: 'Shanghai', startAndEnd: [] },
-        { id: '10005', name: 'Test5', role: 'Develop', sex: 'Man', num: '42', address: 'Guangzhou', startAndEnd: [] },
-        { id: '10006', name: 'Test6', role: 'Test', sex: 'Women', num: '39', address: 'Shanghai', startAndEnd: [] },
-        { id: '10007', name: 'Test7', role: 'Develop', sex: 'Man', num: '46', address: 'Shanghai', startAndEnd: [] },
-        { id: '10008', name: 'Test8', role: 'PM', sex: 'Women', num: '49', address: 'Guangzhou', startAndEnd: [] }
+        { id: '10001', name: '张三1', role: '开发工程师', sex: '男', num: '28', address: '上海市浦东新区', startAndEnd: [] },
+        { id: '10002', name: '李四2', role: '测试工程师', sex: '女', num: '22', address: '广州市天河区', startAndEnd: [] },
+        { id: '10003', name: '王五3', role: '产品经理', sex: '男', num: '32', address: '上海市浦东新区', startAndEnd: [] },
+        { id: '10004', name: '赵六4', role: '设计师', sex: '女', num: '24', address: '上海市浦东新区', startAndEnd: [] },
+        { id: '10005', name: '张三5', role: '开发工程师', sex: '男', num: '42', address: '广州市天河区', startAndEnd: [] },
+        { id: '10006', name: '李四6', role: '测试工程师', sex: '女', num: '39', address: '上海市浦东新区', startAndEnd: [] },
+        { id: '10007', name: '王五7', role: '开发工程师', sex: '男', num: '46', address: '上海市浦东新区', startAndEnd: [] },
+        { id: '10008', name: '赵六8', role: '产品经理', sex: '女', num: '49', address: '广州市天河区', startAndEnd: [] }
       ]
     }
 

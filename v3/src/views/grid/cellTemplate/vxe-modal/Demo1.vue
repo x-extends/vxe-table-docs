@@ -71,7 +71,7 @@ export default Vue.extend({
       },
       columns: [
         { type: 'radio', width: 60 },
-        { field: 'name', title: '名称' },
+        { field: 'name', title: '姓名' },
         { field: 'price', title: '价格' }
       ],
       data: [

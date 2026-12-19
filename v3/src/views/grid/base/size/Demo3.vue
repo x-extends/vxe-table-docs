@@ -25,11 +25,11 @@ export default Vue.extend({
         { type: 'seq', width: 70 },
         { type: 'radio', width: 60 },
         { type: 'checkbox', width: 60 },
-        { field: 'name', title: 'Name' },
-        { field: 'age', title: 'Age', sortable: true },
+        { field: 'name', title: '姓名' },
+        { field: 'age', title: '年龄', sortable: true },
         {
           field: 'sex',
-          title: 'Sex',
+          title: '性别',
           filters: [
             { value: '0', label: '女' },
             { value: '1', label: '男' }
@@ -45,12 +45,12 @@ export default Vue.extend({
             { value: '1', label: '男' }
           ]
         },
-        { field: 'address', title: 'Address', showOverflow: true }
+        { field: 'address', title: '地址', showOverflow: true }
       ],
       data: [
-        { id: 10001, name: 'Test1', role: 'Develop', sex: 'Man', age: 28, address: 'test abc' },
-        { id: 10002, name: 'Test2', role: 'Test', sex: 'Women', age: 22, address: 'Guangzhou' },
-        { id: 10003, name: 'Test3', role: 'Develop', sex: 'Women', age: 23, address: 'Guangzhou' }
+        { id: 10001, name: '张三1', role: '开发工程师', sex: '男', age: 28, address: '上海市浦东新区' },
+        { id: 10002, name: '李四2', role: '测试工程师', sex: '女', age: 22, address: '广州市天河区' },
+        { id: 10003, name: '王五3', role: '开发工程师', sex: '女', age: 23, address: '广州市天河区' }
       ]
     }
 

@@ -68,12 +68,12 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70, fixed: 'left' },
-    { field: 'name', title: 'Name', minWidth: 100 },
-    { field: 'nickname', title: 'Nickname', width: 200 },
-    { field: 'sex', title: 'Sex', width: 100 },
-    { field: 'age', title: 'Age', width: 100 },
-    { field: 'num', title: 'Num', width: 100 },
-    { field: 'time', title: 'Time', width: 100 },
+    { field: 'name', title: '姓名', minWidth: 100 },
+    { field: 'nickname', title: '昵称', width: 200 },
+    { field: 'sex', title: '性别', width: 100 },
+    { field: 'age', title: '年龄', width: 100 },
+    { field: 'num', title: '数量', width: 100 },
+    { field: 'time', title: '时间', width: 100 },
     { field: 'attr1', title: 'Attr1', width: 150 },
     { field: 'attr2', title: 'Attr2', width: 200 },
     { field: 'attr3', title: 'Attr3', width: 150 },
@@ -88,7 +88,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     { field: 'attr12', title: 'Attr12', width: 150 },
     { field: 'attr13', title: 'Attr13', width: 250 },
     { field: 'attr14', title: 'Attr14', width: 150 },
-    { field: 'address', title: 'Address', width: 200 }
+    { field: 'address', title: '地址', width: 200 }
   ],
   data: []
 })
@@ -99,14 +99,14 @@ const loadList = (size = 200) => {
   for (let i = 0; i < size; i++) {
     dataList.push({
       id: 10000 + i,
-      name: 'Test' + i,
+      name: ['张三', '李四', '王五', '赵六'][i % 4] + (i + 1),
       nickname: 'nickname' + i,
-      role: 'Developer',
+      role: '开发工程师',
       sex: '女',
       age: 18,
       num: 100000 + i,
       time: 10000000 + i,
-      address: 'address' + i,
+      address: ['上海市浦东新区', '广州市天河区', '深圳市南山区'][i % 3],
       attr1: 'attr1' + i,
       attr2: 'attr2' + i,
       attr3: 'attr3' + i,

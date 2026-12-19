@@ -77,14 +77,14 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name', minWidth: 180 },
+        { field: 'name', title: '姓名', minWidth: 180 },
         { field: 'fileList2', title: '上传附件', width: 300, cellRender: fileList2CellRender },
         { field: 'imgList2', title: '上传图片', width: 210, cellRender: imgList2CellRender }
       ],
       data: [
         {
           id: 10001,
-          name: 'Test1',
+          name: '张三1',
           imgList2: [],
           fileList2: [
             { name: 'fj562.png', url: 'https://vxeui.com/resource/img/fj562.png' }
@@ -92,7 +92,7 @@ export default Vue.extend({
         },
         {
           id: 10002,
-          name: 'Test2',
+          name: '李四2',
           imgList2: [
             { name: 'fj562.png', url: 'https://vxeui.com/resource/img/fj562.png' },
             { name: 'fj573.jpeg', url: 'https://vxeui.com/resource/img/fj573.jpeg' }
@@ -101,7 +101,7 @@ export default Vue.extend({
         },
         {
           id: 10003,
-          name: 'Test3',
+          name: '王五3',
           imgList2: [
             { name: 'fj577.jpg', url: 'https://vxeui.com/resource/img/fj577.jpg' }
           ],

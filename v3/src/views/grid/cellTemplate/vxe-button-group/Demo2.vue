@@ -25,9 +25,9 @@ export default Vue.extend({
       },
       columns: [],
       data: [
-        { id: 10001, name: 'Test1', role: 'Develop' },
-        { id: 10002, name: 'Test2', role: 'Test' },
-        { id: 10003, name: 'Test3', role: 'PM' }
+        { id: 10001, name: '张三1', role: '开发工程师' },
+        { id: 10002, name: '李四2', role: '测试工程师' },
+        { id: 10003, name: '王五3', role: '产品经理' }
       ]
     }
 
@@ -46,7 +46,7 @@ export default Vue.extend({
   created () {
     this.gridOptions.columns = [
       { type: 'seq', width: 70 },
-      { field: 'name', title: 'Name', minWidth: 200 },
+      { field: 'name', title: '姓名', minWidth: 200 },
       {
         title: '按钮组',
         width: 200,

@@ -27,9 +27,9 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   height: 300,
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name' },
-    { field: 'sex', title: 'Sex' },
-    { field: 'age', title: 'Age' }
+    { field: 'name', title: '姓名' },
+    { field: 'sex', title: '性别' },
+    { field: 'age', title: '年龄' }
   ],
   data: []
 })
@@ -63,11 +63,11 @@ const list: RowVO[] = []
 for (let i = 0; i < 100; i++) {
   list.push({
     id: 10001 + i,
-    name: 'Test1',
-    role: 'Develop',
+    name: '张三1',
+    role: '开发工程师',
     age: 66,
-    sex: 'Man',
-    address: 'test abc'
+    sex: '男',
+    address: '上海市浦东新区'
   })
 }
 gridOptions.data = list

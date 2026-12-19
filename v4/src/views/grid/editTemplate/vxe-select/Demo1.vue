@@ -54,14 +54,14 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name', minWidth: 200, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
+    { field: 'name', title: '姓名', minWidth: 200, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
     { field: 'sex', title: '下拉框', width: 200, editRender: {}, slots: { edit: 'edit_sex', default: 'default_sex' } },
     { field: 'sexList', title: '下拉框多选', width: 200, editRender: {}, slots: { edit: 'edit_sexList', default: 'default_sexList' } }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'role2', sex: '', sexList: [], type: '', typeList: [] },
-    { id: 10002, name: 'Test2', role: 'role10', sex: 'Women', sexList: ['Man', 'Women'], type: '2-1', typeList: ['1-2', '2-1'] },
-    { id: 10003, name: 'Test3', role: 'role200', sex: 'Man', sexList: [], type: '', typeList: [] }
+    { id: 10001, name: '张三1', role: 'role2', sex: '', sexList: [], type: '', typeList: [] },
+    { id: 10002, name: '李四2', role: 'role10', sex: '女', sexList: ['男', '女'], type: '2-1', typeList: ['1-2', '2-1'] },
+    { id: 10003, name: '王五3', role: 'role200', sex: '男', sexList: [], type: '', typeList: [] }
   ]
 })
 
@@ -78,8 +78,8 @@ const formatSexLabel = (sexList: string[]) => {
 // 模拟后端接口
 setTimeout(() => {
   sexOptions.value = [
-    { label: '女', value: 'Women' },
-    { label: '男', value: 'Man' }
+    { label: '女', value: '女' },
+    { label: '男', value: '男' }
   ]
 }, 300)
 </script>

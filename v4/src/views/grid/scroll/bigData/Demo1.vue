@@ -44,10 +44,10 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   columns: [
     { type: 'checkbox', width: 60 },
     { type: 'seq', title: '序号', width: 100 },
-    { field: 'name', title: 'Name', minWidth: 180 },
-    { field: 'role', title: 'Role', width: 200 },
-    { field: 'num', title: 'Num', width: 200 },
-    { field: 'address', title: 'Address', width: 200 }
+    { field: 'name', title: '姓名', minWidth: 180 },
+    { field: 'role', title: '岗位', width: 200 },
+    { field: 'num', title: '数量', width: 200 },
+    { field: 'address', title: '地址', width: 200 }
   ],
   data: []
 })
@@ -61,9 +61,9 @@ const loadList = (size = 200) => {
       dataList.push({
         id: i,
         name: `名称${i} 名称名称 称`,
-        role: `role ${i}`,
+        role: ['开发工程师', '测试工程师', '产品经理', '设计师'][i % 4],
         num: 20,
-        address: 'shenzhen shen'
+        address: '深圳市南山区 shen'
       })
     }
 

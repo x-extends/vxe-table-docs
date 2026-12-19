@@ -34,15 +34,15 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name', minWidth: 180, editRender: { name: 'VxeInput' } },
+    { field: 'name', title: '姓名', minWidth: 180, editRender: { name: 'VxeInput' } },
     { field: 'date', title: '日期', width: 180, editRender: { name: 'VxeDatePicker', props: { type: 'date' } } },
     { field: 'datetime', title: '日期带时间', width: 180, editRender: { name: 'VxeDatePicker', props: { type: 'datetime' } } },
     { field: 'time', title: '时间', width: 180, editRender: { name: 'VxeDatePicker', props: { type: 'time' } } }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'Develop', date: '', time: '', year: '', quarter: '', month: '', week: '', datetime: '', address: 'test abc' },
-    { id: 10002, name: 'Test2', role: 'Test', date: '', time: '', year: '', quarter: '', month: '', week: '', datetime: '', address: 'Guangzhou' },
-    { id: 10003, name: 'Test3', role: 'PM', date: '2024-06-06', time: '10:30', year: '2024', quarter: '2024-01-01', month: '2024-06', week: '2024-06-03', datetime: '2024-06-06 10:30:45', address: 'Shanghai' }
+    { id: 10001, name: '张三1', role: '开发工程师', date: '', time: '', year: '', quarter: '', month: '', week: '', datetime: '', address: '上海市浦东新区' },
+    { id: 10002, name: '李四2', role: '测试工程师', date: '', time: '', year: '', quarter: '', month: '', week: '', datetime: '', address: '广州市天河区' },
+    { id: 10003, name: '王五3', role: '产品经理', date: '2024-06-06', time: '10:30', year: '2024', quarter: '2024-01-01', month: '2024-06', week: '2024-06-03', datetime: '2024-06-06 10:30:45', address: '上海市浦东新区' }
   ]
 })
 </script>

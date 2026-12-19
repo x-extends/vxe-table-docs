@@ -35,9 +35,9 @@ export default Vue.extend({
       columns: [
         { type: 'seq', width: 80 },
         { field: 'id', title: 'ID', width: 120 },
-        { field: 'name', title: 'Name' },
-        { field: 'role', title: 'Role' },
-        { field: 'sex', title: 'Sex', width: 100 }
+        { field: 'name', title: '姓名' },
+        { field: 'role', title: '岗位' },
+        { field: 'sex', title: '性别', width: 100 }
       ],
       data: []
     }
@@ -61,8 +61,8 @@ export default Vue.extend({
           this.rowKey++
           dataList.push({
             id: `${this.rowKey}`,
-            name: 'Test' + this.rowKey,
-            role: 'Developer' + this.rowKey,
+            name: '张三' + this.rowKey,
+            role: '开发工程师' + this.rowKey,
             sex: '男'
           })
         }

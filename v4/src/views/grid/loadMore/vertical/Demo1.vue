@@ -32,9 +32,9 @@ const gridOptions = reactive<VxeWithRequired<VxeGridProps<RowVO>, 'data'>>({
   columns: [
     { type: 'seq', width: 80 },
     { field: 'id', title: 'ID', width: 120 },
-    { field: 'name', title: 'Name' },
-    { field: 'role', title: 'Role' },
-    { field: 'sex', title: 'Sex', width: 100 }
+    { field: 'name', title: '姓名' },
+    { field: 'role', title: '岗位' },
+    { field: 'sex', title: '性别', width: 100 }
   ],
   data: []
 })
@@ -54,8 +54,8 @@ const loadList = (size = 200) => {
       rowKey++
       dataList.push({
         id: `${rowKey}`,
-        name: 'Test' + rowKey,
-        role: 'Developer' + rowKey,
+        name: ['张三', '李四', '王五', '赵六'][(rowKey - 1) % 4] + rowKey,
+        role: ['开发工程师', '测试工程师', '产品经理', '设计师'][(rowKey - 1) % 4],
         sex: '男'
       })
     }

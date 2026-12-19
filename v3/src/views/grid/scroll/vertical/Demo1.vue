@@ -33,13 +33,13 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name' },
-        { field: 'nickname', title: 'Nickname' },
-        { field: 'role', title: 'Role' },
-        { field: 'sex', title: 'Sex' },
-        { field: 'age', title: 'Age' },
-        { field: 'date', title: 'date' },
-        { field: 'address', title: 'Address' }
+        { field: 'name', title: '姓名' },
+        { field: 'nickname', title: '昵称' },
+        { field: 'role', title: '岗位' },
+        { field: 'sex', title: '性别' },
+        { field: 'age', title: '年龄' },
+        { field: 'date', title: '日期' },
+        { field: 'address', title: '地址' }
       ],
       data: []
     }
@@ -55,13 +55,13 @@ export default Vue.extend({
       for (let i = 0; i < size; i++) {
         dataList.push({
           id: 10000 + i,
-          name: 'Test' + i,
+          name: ['张三', '李四', '王五', '赵六'][i % 4] + (i + 1),
           nickname: 'Name' + i,
-          role: 'Developer',
+          role: '开发工程师',
           sex: '男',
           age: 18,
           date: '2018-01-01',
-          address: 'address'
+          address: '上海市浦东新区'
         })
       }
       this.gridOptions.data = dataList

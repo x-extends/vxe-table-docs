@@ -63,14 +63,14 @@ export default Vue.extend({
           fixed: 'left',
           children: [
             { type: 'seq', width: 70, fixed: 'left' },
-            { field: 'name', title: 'Name', width: 140, fixed: 'left' }
+            { field: 'name', title: '姓名', width: 140, fixed: 'left' }
           ]
         },
         {
           title: '更多信息',
           children: [
-            { field: 'role', title: 'Role', width: 300 },
-            { field: 'num', title: 'Num', width: 200 },
+            { field: 'role', title: '岗位', width: 300 },
+            { field: 'num', title: '数量', width: 200 },
             {
               title: '详细信息',
               children: [
@@ -84,7 +84,7 @@ export default Vue.extend({
                 { field: 'attr8', title: 'Attr8', width: 500 },
                 { field: 'attr9', title: 'Attr9', width: 600 },
                 { field: 'attr10', title: 'Attr10', width: 500 },
-                { field: 'age', title: 'Age', width: 200 }
+                { field: 'age', title: '年龄', width: 200 }
               ]
             }
           ]
@@ -103,8 +103,8 @@ export default Vue.extend({
           title: '额外信息',
           fixed: 'right',
           children: [
-            { field: 'sex', title: 'Sex', fixed: 'right', width: 100 },
-            { field: 'address', title: 'Address', fixed: 'right', width: 140 }
+            { field: 'sex', title: '性别', fixed: 'right', width: 100 },
+            { field: 'address', title: '地址', fixed: 'right', width: 140 }
           ]
         }
       ],
@@ -149,11 +149,11 @@ export default Vue.extend({
         list.push(
           {
             id: 10000 + i,
-            name: 'Test' + i,
-            role: i % 5 ? 'Test' : 'Develop',
-            sex: i % 4 ? 'Women' : 'Man',
+            name: ['张三', '李四', '王五', '赵六'][i % 4] + (i + 1),
+            role: i % 5 ? '测试工程师' : '开发工程师',
+            sex: i % 4 ? '女' : '男',
             age: i % 3 ? 46 : 28,
-            address: 'test abc',
+            address: '上海市浦东新区',
             attr1: '',
             attr2: '',
             attr3: '',

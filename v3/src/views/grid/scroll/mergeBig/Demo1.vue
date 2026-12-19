@@ -122,7 +122,7 @@ export default Vue.extend({
         const list: RowVO[] = []
         for (let i = 0; i < rowSize; i++) {
           list.push(
-            { id: 10001 + i, a: `Test${i}`, b: 'Develop', c: 'Man', d: `${10 + i}`, e: `${(10 + i) % 66}`, f: 'Shengzhen', g: '', h: `h${i}`, i: `i${i}`, j: `j${i}`, k: `k${i}`, l: `l${i}` }
+            { id: 10001 + i, a: `${['张三', '李四', '王五', '赵六'][i % 4]}${i + 1}`, b: '开发工程师', c: '男', d: `${10 + i}`, e: `${(10 + i) % 66}`, f: 'Shengzhen', g: '', h: `h${i}`, i: `i${i}`, j: `j${i}`, k: `k${i}`, l: `l${i}` }
           )
         }
         if ($grid) {

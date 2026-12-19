@@ -3,15 +3,15 @@
     <CodeLight path="grid/editRender/vxe-date-picker/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="日期选择">
-          查看 <ApiLink name="date-picker" redirect/> 文档 API
+          <div>查看 <ApiLink name="date-picker" redirect/> 文档 API</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="grid/editRender/vxe-date-picker/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          更多类型
+        <vxe-tip status="primary" title="更多类型">
+          <div>更多类型</div>
         </vxe-tip>
       </template>
     </CodeLight>

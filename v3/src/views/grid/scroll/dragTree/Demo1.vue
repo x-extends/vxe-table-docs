@@ -1,11 +1,9 @@
 <template>
   <div>
-    <vxe-toolbar>
-      <template #buttons>
-        <vxe-button @click="expandAllEvent">展开所有</vxe-button>
-        <vxe-button @click="clearExpandEvent">收起所有</vxe-button>
-      </template>
-    </vxe-toolbar>
+    <div>
+      <vxe-button @click="expandAllEvent">展开所有</vxe-button>
+      <vxe-button @click="clearExpandEvent">收起所有</vxe-button>
+    </div>
 
     <vxe-grid ref="gridRef" v-bind="gridOptions"></vxe-grid>
   </div>
@@ -50,8 +48,8 @@ export default Vue.extend({
       columns: [
         { type: 'checkbox', width: 60 },
         { type: 'seq', width: 300, treeNode: true, dragSort: true },
-        { field: 'id', title: 'Id' },
-        { field: 'name', title: 'Name' }
+        { field: 'id', title: 'ID' },
+        { field: 'name', title: '姓名' }
       ],
       data: []
     }

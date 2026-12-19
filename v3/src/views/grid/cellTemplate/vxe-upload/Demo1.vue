@@ -77,7 +77,7 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name', minWidth: 180 },
+        { field: 'name', title: '姓名', minWidth: 180 },
         { field: 'fileList1', title: '附件列表', width: 240, slots: { default: 'fileList1_default' } },
         { field: 'fileList2', title: '上传附件', width: 300, slots: { default: 'fileList2_default' } },
         { field: 'imgList1', title: '图片列表', width: 160, slots: { default: 'imgList1_default' } },
@@ -86,7 +86,7 @@ export default Vue.extend({
       data: [
         {
           id: 10001,
-          name: 'Test1',
+          name: '张三1',
           imgList1: [],
           imgList2: [],
           fileList1: [
@@ -98,7 +98,7 @@ export default Vue.extend({
         },
         {
           id: 10002,
-          name: 'Test2',
+          name: '李四2',
           imgList1: [
             { name: 'fj562.png', url: 'https://vxeui.com/resource/img/fj562.png' },
             { name: 'fj573.jpeg', url: 'https://vxeui.com/resource/img/fj573.jpeg' }
@@ -112,7 +112,7 @@ export default Vue.extend({
         },
         {
           id: 10003,
-          name: 'Test3',
+          name: '王五3',
           imgList1: [
             { name: 'fj577.jpg', url: 'https://vxeui.com/resource/img/fj577.jpg' }
           ],

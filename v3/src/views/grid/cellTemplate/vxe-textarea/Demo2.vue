@@ -24,7 +24,7 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name' },
+        { field: 'name', title: '姓名' },
         {
           field: 'remark',
           title: '备注',
@@ -37,9 +37,9 @@ export default Vue.extend({
         }
       ],
       data: [
-        { id: 10001, name: 'Test1', remark: '备注11 备注 备注 备注 注' },
-        { id: 10002, name: 'Test2', remark: '备注22 备注 备注 备注备注备注 注' },
-        { id: 10003, name: 'Test3', remark: '备注 备注333 备注 备注备注333备注备注备注 备注备注333备注备注备注 备注备注333备注备注备注' }
+        { id: 10001, name: '张三1', remark: '备注11 备注 备注 备注 注' },
+        { id: 10002, name: '李四2', remark: '备注22 备注 备注 备注备注备注 注' },
+        { id: 10003, name: '王五3', remark: '备注 备注333 备注 备注备注333备注备注备注 备注备注333备注备注备注 备注备注333备注备注备注' }
       ]
     }
 

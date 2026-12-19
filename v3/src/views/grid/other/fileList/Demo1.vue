@@ -28,8 +28,8 @@ export default Vue.extend({
       columns: [
         { type: 'seq', width: 70 },
         { field: 'id', title: 'ID' },
-        { field: 'name', title: 'Name' },
-        { field: 'size', title: 'Size' },
+        { field: 'name', title: '姓名' },
+        { field: 'size', title: '尺寸' },
         { title: '操作', width: 80, slots: { default: 'action' } }
       ],
       data: []

@@ -23,28 +23,28 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
 
 const myColumns = [
   { field: 'id', title: 'ID' },
-  { field: 'name', title: 'Name' },
-  { field: 'role', title: 'Role' },
-  { field: 'sex', title: 'Sex' },
-  { field: 'age', title: 'Age' },
-  { field: 'address', title: 'Address' },
-  { field: 'rate', title: 'Rate' },
-  { field: 'date3', title: 'Date' },
-  { field: 'updateTime', title: 'UpdateTime' },
-  { field: 'createTime', title: 'CreateTime' }
+  { field: 'name', title: '姓名' },
+  { field: 'role', title: '岗位' },
+  { field: 'sex', title: '性别' },
+  { field: 'age', title: '年龄' },
+  { field: 'address', title: '地址' },
+  { field: 'rate', title: '费率' },
+  { field: 'date3', title: '日期' },
+  { field: 'updateTime', title: '更新时间' },
+  { field: 'createTime', title: '创建时间' }
 ]
 
 const myData = [
-  { id: 10001, name: 'Test1', nickname: 'T1', role: 'Develop', sex: 'Man', age: 28, rate: 2, address: 'Shenzhen', date3: '20:30', updateTime: '2020-09-16', createTime: '2020-09-16' },
-  { id: 10002, name: 'Test2', nickname: 'T2', role: 'Test', sex: 'Women', age: 22, rate: 2, address: 'Beijin', date3: '20:30', updateTime: '2019-09-16', createTime: '2020-09-16' },
-  { id: 10003, name: 'Test3', nickname: 'T3', role: 'PM', sex: 'Man', age: 32, rate: 6, address: 'Shanghai', date3: '20:30', updateTime: '2020-09-16', createTime: '2021-09-16' },
-  { id: 10004, name: 'Test4', nickname: 'T4', role: 'Designer', sex: 'Women', age: 23, rate: 2, address: 'Shenzhen', date3: '20:30', updateTime: '2020-09-16', createTime: '2020-09-16' },
-  { id: 10005, name: 'Test5', nickname: 'T5', role: 'Develop', sex: 'Women', age: 30, rate: 10, address: 'Shanghai Beijin Shenzhen Shenzhen Guangzhou', date3: '20:30', updateTime: '2020-01-16', createTime: '2020-10-16' },
-  { id: 10006, name: 'Test6', nickname: 'T6', role: 'Designer', sex: 'Women', age: 21, rate: 2, address: 'Shenzhen', date3: '20:30', updateTime: '2018-09-16', createTime: '2020-09-16' },
-  { id: 10007, name: 'Test7', nickname: 'T7', role: 'Test', sex: 'Man', age: 29, rate: 3, address: 'Shenzhen', date3: '20:30', updateTime: '2020-01-16', createTime: '2020-10-16' },
-  { id: 10008, name: 'Test8', nickname: 'T8', role: 'Develop', sex: 'Man', age: 35, rate: 2, address: 'Beijin Beijin Beijin', date3: '20:30', updateTime: '2017-09-16', createTime: '2020-09-16' },
-  { id: 10009, name: 'Test9', nickname: 'T9', role: 'Test', sex: 'Man', age: 29, rate: 3, address: 'Shenzhen', date3: '20:30', updateTime: '2020-01-16', createTime: '2020-10-16' },
-  { id: 10010, name: 'Test10', nickname: 'T10', role: 'Develop', sex: 'Man', age: 50, rate: 5, address: 'Shenzhen', date3: '20:30', updateTime: '2017-09-16', createTime: '2020-09-16' }
+  { id: 10001, name: '张三1', nickname: 'T1', role: '开发工程师', sex: '男', age: 28, rate: 2, address: '深圳市南山区', date3: '20:30', updateTime: '2020-09-16', createTime: '2020-09-16' },
+  { id: 10002, name: '李四2', nickname: 'T2', role: '测试工程师', sex: '女', age: 22, rate: 2, address: '北京市朝阳区', date3: '20:30', updateTime: '2019-09-16', createTime: '2020-09-16' },
+  { id: 10003, name: '王五3', nickname: 'T3', role: '产品经理', sex: '男', age: 32, rate: 6, address: '上海市浦东新区', date3: '20:30', updateTime: '2020-09-16', createTime: '2021-09-16' },
+  { id: 10004, name: '赵六4', nickname: 'T4', role: '设计师', sex: '女', age: 23, rate: 2, address: '深圳市南山区', date3: '20:30', updateTime: '2020-09-16', createTime: '2020-09-16' },
+  { id: 10005, name: '张三5', nickname: 'T5', role: '开发工程师', sex: '女', age: 30, rate: 10, address: '上海市浦东新区 北京市朝阳区 深圳市南山区 深圳市南山区 广州市天河区', date3: '20:30', updateTime: '2020-01-16', createTime: '2020-10-16' },
+  { id: 10006, name: '李四6', nickname: 'T6', role: '设计师', sex: '女', age: 21, rate: 2, address: '深圳市南山区', date3: '20:30', updateTime: '2018-09-16', createTime: '2020-09-16' },
+  { id: 10007, name: '王五7', nickname: 'T7', role: '测试工程师', sex: '男', age: 29, rate: 3, address: '深圳市南山区', date3: '20:30', updateTime: '2020-01-16', createTime: '2020-10-16' },
+  { id: 10008, name: '赵六8', nickname: 'T8', role: '开发工程师', sex: '男', age: 35, rate: 2, address: '北京市朝阳区 北京市朝阳区 北京市朝阳区', date3: '20:30', updateTime: '2017-09-16', createTime: '2020-09-16' },
+  { id: 10009, name: '张三9', nickname: 'T9', role: '测试工程师', sex: '男', age: 29, rate: 3, address: '深圳市南山区', date3: '20:30', updateTime: '2020-01-16', createTime: '2020-10-16' },
+  { id: 10010, name: '李四10', nickname: 'T10', role: '开发工程师', sex: '男', age: 50, rate: 5, address: '深圳市南山区', date3: '20:30', updateTime: '2017-09-16', createTime: '2020-09-16' }
 ]
 
 const reverseTable = () => {

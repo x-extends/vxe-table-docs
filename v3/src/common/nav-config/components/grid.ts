@@ -1,7 +1,7 @@
 import { NavVO, otherUrl } from '@/common/nav'
 
 export const gridNavConfig: NavVO = {
-  // Grid 配置式表格
+  // 配置式表格
   i18nKey: 'app.compNames.grid',
   icon: 'vxe-icon-subtable',
   children: [
@@ -28,7 +28,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridBaseBorder', routerLink: { name: 'ComponentGridBaseBorder' } },
         // 圆角
         { i18nKey: 'app.compMenu.gridBaseRound', routerLink: { name: 'ComponentGridBaseRound' } },
-        // { i18nKey: 'app.aside.menu.tablePadding', routerLink: { name: 'ComponentGridBasePadding' } },
+        // 单元格边距
+        { i18nKey: 'app.compMenu.gridBasePadding', routerLink: { name: 'ComponentGridBasePadding' } },
         // 对齐方式
         { i18nKey: 'app.compMenu.gridBaseAlign', routerLink: { name: 'ComponentGridBaseAlign' } },
         // 隐藏列
@@ -47,7 +48,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridBaseOverflow', routerLink: { name: 'ComponentGridBaseOverflow' } },
         // 文本提示
         { i18nKey: 'app.compMenu.gridBaseTooltip', routerLink: { name: 'ComponentGridBaseTooltip' } },
-        // { i18nKey: 'app.aside.menu.tableScrollStyle', routerLink: { name: 'ComponentGridBaseScrollStyle' } },
+        // 滚动条样式
+        { i18nKey: 'app.compMenu.gridBaseScrollStyle', routerLink: { name: 'ComponentGridBaseScrollStyle' } },
         // 斑马线样式
         { i18nKey: 'app.compMenu.gridBaseStripe', routerLink: { name: 'ComponentGridBaseStripe' } },
         // 单元格样式
@@ -514,13 +516,16 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridRowGroupGroupMode', routerLink: { name: 'ComponentGridRowGroupGroupMode' } },
         // 触发方式
         { i18nKey: 'app.compMenu.gridRowGroupTrigger', routerLink: { name: 'ComponentGridRowGroupTrigger' } },
+        // 手动设置分组
+        { i18nKey: 'app.compMenu.gridRowGroupHandleSet', routerLink: { name: 'ComponentGridRowGroupHandleSet' } },
         {
           // 自定义插槽模板
           i18nKey: 'app.compMenu.gridCustomSlotTemplate',
           children: [
             // 自定义分组列内容模板
-            { i18nKey: 'app.compMenu.gridRowGroupTemplateGroupContent', routerLink: { name: 'ComponentGridRowGroupTemplateGroupContent' } }
-            // { i18nKey: 'app.aside.menu.tableCustomGroupColumnAggregateTemplate', routerLink: { name: 'ComponentGridRowGroupTemplateGroupValues' } }
+            { i18nKey: 'app.compMenu.gridRowGroupTemplateGroupContent', routerLink: { name: 'ComponentGridRowGroupTemplateGroupContent' } },
+            // 自定义分组列聚合数据模板
+            { i18nKey: 'app.compMenu.gridRowGroupTemplateGroupValues', routerLink: { name: 'ComponentGridRowGroupTemplateGroupValues' } }
           ]
         },
         // 分组汇总
@@ -915,7 +920,10 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridTreeExpandRowKeys', routerLink: { name: 'ComponentGridTreeExpandRowKeys' } },
         // 同时使用展开行
         { i18nKey: 'app.compMenu.gridTreeExpandRow', routerLink: { name: 'ComponentGridTreeExpandRow' } },
-        // { i18nKey: 'app.aside.menu.tableImplementMultiFieldGrouping', routerLink: { name: 'ComponentGridTreeGroupFields' } },
+        // 数据分组
+        { i18nKey: 'app.compMenu.gridTreeGroup', routerLink: { name: 'ComponentGridTreeGroup' } },
+        // 多字段分组
+        { i18nKey: 'app.compMenu.gridTreeGroupFields', routerLink: { name: 'ComponentGridTreeGroupFields' } },
         // 自定义合并
         { i18nKey: 'app.compMenu.gridTreeSpanMethod', routerLink: { name: 'ComponentGridTreeSpanMethod' } },
         // 懒加载
@@ -1506,7 +1514,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridScrollFixed', routerLink: { name: 'ComponentGridScrollFixed' } },
         // 复杂渲染 + 大量下拉框
         { i18nKey: 'app.compMenu.gridScrollSelect', routerLink: { name: 'ComponentGridScrollSelect' } },
-        // { i18nKey: 'app.aside.menu.tableScrollModeComplexRender', routerLink: { name: 'ComponentGridScrollMode' } },
+        // 滚动模式 + 复杂渲染
+        // { i18nKey: 'app.compMenu.gridScrollMode', routerLink: { name: 'ComponentGridScrollMode' } },
         // 自适应列宽
         { i18nKey: 'app.compMenu.gridScrollAutoColumnWidth', routerLink: { name: 'ComponentGridScrollAutoColumnWidth' } },
         // 设置同等行高

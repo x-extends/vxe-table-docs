@@ -37,19 +37,19 @@ const gridOptions1 = reactive<VxeGridProps<RowVO>>({
     isCrossTableDrag: true // 允许跨表
   },
   columns: [
-    { field: 'name', title: 'Name' },
-    { field: 'role', title: 'Role', dragSort: true },
-    { field: 'sex', title: 'Sex' },
-    { field: 'age', title: 'Age' },
-    { field: 'address', title: 'Address' }
+    { field: 'name', title: '姓名' },
+    { field: 'role', title: '岗位', dragSort: true },
+    { field: 'sex', title: '性别' },
+    { field: 'age', title: '年龄' },
+    { field: 'address', title: '地址' }
   ],
   data: [
-    { id: 10001, name: 'Test11', role: 'Develop', sex: 'Man', age: 28, address: 'test abc' },
-    { id: 10002, name: 'Test12', role: 'Test', sex: 'Women', age: 22, address: 'Guangzhou' },
-    { id: 10003, name: 'Test13', role: 'PM', sex: 'Man', age: 32, address: 'Shanghai' },
-    { id: 10004, name: 'Test14', role: 'Test', sex: 'Women', age: 48, address: 'Guangzhou' },
-    { id: 10005, name: 'Test15', role: 'PM', sex: 'Man', age: 38, address: 'Shanghai' },
-    { id: 10006, name: 'Test16', role: 'Develop', sex: 'Man', age: 42, address: 'Guangzhou' }
+    { id: 10001, name: '王五11', role: '开发工程师', sex: '男', age: 28, address: '上海市浦东新区' },
+    { id: 10002, name: '赵六12', role: '测试工程师', sex: '女', age: 22, address: '广州市天河区' },
+    { id: 10003, name: '张三13', role: '产品经理', sex: '男', age: 32, address: '上海市浦东新区' },
+    { id: 10004, name: '李四14', role: '测试工程师', sex: '女', age: 48, address: '广州市天河区' },
+    { id: 10005, name: '王五15', role: '产品经理', sex: '男', age: 38, address: '上海市浦东新区' },
+    { id: 10006, name: '赵六16', role: '开发工程师', sex: '男', age: 42, address: '广州市天河区' }
   ]
 })
 const resultEvent1 = () => {
@@ -76,19 +76,19 @@ const gridOptions2 = reactive<VxeGridProps<RowVO>>({
     isCrossTableDrag: true // 允许跨表
   },
   columns: [
-    { field: 'name', title: 'Name' },
-    { field: 'role', title: 'Role', dragSort: true },
-    { field: 'sex', title: 'Sex' },
-    { field: 'age', title: 'Age' },
-    { field: 'address', title: 'Address' }
+    { field: 'name', title: '姓名' },
+    { field: 'role', title: '岗位', dragSort: true },
+    { field: 'sex', title: '性别' },
+    { field: 'age', title: '年龄' },
+    { field: 'address', title: '地址' }
   ],
   data: [
-    { id: 20001, name: 'Test21', role: 'Develop', sex: 'Man', age: 28, address: 'test abc' },
-    { id: 20002, name: 'Test22', role: 'Test', sex: 'Women', age: 22, address: 'Guangzhou' },
-    { id: 20003, name: 'Test23', role: 'PM', sex: 'Man', age: 32, address: 'Shanghai' },
-    { id: 20004, name: 'Test24', role: 'Test', sex: 'Women', age: 48, address: 'Guangzhou' },
-    { id: 20005, name: 'Test25', role: 'PM', sex: 'Man', age: 38, address: 'Shanghai' },
-    { id: 20006, name: 'Test26', role: 'Develop', sex: 'Man', age: 42, address: 'Guangzhou' }
+    { id: 20001, name: '张三21', role: '开发工程师', sex: '男', age: 28, address: '上海市浦东新区' },
+    { id: 20002, name: '李四22', role: '测试工程师', sex: '女', age: 22, address: '广州市天河区' },
+    { id: 20003, name: '王五23', role: '产品经理', sex: '男', age: 32, address: '上海市浦东新区' },
+    { id: 20004, name: '赵六24', role: '测试工程师', sex: '女', age: 48, address: '广州市天河区' },
+    { id: 20005, name: '张三25', role: '产品经理', sex: '男', age: 38, address: '上海市浦东新区' },
+    { id: 20006, name: '李四26', role: '开发工程师', sex: '男', age: 42, address: '广州市天河区' }
   ]
 })
 const resultEvent2 = () => {
@@ -115,19 +115,19 @@ const gridOptions3 = reactive<VxeGridProps<RowVO>>({
     isCrossTableDrag: true // 允许跨表
   },
   columns: [
-    { field: 'name', title: 'Name' },
-    { field: 'role', title: 'Role', dragSort: true },
-    { field: 'sex', title: 'Sex' },
-    { field: 'age', title: 'Age' },
-    { field: 'address', title: 'Address' }
+    { field: 'name', title: '姓名' },
+    { field: 'role', title: '岗位', dragSort: true },
+    { field: 'sex', title: '性别' },
+    { field: 'age', title: '年龄' },
+    { field: 'address', title: '地址' }
   ],
   data: [
-    { id: 30001, name: 'Test31', role: 'Develop', sex: 'Man', age: 28, address: 'test abc' },
-    { id: 30002, name: 'Test32', role: 'Test', sex: 'Women', age: 22, address: 'Guangzhou' },
-    { id: 30003, name: 'Test33', role: 'PM', sex: 'Man', age: 32, address: 'Shanghai' },
-    { id: 30004, name: 'Test34', role: 'Test', sex: 'Women', age: 48, address: 'Guangzhou' },
-    { id: 30005, name: 'Test35', role: 'PM', sex: 'Man', age: 38, address: 'Shanghai' },
-    { id: 30006, name: 'Test36', role: 'Develop', sex: 'Man', age: 42, address: 'Guangzhou' }
+    { id: 30001, name: '王五31', role: '开发工程师', sex: '男', age: 28, address: '上海市浦东新区' },
+    { id: 30002, name: '赵六32', role: '测试工程师', sex: '女', age: 22, address: '广州市天河区' },
+    { id: 30003, name: '张三33', role: '产品经理', sex: '男', age: 32, address: '上海市浦东新区' },
+    { id: 30004, name: '李四34', role: '测试工程师', sex: '女', age: 48, address: '广州市天河区' },
+    { id: 30005, name: '王五35', role: '产品经理', sex: '男', age: 38, address: '上海市浦东新区' },
+    { id: 30006, name: '赵六36', role: '开发工程师', sex: '男', age: 42, address: '广州市天河区' }
   ]
 })
 const resultEvent3 = () => {

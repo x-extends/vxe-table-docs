@@ -3,7 +3,7 @@
     <CodeLight path="grid/tree/spanMethod/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="自定义合并">
-          通过 <ApiLink name="grid" prop="span-method"/> 自定义合并行函数，将对分组行进行合并
+          <div>通过 <ApiLink name="grid" prop="span-method"/> 自定义合并行函数，将对分组行进行合并</div>
         </vxe-tip>
         <vxe-tip status="error" title="如何优化合并">
           <div>合并会影响渲染性能，如果是非连续的小范围合并，则不影响性能。当所有行都被合并为一个单元格时就等同于关闭纵向虚拟滚动，当所有列都被合并为一个单元格时就等同于关闭横向虚拟滚动。应该避免合并范围过大的使用场景</div>

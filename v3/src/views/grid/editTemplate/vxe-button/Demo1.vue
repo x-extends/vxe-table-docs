@@ -40,13 +40,13 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name', minWidth: 180, editRender: {}, slots: { edit: 'edit_name' } },
+        { field: 'name', title: '姓名', minWidth: 180, editRender: {}, slots: { edit: 'edit_name' } },
         { field: 'action', title: '操作', width: 180, slots: { default: 'action' } }
       ],
       data: [
-        { id: 10001, name: 'Test1', role: 'Develop', sex: 'Man', address: 'test abc' },
-        { id: 10002, name: 'Test2', role: 'Test', sex: 'Women', address: 'Guangzhou' },
-        { id: 10003, name: 'Test3', role: 'PM', sex: 'Man', address: 'Shanghai' }
+        { id: 10001, name: '张三1', role: '开发工程师', sex: '男', address: '上海市浦东新区' },
+        { id: 10002, name: '李四2', role: '测试工程师', sex: '女', address: '广州市天河区' },
+        { id: 10003, name: '王五3', role: '产品经理', sex: '男', address: '上海市浦东新区' }
       ]
     }
 

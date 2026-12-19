@@ -52,15 +52,15 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     enabled: true
   },
   columns: [
-    { field: 'name', title: 'Name' },
-    { field: 'role', title: 'Role' },
+    { field: 'name', title: '姓名' },
+    { field: 'role', title: '岗位' },
     { field: 'region', title: '下拉树单选', width: 200, filterRender: regionFilterRender, cellRender: regionCellRRender },
     { field: 'regionList', title: '下拉树多选', width: 200, filterRender: regionListFilterRender, cellRender: regionListCellRRender }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'Develop', region: '1-1', regionList: ['1-1', '1-2'] },
-    { id: 10002, name: 'Test2', role: 'Test', region: '1', regionList: ['1-2', '2-1'] },
-    { id: 10003, name: 'Test3', role: 'PM', region: '2-2', regionList: ['2-2'] }
+    { id: 10001, name: '张三1', role: '开发工程师', region: '1-1', regionList: ['1-1', '1-2'] },
+    { id: 10002, name: '李四2', role: '测试工程师', region: '1', regionList: ['1-2', '2-1'] },
+    { id: 10003, name: '王五3', role: '产品经理', region: '2-2', regionList: ['2-2'] }
   ]
 })
 

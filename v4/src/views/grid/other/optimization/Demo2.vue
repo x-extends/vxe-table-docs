@@ -24,28 +24,28 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   showOverflow: true,
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'imgUrl', title: 'imgUrl' },
-    { field: 'name', title: 'Name' },
+    { field: 'imgUrl', title: '图片' },
+    { field: 'name', title: '姓名' },
     {
-      title: 'Group1',
+      title: '分组1',
       children: [
         {
           field: 'sex',
-          title: 'Sex',
+          title: '性别',
           formatter ({ row }) {
             return formatSex(row)
           }
         },
-        { field: 'num', title: 'Number' },
-        { field: 'age', title: 'Age' }
+        { field: 'num', title: '数量' },
+        { field: 'age', title: '年龄' }
       ]
     },
-    { field: 'address', title: 'Address', width: 200 }
+    { field: 'address', title: '地址', width: 200 }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'Develop', sex: '0', age: 28, num: 234, imgUrl: 'https://vxeui.com/resource/img/fj577.jpg', address: 'test abc' },
-    { id: 10002, name: 'Test2', role: 'Test', sex: '1', age: 22, num: 34, imgUrl: 'https://vxeui.com/resource/img/fj581.jpeg', address: 'Guangzhou' },
-    { id: 10003, name: 'Test3', role: 'PM', sex: '0', age: 32, num: 12, imgUrl: 'https://vxeui.com/resource/img/fj581.jpeg', address: 'Shanghai' }
+    { id: 10001, name: '张三1', role: '开发工程师', sex: '0', age: 28, num: 234, imgUrl: 'https://vxeui.com/resource/img/fj577.jpg', address: '上海市浦东新区' },
+    { id: 10002, name: '李四2', role: '测试工程师', sex: '1', age: 22, num: 34, imgUrl: 'https://vxeui.com/resource/img/fj581.jpeg', address: '广州市天河区' },
+    { id: 10003, name: '王五3', role: '产品经理', sex: '0', age: 32, num: 12, imgUrl: 'https://vxeui.com/resource/img/fj581.jpeg', address: '上海市浦东新区' }
   ]
 })
 

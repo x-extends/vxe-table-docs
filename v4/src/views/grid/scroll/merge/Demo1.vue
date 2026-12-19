@@ -40,11 +40,11 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   ],
   columns: [
     { field: 'seq', type: 'seq', width: 70 },
-    { field: 'name', title: 'Name', minWidth: 300 },
-    { field: 'role', title: 'Role', minWidth: 300 },
-    { field: 'sex', title: 'Sex', minWidth: 300 },
-    { field: 'age', title: 'Age', minWidth: 300 },
-    { field: 'address', title: 'Address', minWidth: 500 }
+    { field: 'name', title: '姓名', minWidth: 300 },
+    { field: 'role', title: '岗位', minWidth: 300 },
+    { field: 'sex', title: '性别', minWidth: 300 },
+    { field: 'age', title: '年龄', minWidth: 300 },
+    { field: 'address', title: '地址', minWidth: 500 }
   ],
   data: [],
   footerData: [
@@ -59,11 +59,11 @@ const loadList = (size = 200) => {
   for (let i = 0; i < size; i++) {
     dataList.push({
       id: 10000 + i,
-      name: 'Test' + i,
-      role: 'Developer',
+      name: ['张三', '李四', '王五', '赵六'][i % 4] + (i + 1),
+      role: '开发工程师',
       sex: '男',
       age: 20,
-      address: 'Address abc'
+      address: '上海市浦东新区'
     })
   }
   gridOptions.data = dataList

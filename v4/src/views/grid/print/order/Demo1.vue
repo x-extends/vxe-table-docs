@@ -55,7 +55,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   border: true,
   columns: [
     { type: 'seq', width: 60 },
-    { field: 'name', title: '名称' },
+    { field: 'name', title: '姓名' },
     { field: 'code', title: '编码' },
     { field: 'num', title: '数量' },
     { field: 'price', title: '价格' },

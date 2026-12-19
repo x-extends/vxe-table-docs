@@ -27,32 +27,32 @@ const gridRef = ref<VxeGridInstance<RowVO>>()
 
 const filterName = ref('')
 const allData = [
-  { id: 1000, name: 'Test1', type: 'mp3', size: 1024, date: '2020-08-01' },
+  { id: 1000, name: '张三1', type: 'mp3', size: 1024, date: '2020-08-01' },
   {
     id: 1005,
-    name: 'Test2',
+    name: '李四2',
     type: 'mp4',
     size: 0,
     date: '2021-04-01',
     children: [
-      { id: 24300, name: 'Test3', type: 'avi', size: 1024, date: '2020-03-01' },
-      { id: 20045, name: 'Test4', type: 'html', size: 600, date: '2021-04-01' },
+      { id: 24300, name: '王五3', type: 'avi', size: 1024, date: '2020-03-01' },
+      { id: 20045, name: '赵六4', type: 'html', size: 600, date: '2021-04-01' },
       {
         id: 10053,
-        name: 'Test96',
+        name: '赵六96',
         type: 'avi',
         size: 0,
         date: '2021-04-01',
         children: [
-          { id: 24330, name: 'Test5', type: 'txt', size: 25, date: '2021-10-01' },
-          { id: 21011, name: 'Test6', type: 'pdf', size: 512, date: '2020-01-01' },
-          { id: 22200, name: 'Test7', type: 'js', size: 1024, date: '2021-06-01' }
+          { id: 24330, name: '张三5', type: 'txt', size: 25, date: '2021-10-01' },
+          { id: 21011, name: '李四6', type: 'pdf', size: 512, date: '2020-01-01' },
+          { id: 22200, name: '王五7', type: 'js', size: 1024, date: '2021-06-01' }
         ]
       }
     ]
   },
-  { id: 23666, name: 'Test8', type: 'xlsx', size: 2048, date: '2020-11-01' },
-  { id: 24555, name: 'Test9', type: 'avi', size: 224, date: '2020-10-01' }
+  { id: 23666, name: '赵六8', type: 'xlsx', size: 2048, date: '2020-11-01' },
+  { id: 24555, name: '张三9', type: 'avi', size: 224, date: '2020-10-01' }
 ]
 
 const gridOptions = reactive<VxeGridProps<RowVO>>({
@@ -69,10 +69,10 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', title: '序号', width: 220, treeNode: true },
-    { field: 'name', title: 'Name', type: 'html' },
-    { field: 'size', title: 'Size', type: 'html' },
-    { field: 'type', title: 'Type', type: 'html' },
-    { field: 'date', title: 'Date', type: 'html' }
+    { field: 'name', title: '姓名', type: 'html' },
+    { field: 'size', title: '尺寸', type: 'html' },
+    { field: 'type', title: '类型', type: 'html' },
+    { field: 'date', title: '日期', type: 'html' }
   ],
   data: []
 })

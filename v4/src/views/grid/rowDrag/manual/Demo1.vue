@@ -1,7 +1,7 @@
 <template>
   <div>
-    <vxe-button status="primary" @click="modeRow(gridOptions.data[0], gridOptions.data[2])">Test1 移动到 Test3</vxe-button>
-    <vxe-button status="primary" @click="modeRow(gridOptions.data[1], gridOptions.data[5])">Test2 移动到 Test6</vxe-button>
+    <vxe-button status="primary" @click="modeRow(gridOptions.data[0], gridOptions.data[2])">张三1 移动到 王五3</vxe-button>
+    <vxe-button status="primary" @click="modeRow(gridOptions.data[1], gridOptions.data[5])">李四2 移动到 李四6</vxe-button>
     <vxe-button status="success" @click="resultEvent">获取数据</vxe-button>
 
     <vxe-grid ref="gridRef" v-bind="gridOptions">
@@ -41,20 +41,20 @@ const gridOptions = reactive<VxeWithRequired<VxeGridProps<RowVO>, 'data'>>({
   },
   columns: [
     { type: 'seq', width: 80 },
-    { field: 'name', title: 'Name' },
-    { field: 'role', title: 'Role' },
-    { field: 'sex', title: 'Sex' },
-    { field: 'age', title: 'Age' },
-    { field: 'address', title: 'Address' },
+    { field: 'name', title: '姓名' },
+    { field: 'role', title: '岗位' },
+    { field: 'sex', title: '性别' },
+    { field: 'age', title: '年龄' },
+    { field: 'address', title: '地址' },
     { field: 'action', title: '操作', slots: { default: 'action' } }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'Develop', sex: 'Man', age: 28, address: 'test abc' },
-    { id: 10002, name: 'Test2', role: 'Test', sex: 'Women', age: 22, address: 'Guangzhou' },
-    { id: 10003, name: 'Test3', role: 'PM', sex: 'Man', age: 32, address: 'Shanghai' },
-    { id: 10004, name: 'Test4', role: 'Designer', sex: 'Women', age: 24, address: 'Guangzhou' },
-    { id: 10005, name: 'Test5', role: 'PM', sex: 'Man', age: 42, address: 'test abc' },
-    { id: 10006, name: 'Test6', role: 'Test', sex: 'Women', age: 39, address: 'Shanghai' }
+    { id: 10001, name: '张三1', role: '开发工程师', sex: '男', age: 28, address: '上海市浦东新区' },
+    { id: 10002, name: '李四2', role: '测试工程师', sex: '女', age: 22, address: '广州市天河区' },
+    { id: 10003, name: '王五3', role: '产品经理', sex: '男', age: 32, address: '上海市浦东新区' },
+    { id: 10004, name: '赵六4', role: '设计师', sex: '女', age: 24, address: '广州市天河区' },
+    { id: 10005, name: '张三5', role: '产品经理', sex: '男', age: 42, address: '上海市浦东新区' },
+    { id: 10006, name: '李四6', role: '测试工程师', sex: '女', age: 39, address: '上海市浦东新区' }
   ]
 })
 

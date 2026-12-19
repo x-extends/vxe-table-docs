@@ -22,8 +22,8 @@ const sexFilterRender = reactive<VxeColumnPropTypes.FilterRender>({
     clearable: true
   },
   options: [
-    { label: 'Man', value: 'Man' },
-    { label: 'Women', value: 'Women' }
+    { label: '男', value: '男' },
+    { label: '女', value: '女' }
   ]
 })
 
@@ -34,8 +34,8 @@ const sexListFilterRender = reactive<VxeColumnPropTypes.FilterRender>({
     clearable: true
   },
   options: [
-    { label: 'Man', value: 'Man' },
-    { label: 'Women', value: 'Women' }
+    { label: '男', value: '男' },
+    { label: '女', value: '女' }
   ]
 })
 
@@ -46,20 +46,20 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     enabled: true
   },
   columns: [
-    { field: 'name', title: 'Name' },
-    { field: 'role', title: 'Role' },
+    { field: 'name', title: '姓名' },
+    { field: 'role', title: '岗位' },
     { field: 'sex', title: '下拉单选', width: 200, filterRender: sexFilterRender },
     { field: 'sexList', title: '下拉多选', width: 200, filterRender: sexListFilterRender }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'Develop', sex: '', sexList: [] },
-    { id: 10002, name: 'Test2', role: 'Test', sex: 'Women', sexList: ['Man', 'Women'] },
-    { id: 10003, name: 'Test3', role: 'PM', sex: 'Man', sexList: [] },
-    { id: 10004, name: 'Test4', role: 'Develop', sex: 'Man', sexList: [] },
-    { id: 10005, name: 'Test5', role: 'Test', sex: 'Women', sexList: ['Man'] },
-    { id: 10006, name: 'Test6', role: 'Develop', sex: 'Man', sexList: ['Man'] },
-    { id: 10007, name: 'Test7', role: 'PM', sex: 'Women', sexList: ['Man', 'Women'] },
-    { id: 10008, name: 'Test8', role: 'Develop', sex: 'Women', sexList: [] }
+    { id: 10001, name: '张三1', role: '开发工程师', sex: '', sexList: [] },
+    { id: 10002, name: '李四2', role: '测试工程师', sex: '女', sexList: ['男', '女'] },
+    { id: 10003, name: '王五3', role: '产品经理', sex: '男', sexList: [] },
+    { id: 10004, name: '赵六4', role: '开发工程师', sex: '男', sexList: [] },
+    { id: 10005, name: '张三5', role: '测试工程师', sex: '女', sexList: ['男'] },
+    { id: 10006, name: '李四6', role: '开发工程师', sex: '男', sexList: ['男'] },
+    { id: 10007, name: '王五7', role: '产品经理', sex: '女', sexList: ['男', '女'] },
+    { id: 10008, name: '赵六8', role: '开发工程师', sex: '女', sexList: [] }
   ]
 })
 </script>

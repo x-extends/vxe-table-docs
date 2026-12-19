@@ -40,7 +40,7 @@ export default Vue.extend({
       layouts: ['Top', 'Form', 'Toolbar', 'Pager', 'Table', 'Bottom'],
       formConfig: {
         items: [
-          { field: 'name', title: '名称', itemRender: { name: 'VxeInput' } },
+          { field: 'name', title: '姓名', itemRender: { name: 'VxeInput' } },
           { field: 'email', title: '邮件', itemRender: { name: 'VxeInput' } },
           { field: 'nickname', title: '昵称', itemRender: { name: 'VxeInput' } },
           {
@@ -69,12 +69,12 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70, fixed: 'left' },
-        { field: 'name', title: 'Name', minWidth: 160 },
-        { field: 'email', title: 'Email', minWidth: 160 },
-        { field: 'nickname', title: 'Nickname', minWidth: 160 },
-        { field: 'age', title: 'Age', width: 100 },
-        { field: 'role', title: 'Role', minWidth: 160 },
-        { field: 'amount', title: 'Amount', width: 140 },
+        { field: 'name', title: '姓名', minWidth: 160 },
+        { field: 'email', title: '邮箱', minWidth: 160 },
+        { field: 'nickname', title: '昵称', minWidth: 160 },
+        { field: 'age', title: '年龄', width: 100 },
+        { field: 'role', title: '岗位', minWidth: 160 },
+        { field: 'amount', title: '金额', width: 140 },
         { field: 'updateDate', title: 'Update Date', visible: false },
         { field: 'createDate', title: 'Create Date', visible: false }
       ]

@@ -41,9 +41,9 @@ export default Vue.extend({
       columns: [
         { type: 'seq', width: 70 },
         { type: 'expand', width: 60, slots: { content: 'expand_content' } },
-        { field: 'name', title: 'Name' },
-        { field: 'role', title: 'Role' },
-        { field: 'sex', title: 'Sex' }
+        { field: 'name', title: '姓名' },
+        { field: 'role', title: '岗位' },
+        { field: 'sex', title: '性别' }
       ],
       data: []
     }
@@ -59,8 +59,8 @@ export default Vue.extend({
       for (let i = 0; i < size; i++) {
         dataList.push({
           id: 10000 + i,
-          name: '名称 Test' + i,
-          role: 'Developer',
+          name: ['张三', '李四', '王五', '赵六'][i % 4] + (i + 1),
+          role: '开发工程师',
           sex: '男'
         })
       }

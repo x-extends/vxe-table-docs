@@ -22,8 +22,8 @@ interface RowVO {
 const sexEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeSelectProps>>({
   name: 'VxeSelect',
   options: [
-    { label: '女', value: 'Women' },
-    { label: '男', value: 'Man' }
+    { label: '女', value: '女' },
+    { label: '男', value: '男' }
   ]
 })
 
@@ -40,14 +40,14 @@ const gridOptions = reactive<VxeWithRequired<VxeGridProps<RowVO>, 'editConfig'>>
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: '名称', minWidth: 200, editRender: { name: 'VxeInput' } },
+    { field: 'name', title: '姓名', minWidth: 200, editRender: { name: 'VxeInput' } },
     { field: 'sex', title: '性别', width: 200, editRender: sexEditRender },
     { field: 'age', title: '年龄', minWidth: 200, editRender: { name: 'VxeNumberInput' } }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'role2', sex: '', age: 24 },
-    { id: 10002, name: 'Test2', role: 'role10', sex: 'Women', age: 24 },
-    { id: 10003, name: 'Test3', role: 'role200', sex: 'Man', age: 24 }
+    { id: 10001, name: '张三1', role: 'role2', sex: '', age: 24 },
+    { id: 10002, name: '李四2', role: 'role10', sex: '女', age: 24 },
+    { id: 10003, name: '王五3', role: 'role200', sex: '男', age: 24 }
   ]
 })
 

@@ -24,7 +24,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name', sortable: true },
+    { field: 'name', title: '姓名', sortable: true },
     {
       field: 'describeHtml',
       title: '<span class=red>HTML 标签与筛选</span>',

@@ -46,16 +46,16 @@ export default Vue.extend({
       columns: [
         { type: 'checkbox', width: 120, treeNode: true },
         { type: 'expand', width: 60, slots: { content: 'expand_content' } },
-        { field: 'name', title: 'Name' },
-        { field: 'size', title: 'Size' },
-        { field: 'type', title: 'Type' },
-        { field: 'date', title: 'Date' }
+        { field: 'name', title: '姓名' },
+        { field: 'size', title: '尺寸' },
+        { field: 'type', title: '类型' },
+        { field: 'date', title: '日期' }
       ],
       data: [
         {
           id: 10000,
           parentId: null,
-          name: 'Test1',
+          name: '张三1',
           type: 'mp3',
           size: 1024,
           date: '2020-08-01',
@@ -73,7 +73,7 @@ export default Vue.extend({
         {
           id: 10050,
           parentId: null,
-          name: 'Test2',
+          name: '李四2',
           type: 'mp4',
           size: 0,
           date: '2021-04-01',
@@ -89,7 +89,7 @@ export default Vue.extend({
         {
           id: 24300,
           parentId: 10050,
-          name: 'Test3',
+          name: '王五3',
           type: 'avi',
           size: 1024,
           date: '2020-03-01',
@@ -107,7 +107,7 @@ export default Vue.extend({
         {
           id: 20045,
           parentId: 24300,
-          name: 'Test4',
+          name: '赵六4',
           type: 'html',
           size: 600,
           date: '2021-04-01',
@@ -122,7 +122,7 @@ export default Vue.extend({
         {
           id: 10053,
           parentId: 24300,
-          name: 'Test5',
+          name: '张三5',
           type: 'avi',
           size: 0,
           date: '2021-04-01',
@@ -138,7 +138,7 @@ export default Vue.extend({
         {
           id: 24555,
           parentId: null,
-          name: 'Test16',
+          name: '赵六16',
           type: 'avi',
           size: 224,
           date: '2020-10-01',
@@ -154,7 +154,7 @@ export default Vue.extend({
         {
           id: 24566,
           parentId: 24555,
-          name: 'Test17',
+          name: '张三17',
           type: 'js',
           size: 1024,
           date: '2021-06-01',
@@ -171,7 +171,7 @@ export default Vue.extend({
         {
           id: 24577,
           parentId: 24555,
-          name: 'Test18',
+          name: '李四18',
           type: 'js',
           size: 1024,
           date: '2021-06-01',

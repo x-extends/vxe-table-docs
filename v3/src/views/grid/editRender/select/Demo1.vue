@@ -38,18 +38,18 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name', minWidth: 200, editRender: { name: 'input' } },
+        { field: 'name', title: '姓名', minWidth: 200, editRender: { name: 'input' } },
         { field: 'sex', title: '下拉框', width: 200, editRender: sexEditRender }
       ],
       data: [
-        { id: 10001, name: 'Test1', role: 'Develop', sex: '', sexList: [], type: '', typeList: [] },
-        { id: 10002, name: 'Test2', role: 'Test', sex: 'Women', sexList: ['Man', 'Women'], type: '2-1', typeList: ['1-2', '2-1'] },
-        { id: 10003, name: 'Test3', role: 'PM', sex: 'Man', sexList: [], type: '', typeList: [] },
-        { id: 10004, name: 'Test4', role: 'Develop', sex: 'Man', sexList: [], type: '', typeList: [] },
-        { id: 10005, name: 'Test5', role: 'Test', sex: 'Women', sexList: ['Man'], type: '2-1', typeList: ['1-2', '2-1'] },
-        { id: 10006, name: 'Test6', role: 'Develop', sex: 'Man', sexList: ['Man'], type: '2-1', typeList: ['1-2', '2-1'] },
-        { id: 10007, name: 'Test7', role: 'PM', sex: 'Women', sexList: ['Man', 'Women'], type: '', typeList: [] },
-        { id: 10008, name: 'Test8', role: 'Develop', sex: 'Women', sexList: [], type: '', typeList: ['1-2', '2-1'] }
+        { id: 10001, name: '张三1', role: '开发工程师', sex: '', sexList: [], type: '', typeList: [] },
+        { id: 10002, name: '李四2', role: '测试工程师', sex: '女', sexList: ['男', '女'], type: '2-1', typeList: ['1-2', '2-1'] },
+        { id: 10003, name: '王五3', role: '产品经理', sex: '男', sexList: [], type: '', typeList: [] },
+        { id: 10004, name: '赵六4', role: '开发工程师', sex: '男', sexList: [], type: '', typeList: [] },
+        { id: 10005, name: '张三5', role: '测试工程师', sex: '女', sexList: ['男'], type: '2-1', typeList: ['1-2', '2-1'] },
+        { id: 10006, name: '李四6', role: '开发工程师', sex: '男', sexList: ['男'], type: '2-1', typeList: ['1-2', '2-1'] },
+        { id: 10007, name: '王五7', role: '产品经理', sex: '女', sexList: ['男', '女'], type: '', typeList: [] },
+        { id: 10008, name: '赵六8', role: '开发工程师', sex: '女', sexList: [], type: '', typeList: ['1-2', '2-1'] }
       ]
     }
 
@@ -67,8 +67,8 @@ export default Vue.extend({
       setTimeout(() => {
         this.sexEditRender.options = [
           { label: '', value: '' },
-          { label: '女', value: 'Women' },
-          { label: '男', value: 'Man' }
+          { label: '女', value: '女' },
+          { label: '男', value: '男' }
         ]
       }, 300)
     }

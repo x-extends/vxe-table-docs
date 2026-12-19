@@ -40,17 +40,17 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 50 },
-    { field: 'name', title: 'Name', editRender: {}, slots: { edit: 'name_edit' } },
-    { field: 'sex', title: 'Sex', editRender: {}, slots: { edit: 'sex_edit' } },
-    { field: 'age', title: 'Age', editRender: {}, slots: { edit: 'age_edit' } },
-    { field: 'address', title: 'Address', editRender: { name: 'VxeInput' } }
+    { field: 'name', title: '姓名', editRender: {}, slots: { edit: 'name_edit' } },
+    { field: 'sex', title: '性别', editRender: {}, slots: { edit: 'sex_edit' } },
+    { field: 'age', title: '年龄', editRender: {}, slots: { edit: 'age_edit' } },
+    { field: 'address', title: '地址', editRender: { name: 'VxeInput' } }
   ],
   data: [
-    { id: 10001, name: 'Test1', nickname: 'T1', role: 'Develop', sex: 'Man', age: 28, address: 'Shenzhen' },
-    { id: 10002, name: 'Test2', nickname: 'T2', role: 'Test', sex: 'Women', age: 22, address: 'Guangzhou' },
-    { id: 10003, name: 'x1111', nickname: 'T3', role: 'PM', sex: 'Man', age: 32, address: 'Shanghai' },
-    { id: 10004, name: 'Test4', nickname: 'T4', role: 'Designer', sex: 'Women', age: 23, address: 'Shenzhen' },
-    { id: 10005, name: 'Test5', nickname: 'T5', role: 'Develop', sex: 'Women', age: 30, address: 'Shanghai' }
+    { id: 10001, name: '张三1', nickname: 'T1', role: '开发工程师', sex: '男', age: 28, address: '深圳市南山区' },
+    { id: 10002, name: '李四2', nickname: 'T2', role: '测试工程师', sex: '女', age: 22, address: '广州市天河区' },
+    { id: 10003, name: 'x1111', nickname: 'T3', role: '产品经理', sex: '男', age: 32, address: '上海市浦东新区' },
+    { id: 10004, name: '赵六4', nickname: 'T4', role: '设计师', sex: '女', age: 23, address: '深圳市南山区' },
+    { id: 10005, name: '张三5', nickname: 'T5', role: '开发工程师', sex: '女', age: 30, address: '上海市浦东新区' }
   ]
 })
 
@@ -65,7 +65,7 @@ const gridEvents: VxeGridListeners<RowVO> = {
     // age 小于 27 的列禁止编辑
     disabledAge.value = row.age < 27
     // sex 值编辑为 1 的列禁止编辑
-    disabledSex.value = row.sex === 'Women'
+    disabledSex.value = row.sex === '女'
   }
 }
 </script>

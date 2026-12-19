@@ -31,11 +31,11 @@ const gridOptions = reactive<VxeWithRequired<VxeGridProps<RowVO>, 'data'>>({
   },
   columns: [
     { field: 'id', title: 'ID', width: 80 },
-    { field: 'name', title: 'Name' },
-    { field: 'nickname', title: 'Nickname' },
-    { field: 'sex', title: 'Sex', width: 100 },
-    { field: 'age', title: 'Age', width: 100 },
-    { field: 'address', title: 'Address' }
+    { field: 'name', title: '姓名' },
+    { field: 'nickname', title: '昵称' },
+    { field: 'sex', title: '性别', width: 100 },
+    { field: 'age', title: '年龄', width: 100 },
+    { field: 'address', title: '地址' }
   ],
   data: []
 })

@@ -36,13 +36,13 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name', minWidth: 180, editRender: { name: 'VxeInput', props: { clearable: true } } },
+        { field: 'name', title: '姓名', minWidth: 180, editRender: { name: 'VxeInput', props: { clearable: true } } },
         { field: 'color1', title: '颜色1', width: 100, editRender: { name: 'VxeColorPicker' } },
         { field: 'color2', title: '颜色2', width: 100, editRender: color2EditRender }
       ],
       data: [
-        { id: 10001, name: 'Test1', color1: '', color2: '#FF00FF' },
-        { id: 10002, name: 'Test2', color1: '#409eff', color2: '' }
+        { id: 10001, name: '张三1', color1: '', color2: '#FF00FF' },
+        { id: 10002, name: '李四2', color1: '#409eff', color2: '' }
       ]
     }
 

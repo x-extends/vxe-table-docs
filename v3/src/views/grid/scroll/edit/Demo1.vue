@@ -57,12 +57,12 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: 'Name', editRender: { name: 'input' } },
-        { field: 'nickname', title: 'Nickname', editRender: { name: 'input' } },
-        { field: 'role', title: 'Role', editRender: { name: 'input' } },
-        { field: 'age', title: 'Age', editRender: editConfig },
-        { field: 'sex', title: 'Sex', editRender: { name: 'input' } },
-        { field: 'date', title: 'Date', editRender: { name: 'VxeDatePicker' } }
+        { field: 'name', title: '姓名', editRender: { name: 'input' } },
+        { field: 'nickname', title: '昵称', editRender: { name: 'input' } },
+        { field: 'role', title: '岗位', editRender: { name: 'input' } },
+        { field: 'age', title: '年龄', editRender: editConfig },
+        { field: 'sex', title: '性别', editRender: { name: 'input' } },
+        { field: 'date', title: '日期', editRender: { name: 'VxeDatePicker' } }
       ],
       data: []
     }
@@ -84,7 +84,7 @@ export default Vue.extend({
             id: i,
             name: `名称${i}`,
             nickname: '',
-            role: `角色${i}`,
+            role: ['开发工程师', '测试工程师', '产品经理', '设计师'][i % 4],
             age: '18',
             sex: '',
             date: ''

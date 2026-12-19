@@ -32,24 +32,24 @@ const emit = defineEmits([
 const showPopup = ref(false)
 
 const mockList: RowVO[] = [
-  { name: 'Test1', role: 'Develop', sex: '男' },
-  { name: 'Test2', role: 'Test', sex: '女' },
-  { name: 'Test3', role: 'PM', sex: '男' },
-  { name: 'Test43', role: 'Designer', sex: '女' },
-  { name: 'Test512', role: 'Develop', sex: '男' },
-  { name: 'Test61', role: 'Develop', sex: '男' },
-  { name: 'Test71', role: 'Designer', sex: '女' },
-  { name: 'Test58', role: 'Develop', sex: '男' },
-  { name: 'Test77', role: 'Test', sex: '女' },
-  { name: 'Test916', role: 'Develop', sex: '男' },
-  { name: 'Test28', role: 'Test', sex: '女' },
-  { name: 'Test121', role: 'Develop', sex: '男' },
-  { name: 'Test834', role: 'PM', sex: '女' },
-  { name: 'Test316', role: 'Develop', sex: '女' },
-  { name: 'Test97', role: 'PM', sex: '男' },
-  { name: 'Test41', role: 'Develop', sex: '女' },
-  { name: 'Test27', role: 'PM', sex: '男' },
-  { name: 'Test3218', role: 'PM', sex: '女' }
+  { name: '张三1', role: '开发工程师', sex: '男' },
+  { name: '李四2', role: '测试工程师', sex: '女' },
+  { name: '王五3', role: '产品经理', sex: '男' },
+  { name: '王五43', role: '设计师', sex: '女' },
+  { name: '赵六512', role: '开发工程师', sex: '男' },
+  { name: '张三61', role: '开发工程师', sex: '男' },
+  { name: '王五71', role: '设计师', sex: '女' },
+  { name: '李四58', role: '开发工程师', sex: '男' },
+  { name: '张三77', role: '测试工程师', sex: '女' },
+  { name: '赵六916', role: '开发工程师', sex: '男' },
+  { name: '赵六28', role: '测试工程师', sex: '女' },
+  { name: '张三121', role: '开发工程师', sex: '男' },
+  { name: '李四834', role: '产品经理', sex: '女' },
+  { name: '赵六316', role: '开发工程师', sex: '女' },
+  { name: '张三97', role: '产品经理', sex: '男' },
+  { name: '张三41', role: '开发工程师', sex: '女' },
+  { name: '王五27', role: '产品经理', sex: '男' },
+  { name: '李四3218', role: '产品经理', sex: '女' }
 ]
 
 const gridOptions = reactive<VxeGridProps<RowVO>>({
@@ -61,9 +61,9 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     isHover: true
   },
   columns: [
-    { field: 'name', title: 'Name' },
-    { field: 'role', title: 'Role' },
-    { field: 'sex', title: 'Sex' }
+    { field: 'name', title: '姓名' },
+    { field: 'role', title: '岗位' },
+    { field: 'sex', title: '性别' }
   ],
   data: mockList
 })

@@ -101,14 +101,14 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name', minWidth: 200, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
+    { field: 'name', title: '姓名', minWidth: 200, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
     { field: 'region', title: '级联选择单选', width: 200, editRender: {}, slots: { edit: 'region_edit', default: 'region_default' } },
     { field: 'regionList', title: '级联选择多选', width: 200, editRender: {}, slots: { edit: 'regionList_edit', default: 'regionList_default' } }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: 'Develop', region: '', regionList: [] },
-    { id: 10002, name: 'Test2', role: 'Test', region: '2-1', regionList: ['1-2', '2-1'] },
-    { id: 10003, name: 'Test3', role: 'PM', region: '', regionList: [] }
+    { id: 10001, name: '张三1', role: '开发工程师', region: '', regionList: [] },
+    { id: 10002, name: '李四2', role: '测试工程师', region: '2-1', regionList: ['1-2', '2-1'] },
+    { id: 10003, name: '王五3', role: '产品经理', region: '', regionList: [] }
   ]
 })
 </script>

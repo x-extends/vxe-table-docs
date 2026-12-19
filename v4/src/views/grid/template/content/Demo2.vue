@@ -36,28 +36,28 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
       slots: {
         content ({ row }) {
           return <VxeTable border data={row.list}>
-          <VxeColumn field="nickname" title="Nickname"></VxeColumn>
-          <VxeColumn field="content" title="Content"></VxeColumn>
-          <VxeColumn field="amount" title="Amount"></VxeColumn>
+          <VxeColumn field="nickname" title="昵称"></VxeColumn>
+          <VxeColumn field="content" title="内容"></VxeColumn>
+          <VxeColumn field="amount" title="金额"></VxeColumn>
         </VxeTable>
         }
       }
     },
-    { field: 'name', title: 'Name' },
-    { field: 'sex', title: 'Sex' },
-    { field: 'num', title: 'Number' },
-    { field: 'age', title: 'Age' },
-    { field: 'address', title: 'Address' }
+    { field: 'name', title: '姓名' },
+    { field: 'sex', title: '性别' },
+    { field: 'num', title: '数量' },
+    { field: 'age', title: '年龄' },
+    { field: 'address', title: '地址' }
   ],
   data: [
     {
       id: 10001,
-      name: 'Test1',
-      role: 'Develop',
+      name: '张三1',
+      role: '开发工程师',
       sex: '0',
       age: 28,
       num: 234,
-      address: 'test abc',
+      address: '上海市浦东新区',
       list: [
         { nickname: '张三', content: '内容22', amount: 99 },
         { nickname: '王五', content: '内容56', amount: 42 },
@@ -66,12 +66,12 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     },
     {
       id: 10002,
-      name: 'Test2',
-      role: 'Test',
+      name: '李四2',
+      role: '测试工程师',
       sex: '1',
       age: 22,
       num: 34,
-      address: 'Guangzhou',
+      address: '广州市天河区',
       list: [
         { nickname: '张三', content: '内容184', amount: 45 },
         { nickname: '李四', content: '内容2344', amount: 64 }

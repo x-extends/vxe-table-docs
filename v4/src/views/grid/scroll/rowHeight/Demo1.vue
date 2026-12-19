@@ -45,8 +45,8 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     { type: 'seq', title: '序号', width: 100 },
     { field: 'name', title: '图片', width: 140, align: 'center', slots: { default: 'name_default' } },
     { field: 'info', title: '基本信息', slots: { default: 'info_default' } },
-    { field: 'num', title: 'Num', width: 200 },
-    { field: 'address', title: 'Address', width: 200 }
+    { field: 'num', title: '数量', width: 200 },
+    { field: 'address', title: '地址', width: 200 }
   ],
   data: []
 })
@@ -63,7 +63,7 @@ const loadList = (size = 200) => {
         imgUrl: 'https://vxeui.com/resource/img/546.gif',
         info: `info ${i}`,
         num: 20,
-        address: 'shenzhen shen'
+        address: '深圳市南山区 shen'
       })
     }
     gridOptions.data = dataList
