@@ -10,5 +10,13 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="grid/cellTemplate/allEdit/Demo2">
+      <template #tip>
+        <vxe-tip status="primary" title="虚拟滚动">
+          <div>虚拟滚动，大数据量使用</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>

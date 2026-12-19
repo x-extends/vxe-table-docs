@@ -93,7 +93,12 @@ export const gridRouteConfig: RouteRecordConfig = {
         { path: 'remote', name: 'ComponentGridSortRemote', component: () => import('@/views/grid/sort/remote/CodeExample.vue') },
         { path: 'sortMethod', name: 'ComponentGridSortSortMethod', component: () => import('@/views/grid/sort/sortMethod/CodeExample.vue') },
         { path: 'setSort', name: 'ComponentGridSortSetSort', component: () => import('@/views/grid/sort/setSort/CodeExample.vue') },
-        { path: 'iconVisibleMethod', name: 'ComponentGridSortIconVisibleMethod', component: () => import('@/views/grid/sort/iconVisibleMethod/CodeExample.vue') }
+        { path: 'iconVisibleMethod', name: 'ComponentGridSortIconVisibleMethod', component: () => import('@/views/grid/sort/iconVisibleMethod/CodeExample.vue') },
+        { path: 'allowBtn', name: 'ComponentGridSortAllowBtn', component: () => import('@/views/grid/sort/allowBtn/CodeExample.vue') },
+        { path: 'defaultSort', name: 'ComponentGridSortDefaultSort', component: () => import('@/views/grid/sort/defaultSort/CodeExample.vue') },
+        { path: 'orders', name: 'ComponentGridSortOrders', component: () => import('@/views/grid/sort/orders/CodeExample.vue') },
+        { path: 'sortType', name: 'ComponentGridSortSortType', component: () => import('@/views/grid/sort/sortType/CodeExample.vue') },
+        { path: 'trigger', name: 'ComponentGridSortTrigger', component: () => import('@/views/grid/sort/trigger/CodeExample.vue') }
       ]
     },
     {
@@ -411,7 +416,11 @@ export const gridRouteConfig: RouteRecordConfig = {
         { path: 'selectModalTable', name: 'ComponentGridExpandSelectModalTable', component: () => import('@/views/grid/expand/selectModalTable/CodeExample.vue') },
         { path: 'vnTree', name: 'ComponentGridExpandVnTree', component: () => import('@/views/grid/expand/vnTree/CodeExample.vue') },
         { path: 'product1', name: 'ComponentGridExpandProduct1', component: () => import('@/views/grid/expand/product1/CodeExample.vue') },
-        { path: 'product2', name: 'ComponentGridExpandProduct2', component: () => import('@/views/grid/expand/product2/CodeExample.vue') }
+        { path: 'product2', name: 'ComponentGridExpandProduct2', component: () => import('@/views/grid/expand/product2/CodeExample.vue') },
+        { path: 'icon', name: 'ComponentGridExpandIcon', component: () => import('@/views/grid/expand/icon/CodeExample.vue') },
+        { path: 'toggleMethod', name: 'ComponentGridExpandToggleMethod', component: () => import('@/views/grid/expand/toggleMethod/CodeExample.vue') },
+        { path: 'trigger', name: 'ComponentGridExpandTrigger', component: () => import('@/views/grid/expand/trigger/CodeExample.vue') },
+        { path: 'visibleMethod', name: 'ComponentGridExpandVisibleMethod', component: () => import('@/views/grid/expand/visibleMethod/CodeExample.vue') }
       ]
     },
     {
@@ -425,7 +434,10 @@ export const gridRouteConfig: RouteRecordConfig = {
         { path: 'privilege', name: 'ComponentGridMenuPrivilege', component: () => import('@/views/grid/menu/privilege/CodeExample.vue') },
         { path: 'permissionCode', name: 'ComponentGridMenuPermissionCode', component: () => import('@/views/grid/menu/permissionCode/CodeExample.vue') },
         { path: 'width', name: 'ComponentGridMenuWidth', component: () => import('@/views/grid/menu/width/CodeExample.vue') },
-        { path: 'className', name: 'ComponentGridMenuClassName', component: () => import('@/views/grid/menu/className/CodeExample.vue') }
+        { path: 'className', name: 'ComponentGridMenuClassName', component: () => import('@/views/grid/menu/className/CodeExample.vue') },
+        { path: 'body', name: 'ComponentGridMenuBody', component: () => import('@/views/grid/menu/body/CodeExample.vue') },
+        { path: 'footer', name: 'ComponentGridMenuFooter', component: () => import('@/views/grid/menu/footer/CodeExample.vue') },
+        { path: 'header', name: 'ComponentGridMenuHeader', component: () => import('@/views/grid/menu/header/CodeExample.vue') }
       ]
     },
     {
@@ -476,6 +488,7 @@ export const gridRouteConfig: RouteRecordConfig = {
         { path: 'drawer', name: 'ComponentGridCustomDrawer', component: () => import('@/views/grid/custom/drawer/CodeExample.vue') },
         { path: 'maxHeight', name: 'ComponentGridCustomMaxHeight', component: () => import('@/views/grid/custom/maxHeight/CodeExample.vue') },
         { path: 'defHide', name: 'ComponentGridCustomDefHide', component: () => import('@/views/grid/custom/defHide/CodeExample.vue') },
+        { path: 'manual', name: 'ComponentGridCustomManual', component: () => import('@/views/grid/custom/manual/CodeExample.vue') },
         { path: 'checkMethod', name: 'ComponentGridCustomCheckMethod', component: () => import('@/views/grid/custom/checkMethod/CodeExample.vue') },
         { path: 'visibleMethod', name: 'ComponentGridCustomVisibleMethod', component: () => import('@/views/grid/custom/visibleMethod/CodeExample.vue') },
         { path: 'resizableWidth', name: 'ComponentGridCustomResizableWidth', component: () => import('@/views/grid/custom/resizableWidth/CodeExample.vue') },
@@ -564,6 +577,7 @@ export const gridRouteConfig: RouteRecordConfig = {
           component: RouteLayout,
           children: [
             { path: 'base', name: 'ComponentGridTreeCheckboxBase', component: () => import('@/views/grid/tree/checkbox/base/CodeExample.vue') },
+            { path: 'defaultCheck', name: 'ComponentGridTreeCheckboxDefaultCheck', component: () => import('@/views/grid/tree/checkbox/defaultCheck/CodeExample.vue') },
             { path: 'labelField', name: 'ComponentGridTreeCheckboxLabelField', component: () => import('@/views/grid/tree/checkbox/labelField/CodeExample.vue') },
             { path: 'checkStrictly', name: 'ComponentGridTreeCheckboxCheckStrictly', component: () => import('@/views/grid/tree/checkbox/checkStrictly/CodeExample.vue') },
             { path: 'strictlyHeader', name: 'ComponentGridTreeCheckboxStrictlyHeader', component: () => import('@/views/grid/tree/checkbox/strictlyHeader/CodeExample.vue') }
@@ -577,7 +591,16 @@ export const gridRouteConfig: RouteRecordConfig = {
         { path: 'groupFields', name: 'ComponentGridTreeGroupFields', component: () => import('@/views/grid/tree/groupFields/CodeExample.vue') },
         { path: 'spanMethod', name: 'ComponentGridTreeSpanMethod', component: () => import('@/views/grid/tree/spanMethod/CodeExample.vue') },
         { path: 'lazy', name: 'ComponentGridTreeLazy', component: () => import('@/views/grid/tree/lazy/CodeExample.vue') },
-        { path: 'product1', name: 'ComponentGridTreeProduct1', component: () => import('@/views/grid/tree/product1/CodeExample.vue') }
+        { path: 'product1', name: 'ComponentGridTreeProduct1', component: () => import('@/views/grid/tree/product1/CodeExample.vue') },
+        { path: 'basic', name: 'ComponentGridTreeBasic', component: () => import('@/views/grid/tree/basic/CodeExample.vue') },
+        { path: 'accordion', name: 'ComponentGridTreeAccordion', component: () => import('@/views/grid/tree/accordion/CodeExample.vue') },
+        { path: 'currentColumn', name: 'ComponentGridTreeCurrentColumn', component: () => import('@/views/grid/tree/currentColumn/CodeExample.vue') },
+        { path: 'currentRow', name: 'ComponentGridTreeCurrentRow', component: () => import('@/views/grid/tree/currentRow/CodeExample.vue') },
+        { path: 'menu', name: 'ComponentGridTreeMenu', component: () => import('@/views/grid/tree/menu/CodeExample.vue') },
+        { path: 'maxHeight', name: 'ComponentGridTreeMaxHeight', component: () => import('@/views/grid/tree/maxHeight/CodeExample.vue') },
+        { path: 'expand', name: 'ComponentGridTreeExpand', component: () => import('@/views/grid/tree/expand/CodeExample.vue') },
+        { path: 'expandLazy', name: 'ComponentGridTreeExpandLazy', component: () => import('@/views/grid/tree/expandLazy/CodeExample.vue') },
+        { path: 'lazyEdit', name: 'ComponentGridTreeLazyEdit', component: () => import('@/views/grid/tree/lazyEdit/CodeExample.vue') }
       ]
     },
     {
@@ -632,6 +655,7 @@ export const gridRouteConfig: RouteRecordConfig = {
         { path: 'vxe-text-ellipsis', name: 'ComponentGridCellRenderVxeTextEllipsis', component: () => import('@/views/grid/cellRender/vxe-text-ellipsis/CodeExample.vue') },
         { path: 'vxe-rate', name: 'ComponentGridCellRenderVxeRate', component: () => import('@/views/grid/cellRender/vxe-rate/CodeExample.vue') },
         { path: 'vxe-upload', name: 'ComponentGridCellRenderVxeUpload', component: () => import('@/views/grid/cellRender/vxe-upload/CodeExample.vue') },
+        { path: 'vxe-slider', name: 'ComponentGridCellRenderVxeSlider', component: () => import('@/views/grid/cellRender/vxe-slider/CodeExample.vue') },
         { path: 'allEdit', name: 'ComponentGridCellRenderAllEdit', component: () => import('@/views/grid/cellRender/allEdit/CodeExample.vue') }
       ]
     },
@@ -653,6 +677,11 @@ export const gridRouteConfig: RouteRecordConfig = {
         { path: 'vxe-upload', name: 'ComponentGridCellTemplateVxeUpload', component: () => import('@/views/grid/cellTemplate/vxe-upload/CodeExample.vue') },
         { path: 'vxe-modal', name: 'ComponentGridCellTemplateVxeModal', component: () => import('@/views/grid/cellTemplate/vxe-modal/CodeExample.vue') },
         { path: 'vxe-drawer', name: 'ComponentGridCellTemplateVxeDrawer', component: () => import('@/views/grid/cellTemplate/vxe-drawer/CodeExample.vue') },
+        { path: 'vxe-image-group', name: 'ComponentGridCellTemplateVxeImageGroup', component: () => import('@/views/grid/cellTemplate/vxe-image-group/CodeExample.vue') },
+        { path: 'vxe-radio-group', name: 'ComponentGridCellTemplateVxeRadioGroup', component: () => import('@/views/grid/cellTemplate/vxe-radio-group/CodeExample.vue') },
+        { path: 'vxe-rate', name: 'ComponentGridCellTemplateVxeRate', component: () => import('@/views/grid/cellTemplate/vxe-rate/CodeExample.vue') },
+        { path: 'vxe-slider', name: 'ComponentGridCellTemplateVxeSlider', component: () => import('@/views/grid/cellTemplate/vxe-slider/CodeExample.vue') },
+        { path: 'vxe-text-ellipsis', name: 'ComponentGridCellTemplateVxeTextEllipsis', component: () => import('@/views/grid/cellTemplate/vxe-text-ellipsis/CodeExample.vue') },
         { path: 'allEdit', name: 'ComponentGridCellTemplateAllEdit', component: () => import('@/views/grid/cellTemplate/allEdit/CodeExample.vue') }
       ]
     },
@@ -720,7 +749,25 @@ export const gridRouteConfig: RouteRecordConfig = {
         { path: 'drawerForm', name: 'ComponentGridEditDrawerForm', component: () => import('@/views/grid/edit/drawerForm/CodeExample.vue') },
         { path: 'drawerSelect', name: 'ComponentGridEditDrawerSelect', component: () => import('@/views/grid/edit/drawerSelect/CodeExample.vue') },
         { path: 'selectRowOption', name: 'ComponentGridEditSelectRowOption', component: () => import('@/views/grid/edit/selectRowOption/CodeExample.vue') },
-        { path: 'rowSave', name: 'ComponentGridEditRowSave', component: () => import('@/views/grid/edit/rowSave/CodeExample.vue') }
+        { path: 'rowSave', name: 'ComponentGridEditRowSave', component: () => import('@/views/grid/edit/rowSave/CodeExample.vue') },
+        { path: 'autoFocus', name: 'ComponentGridEditAutoFocus', component: () => import('@/views/grid/edit/autoFocus/CodeExample.vue') },
+        { path: 'cellPlaceholder', name: 'ComponentGridEditCellPlaceholder', component: () => import('@/views/grid/edit/cellPlaceholder/CodeExample.vue') },
+        { path: 'insert', name: 'ComponentGridEditInsert', component: () => import('@/views/grid/edit/insert/CodeExample.vue') },
+        { path: 'update', name: 'ComponentGridEditUpdate', component: () => import('@/views/grid/edit/update/CodeExample.vue') },
+        { path: 'remove', name: 'ComponentGridEditRemove', component: () => import('@/views/grid/edit/remove/CodeExample.vue') },
+        { path: 'pending', name: 'ComponentGridEditPending', component: () => import('@/views/grid/edit/pending/CodeExample.vue') },
+        { path: 'revert', name: 'ComponentGridEditRevert', component: () => import('@/views/grid/edit/revert/CodeExample.vue') },
+        { path: 'select', name: 'ComponentGridEditSelect', component: () => import('@/views/grid/edit/select/CodeExample.vue') },
+        { path: 'cascadingSelect', name: 'ComponentGridEditCascadingSelect', component: () => import('@/views/grid/edit/cascadingSelect/CodeExample.vue') },
+        { path: 'uniqueSelect', name: 'ComponentGridEditUniqueSelect', component: () => import('@/views/grid/edit/uniqueSelect/CodeExample.vue') },
+        { path: 'linkageDisabled', name: 'ComponentGridEditLinkageDisabled', component: () => import('@/views/grid/edit/linkageDisabled/CodeExample.vue') },
+        { path: 'multiLineText', name: 'ComponentGridEditMultiLineText', component: () => import('@/views/grid/edit/multiLineText/CodeExample.vue') },
+        { path: 'rowHeight', name: 'ComponentGridEditRowHeight', component: () => import('@/views/grid/edit/rowHeight/CodeExample.vue') },
+        { path: 'span', name: 'ComponentGridEditSpan', component: () => import('@/views/grid/edit/span/CodeExample.vue') },
+        { path: 'menu', name: 'ComponentGridEditMenu', component: () => import('@/views/grid/edit/menu/CodeExample.vue') },
+        { path: 'fileList', name: 'ComponentGridEditFileList', component: () => import('@/views/grid/edit/fileList/CodeExample.vue') },
+        { path: 'customMultiRow', name: 'ComponentGridEditCustomMultiRow', component: () => import('@/views/grid/edit/customMultiRow/CodeExample.vue') },
+        { path: 'tree', name: 'ComponentGridEditTree', component: () => import('@/views/grid/edit/tree/CodeExample.vue') }
       ]
     },
     {
@@ -946,7 +993,8 @@ export const gridRouteConfig: RouteRecordConfig = {
         { path: 'expandFixed', name: 'ComponentGridScrollExpandFixed', component: () => import('@/views/grid/scroll/expandFixed/CodeExample.vue') },
         { path: 'edit', name: 'ComponentGridScrollEdit', component: () => import('@/views/grid/scroll/edit/CodeExample.vue') },
         { path: 'hvEdit', name: 'ComponentGridScrollHVEdit', component: () => import('@/views/grid/scroll/hvEdit/CodeExample.vue') },
-        { path: 'bigData', name: 'ComponentGridScrollBigData', component: () => import('@/views/grid/scroll/bigData/CodeExample.vue') }
+        { path: 'bigData', name: 'ComponentGridScrollBigData', component: () => import('@/views/grid/scroll/bigData/CodeExample.vue') },
+        { path: 'keyboard', name: 'ComponentGridScrollKeyboard', component: () => import('@/views/grid/scroll/keyboard/CodeExample.vue') }
       ]
     },
     {

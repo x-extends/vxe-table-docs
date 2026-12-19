@@ -34,5 +34,13 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="grid/base/radio/Demo6">
+      <template #tip>
+        <vxe-tip status="primary" title="触发方式">
+          <div>通过 <ApiLink name="grid" prop="trigger" /> 指定触发方式</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>

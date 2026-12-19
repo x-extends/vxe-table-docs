@@ -122,10 +122,10 @@ export const gridNavConfig: NavVO = {
       children: [
         // 设置列宽
         { i18nKey: 'app.compMenu.gridCellWidth', routerLink: { name: 'ComponentGridCellWidth' }, keywords: '设置列宽，单元格宽度' },
-        // 设置单元格边距
-        { i18nKey: 'app.compMenu.gridCellPadding', routerLink: { name: 'ComponentGridCellPadding' }, keywords: '设置边距，单元格边距' },
         // 设置行高
         { i18nKey: 'app.compMenu.gridCellHeight', routerLink: { name: 'ComponentGridCellHeight' }, keywords: '设置单元格高度，设置行高度' },
+        // 设置单元格边距
+        { i18nKey: 'app.compMenu.gridCellPadding', routerLink: { name: 'ComponentGridCellPadding' }, keywords: '设置边距，单元格边距' },
         // 设置垂直对齐
         { i18nKey: 'app.compMenu.gridCellVerticalAlign', routerLink: { name: 'ComponentGridCellVerticalAlign' }, keywords: '设置单元格垂直对齐' }
       ]
@@ -152,18 +152,18 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridMergeColumn', routerLink: { name: 'ComponentGridMergeColumn' } },
         // 合并行与列
         { i18nKey: 'app.compMenu.gridMergeAll', routerLink: { name: 'ComponentGridMergeAll' } },
-        // 自定义合并行与列
-        { i18nKey: 'app.compMenu.gridMergeSpanMethod', routerLink: { name: 'ComponentGridMergeSpanMethod' } },
         // 表尾合并
         { i18nKey: 'app.compMenu.gridMergeFooter', routerLink: { name: 'ComponentGridMergeFooter' } },
         // 表头合并
         { i18nKey: 'app.compMenu.gridMergeHeader', routerLink: { name: 'ComponentGridMergeHeader' } },
-        // 实现横向合并树
-        { i18nKey: 'app.compMenu.gridMergeHorizontal', routerLink: { name: 'ComponentGridMergeHorizontal' } },
+        // 自定义合并行与列
+        { i18nKey: 'app.compMenu.gridMergeSpanMethod', routerLink: { name: 'ComponentGridMergeSpanMethod' } },
         // 与排序同时使用
         { i18nKey: 'app.compMenu.gridMergeSort', routerLink: { name: 'ComponentGridMergeSort' } },
         // 与筛选同时使用
         { i18nKey: 'app.compMenu.gridMergeFilter', routerLink: { name: 'ComponentGridMergeFilter' } },
+        // 实现横向合并树
+        { i18nKey: 'app.compMenu.gridMergeHorizontal', routerLink: { name: 'ComponentGridMergeHorizontal' } },
         // 使用合并列来展示分类
         { i18nKey: 'app.compMenu.gridMergeVnGroup', routerLink: { name: 'ComponentGridMergeVnGroup' } },
         // 快捷键合并
@@ -226,16 +226,16 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridCheckboxReserve', routerLink: { name: 'ComponentGridCheckboxReserve' } },
         // 分页显示保留选中状态
         { i18nKey: 'app.compMenu.gridCheckboxShowReserveStatus', routerLink: { name: 'ComponentGridCheckboxShowReserveStatus' } },
-        // 按键批量范围选择
-        { i18nKey: 'app.compMenu.gridCheckboxBatch', routerLink: { name: 'ComponentGridCheckboxBatch' } },
         // 鼠标滑动范围选择
         { i18nKey: 'app.compMenu.gridCheckboxRange', routerLink: { name: 'ComponentGridCheckboxRange' } },
-        // 单元格选择-复选框
-        { i18nKey: 'app.compMenu.gridCellSelectCheckbox', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_checkbox' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2FareaCheckbox' } } },
+        // 按键批量范围选择
+        { i18nKey: 'app.compMenu.gridCheckboxBatch', routerLink: { name: 'ComponentGridCheckboxBatch' } },
         // 自定义模板
         { i18nKey: 'app.compMenu.gridCheckboxTemplate', routerLink: { name: 'ComponentGridCheckboxTemplate' } },
         // 自定义实现复选框
-        { i18nKey: 'app.compMenu.gridCheckboxCustomChecked', routerLink: { name: 'ComponentGridCheckboxCustomChecked' } }
+        { i18nKey: 'app.compMenu.gridCheckboxCustomChecked', routerLink: { name: 'ComponentGridCheckboxCustomChecked' } },
+        // 单元格选择-复选框
+        { i18nKey: 'app.compMenu.gridCellSelectCheckbox', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_checkbox' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2FareaCheckbox' } } }
       ]
     },
     {
@@ -246,16 +246,26 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridSortBase', routerLink: { name: 'ComponentGridSortBase' } },
         // 多字段排序
         { i18nKey: 'app.compMenu.gridSortMultiple', routerLink: { name: 'ComponentGridSortMultiple' } },
+        // 触发方式
+        { i18nKey: 'app.compMenu.gridSortTrigger', routerLink: { name: 'ComponentGridSortTrigger' } },
+        // 自定义轮询
+        { i18nKey: 'app.compMenu.gridSortOrders', routerLink: { name: 'ComponentGridSortOrders' } },
+        // 按钮控制
+        { i18nKey: 'app.compMenu.gridSortAllowBtn', routerLink: { name: 'ComponentGridSortAllowBtn' } },
+        // 设置默认排序
+        { i18nKey: 'app.compMenu.gridSortDefaultSort', routerLink: { name: 'ComponentGridSortDefaultSort' } },
+        // 设置值的类型
+        { i18nKey: 'app.compMenu.gridSortSortType', routerLink: { name: 'ComponentGridSortSortType' } },
+        // 排序图标
+        { i18nKey: 'app.compMenu.gridSortIconVisibleMethod', routerLink: { name: 'ComponentGridSortIconVisibleMethod' } },
         // 树形排序
         { i18nKey: 'app.compMenu.gridSortTree', routerLink: { name: 'ComponentGridSortTree' } },
-        // 服务端排序
-        { i18nKey: 'app.compMenu.gridSortRemote', routerLink: { name: 'ComponentGridSortRemote' } },
         // 自定义排序
         { i18nKey: 'app.compMenu.gridSortSortMethod', routerLink: { name: 'ComponentGridSortSortMethod' } },
+        // 服务端排序
+        { i18nKey: 'app.compMenu.gridSortRemote', routerLink: { name: 'ComponentGridSortRemote' } },
         // 手动操作排序
-        { i18nKey: 'app.compMenu.gridSortSetSort', routerLink: { name: 'ComponentGridSortSetSort' } },
-        // 排序图标
-        { i18nKey: 'app.compMenu.gridSortIconVisibleMethod', routerLink: { name: 'ComponentGridSortIconVisibleMethod' } }
+        { i18nKey: 'app.compMenu.gridSortSetSort', routerLink: { name: 'ComponentGridSortSetSort' } }
       ]
     },
     {
@@ -264,12 +274,12 @@ export const gridNavConfig: NavVO = {
       children: [
         // 当前列
         { i18nKey: 'app.compMenu.gridCurrentColumnBase', routerLink: { name: 'ComponentGridCurrentColumnBase' } },
-        // 拦截选中
-        { i18nKey: 'app.compMenu.gridCurrentColumnBeforeSelectMethod', routerLink: { name: 'ComponentGridCurrentColumnBeforeSelectMethod' } },
         // 手动触发
         { i18nKey: 'app.compMenu.gridCurrentColumnTrigger', routerLink: { name: 'ComponentGridCurrentColumnTrigger' } },
         // 可取消
-        { i18nKey: 'app.compMenu.gridCurrentColumnStrict', routerLink: { name: 'ComponentGridCurrentColumnStrict' } }
+        { i18nKey: 'app.compMenu.gridCurrentColumnStrict', routerLink: { name: 'ComponentGridCurrentColumnStrict' } },
+        // 拦截选中
+        { i18nKey: 'app.compMenu.gridCurrentColumnBeforeSelectMethod', routerLink: { name: 'ComponentGridCurrentColumnBeforeSelectMethod' } }
       ]
     },
     {
@@ -282,14 +292,14 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridColResizableGroup', routerLink: { name: 'ComponentGridColResizableGroup' } },
         // 冻结列
         { i18nKey: 'app.compMenu.gridColResizableFixed', routerLink: { name: 'ComponentGridColResizableFixed' } },
-        // 双击自适应列宽
-        { i18nKey: 'app.compMenu.gridColResizableDblclickAutoWidth', routerLink: { name: 'ComponentGridColResizableDblclickAutoWidth' } },
-        // 所有单元格可拖拽
-        { i18nKey: 'app.compMenu.gridColResizableAllColumnDrag', routerLink: { name: 'ComponentGridColResizableAllColumnDrag' } },
         // 限制拖拽最小列宽
         { i18nKey: 'app.compMenu.gridColResizableMinWidth', routerLink: { name: 'ComponentGridColResizableMinWidth' } },
         // 限制拖拽最大列宽
         { i18nKey: 'app.compMenu.gridColResizableMaxWidth', routerLink: { name: 'ComponentGridColResizableMaxWidth' } },
+        // 双击自适应列宽
+        { i18nKey: 'app.compMenu.gridColResizableDblclickAutoWidth', routerLink: { name: 'ComponentGridColResizableDblclickAutoWidth' } },
+        // 所有单元格可拖拽
+        { i18nKey: 'app.compMenu.gridColResizableAllColumnDrag', routerLink: { name: 'ComponentGridColResizableAllColumnDrag' } },
         // 手动操作列宽
         { i18nKey: 'app.compMenu.gridColResizableManual', routerLink: { name: 'ComponentGridColResizableManual' } }
       ]
@@ -300,14 +310,24 @@ export const gridNavConfig: NavVO = {
       children: [
         // 拖拽调整列顺序
         { i18nKey: 'app.compMenu.gridColDragSort', routerLink: { name: 'ComponentGridColDragSort' } },
-        // 个性化设置
-        { i18nKey: 'app.compMenu.gridColDragCustom', routerLink: { name: 'ComponentGridColDragCustom' } },
         // 冻结列
         { i18nKey: 'app.compMenu.gridColDragFixed', routerLink: { name: 'ComponentGridColDragFixed' } },
         // 自定义图标
         { i18nKey: 'app.compMenu.gridColDragIcon', routerLink: { name: 'ComponentGridColDragIcon' } },
         // 拖拽辅助样式
         { i18nKey: 'app.compMenu.gridColDragShowGuidesStatus', routerLink: { name: 'ComponentGridColDragShowGuidesStatus' } },
+        // 触发方式
+        { i18nKey: 'app.compMenu.gridColDragTrigger', routerLink: { name: 'ComponentGridColDragTrigger' } },
+        // 拖拽事件
+        { i18nKey: 'app.compMenu.gridColDragEvents', routerLink: { name: 'ComponentGridColDragEvents' } },
+        // 自定义提示
+        { i18nKey: 'app.compMenu.gridColDragTooltipMethod', routerLink: { name: 'ComponentGridColDragTooltipMethod' } },
+        // 禁用按钮
+        { i18nKey: 'app.compMenu.gridColDragDisabledMethod', routerLink: { name: 'ComponentGridColDragDisabledMethod' } },
+        // 按钮可视
+        { i18nKey: 'app.compMenu.gridColDragVisibleMethod', routerLink: { name: 'ComponentGridColDragVisibleMethod' } },
+        // 拖拽拦截
+        { i18nKey: 'app.compMenu.gridColDragDragMethod', routerLink: { name: 'ComponentGridColDragDragMethod' } },
         {
           // 分组表头
           i18nKey: 'app.compMenu.gridGroupHeader',
@@ -326,18 +346,6 @@ export const gridNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.gridColDragGroupCustom', routerLink: { name: 'ComponentGridColDragGroupCustom' } }
           ]
         },
-        // 触发方式
-        { i18nKey: 'app.compMenu.gridColDragTrigger', routerLink: { name: 'ComponentGridColDragTrigger' } },
-        // 拖拽事件
-        { i18nKey: 'app.compMenu.gridColDragEvents', routerLink: { name: 'ComponentGridColDragEvents' } },
-        // 自定义提示
-        { i18nKey: 'app.compMenu.gridColDragTooltipMethod', routerLink: { name: 'ComponentGridColDragTooltipMethod' } },
-        // 禁用按钮
-        { i18nKey: 'app.compMenu.gridColDragDisabledMethod', routerLink: { name: 'ComponentGridColDragDisabledMethod' } },
-        // 按钮可视
-        { i18nKey: 'app.compMenu.gridColDragVisibleMethod', routerLink: { name: 'ComponentGridColDragVisibleMethod' } },
-        // 拖拽拦截
-        { i18nKey: 'app.compMenu.gridColDragDragMethod', routerLink: { name: 'ComponentGridColDragDragMethod' } },
         {
           // 自定义插槽模板
           i18nKey: 'app.compMenu.gridCustomSlotTemplate',
@@ -348,6 +356,8 @@ export const gridNavConfig: NavVO = {
         },
         // 手动移动
         { i18nKey: 'app.compMenu.gridColDragManual', routerLink: { name: 'ComponentGridColDragManual' } },
+        // 个性化设置
+        { i18nKey: 'app.compMenu.gridColDragCustom', routerLink: { name: 'ComponentGridColDragCustom' } },
         // 同时行与列拖拽
         { i18nKey: 'app.compMenu.gridColDragRowCol', routerLink: { name: 'ComponentGridColDragRowCol' } }
       ]
@@ -358,12 +368,12 @@ export const gridNavConfig: NavVO = {
       children: [
         // 当前行
         { i18nKey: 'app.compMenu.gridCurrentRowBase', routerLink: { name: 'ComponentGridCurrentRowBase' } },
-        // 拦截选中
-        { i18nKey: 'app.compMenu.gridCurrentRowBeforeSelectMethod', routerLink: { name: 'ComponentGridCurrentRowBeforeSelectMethod' } },
         // 手动触发
         { i18nKey: 'app.compMenu.gridCurrentRowTrigger', routerLink: { name: 'ComponentGridCurrentRowTrigger' } },
         // 可取消
-        { i18nKey: 'app.compMenu.gridCurrentRowStrict', routerLink: { name: 'ComponentGridCurrentRowStrict' } }
+        { i18nKey: 'app.compMenu.gridCurrentRowStrict', routerLink: { name: 'ComponentGridCurrentRowStrict' } },
+        // 拦截选中
+        { i18nKey: 'app.compMenu.gridCurrentRowBeforeSelectMethod', routerLink: { name: 'ComponentGridCurrentRowBeforeSelectMethod' } }
       ]
     },
     {
@@ -378,12 +388,12 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridRowResizableTree', routerLink: { name: 'ComponentGridRowResizableTree' } },
         // 拖拽按钮位置
         { i18nKey: 'app.compMenu.gridRowResizableRowResize', routerLink: { name: 'ComponentGridRowResizableRowResize' } },
+        // 手动操作行高
+        { i18nKey: 'app.compMenu.gridRowResizableManual', routerLink: { name: 'ComponentGridRowResizableManual' } },
         // 双击自适应行高
         { i18nKey: 'app.compMenu.gridRowResizableDblclickAutoHeight', routerLink: { name: 'ComponentGridRowResizableDblclickAutoHeight' } },
         // 所有单元格可拖拽
         { i18nKey: 'app.compMenu.gridRowResizableAllRowDrag', routerLink: { name: 'ComponentGridRowResizableAllRowDrag' } },
-        // 手动操作行高
-        { i18nKey: 'app.compMenu.gridRowResizableManual', routerLink: { name: 'ComponentGridRowResizableManual' } },
         // 手动刷新行高
         { i18nKey: 'app.compMenu.gridRowResizableRecalcManual', routerLink: { name: 'ComponentGridRowResizableRecalcManual' } },
         // 实现自适应文本域
@@ -404,6 +414,18 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridRowDragIcon', routerLink: { name: 'ComponentGridRowDragIcon' } },
         // 拖拽辅助样式
         { i18nKey: 'app.compMenu.gridRowDragShowGuidesStatus', routerLink: { name: 'ComponentGridRowDragShowGuidesStatus' } },
+        // 触发方式
+        { i18nKey: 'app.compMenu.gridRowDragTrigger', routerLink: { name: 'ComponentGridRowDragTrigger' } },
+        // 拖拽事件
+        { i18nKey: 'app.compMenu.gridRowDragEvents', routerLink: { name: 'ComponentGridRowDragEvents' } },
+        // 自定义提示
+        { i18nKey: 'app.compMenu.gridRowDragTooltipMethod', routerLink: { name: 'ComponentGridRowDragTooltipMethod' } },
+        // 禁用按钮
+        { i18nKey: 'app.compMenu.gridRowDragDisabledMethod', routerLink: { name: 'ComponentGridRowDragDisabledMethod' } },
+        // 按钮可视
+        { i18nKey: 'app.compMenu.gridRowDragVisibleMethod', routerLink: { name: 'ComponentGridRowDragVisibleMethod' } },
+        // 拖拽拦截
+        { i18nKey: 'app.compMenu.gridRowDragDragMethod', routerLink: { name: 'ComponentGridRowDragDragMethod' } },
         {
           // 树结构
           i18nKey: 'app.compMenu.gridTree',
@@ -430,18 +452,6 @@ export const gridNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.gridRowDragTreeCossTable', routerLink: { name: 'ComponentGridRowDragTreeCossTable' } }
           ]
         },
-        // 触发方式
-        { i18nKey: 'app.compMenu.gridRowDragTrigger', routerLink: { name: 'ComponentGridRowDragTrigger' } },
-        // 拖拽事件
-        { i18nKey: 'app.compMenu.gridRowDragEvents', routerLink: { name: 'ComponentGridRowDragEvents' } },
-        // 自定义提示
-        { i18nKey: 'app.compMenu.gridRowDragTooltipMethod', routerLink: { name: 'ComponentGridRowDragTooltipMethod' } },
-        // 禁用按钮
-        { i18nKey: 'app.compMenu.gridRowDragDisabledMethod', routerLink: { name: 'ComponentGridRowDragDisabledMethod' } },
-        // 按钮可视
-        { i18nKey: 'app.compMenu.gridRowDragVisibleMethod', routerLink: { name: 'ComponentGridRowDragVisibleMethod' } },
-        // 拖拽拦截
-        { i18nKey: 'app.compMenu.gridRowDragDragMethod', routerLink: { name: 'ComponentGridRowDragDragMethod' } },
         {
           // 自定义插槽模板
           i18nKey: 'app.compMenu.gridCustomSlotTemplate',
@@ -492,6 +502,12 @@ export const gridNavConfig: NavVO = {
         },
         // 手风琴效果
         { i18nKey: 'app.compMenu.gridRowGroupAccordion', routerLink: { name: 'ComponentGridRowGroupAccordion' } },
+        // 默认展开
+        { i18nKey: 'app.compMenu.gridRowGroupExpandGroupFields', routerLink: { name: 'ComponentGridRowGroupExpandGroupFields' } },
+        // 展示方式
+        { i18nKey: 'app.compMenu.gridRowGroupGroupMode', routerLink: { name: 'ComponentGridRowGroupGroupMode' } },
+        // 触发方式
+        { i18nKey: 'app.compMenu.gridRowGroupTrigger', routerLink: { name: 'ComponentGridRowGroupTrigger' } },
         // 冻结列
         { i18nKey: 'app.compMenu.gridRowGroupFixed', routerLink: { name: 'ComponentGridRowGroupFixed' } },
         // 分组排序
@@ -510,12 +526,6 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridRowGroupContentMethod', routerLink: { name: 'ComponentGridRowGroupContentMethod' } },
         // 自定义合并
         { i18nKey: 'app.compMenu.gridRowGroupSpanMethod', routerLink: { name: 'ComponentGridRowGroupSpanMethod' } },
-        // 默认展开
-        { i18nKey: 'app.compMenu.gridRowGroupExpandGroupFields', routerLink: { name: 'ComponentGridRowGroupExpandGroupFields' } },
-        // 展示方式
-        { i18nKey: 'app.compMenu.gridRowGroupGroupMode', routerLink: { name: 'ComponentGridRowGroupGroupMode' } },
-        // 触发方式
-        { i18nKey: 'app.compMenu.gridRowGroupTrigger', routerLink: { name: 'ComponentGridRowGroupTrigger' } },
         // 手动设置分组
         { i18nKey: 'app.compMenu.gridRowGroupHandleSet', routerLink: { name: 'ComponentGridRowGroupHandleSet' } },
         {
@@ -544,18 +554,26 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridExpandPadding', routerLink: { name: 'ComponentGridExpandPadding' } },
         // 展开容器高度
         { i18nKey: 'app.compMenu.gridExpandHeight', routerLink: { name: 'ComponentGridExpandHeight' } },
+        // 自定义图标
+        { i18nKey: 'app.compMenu.gridExpandIcon', routerLink: { name: 'ComponentGridExpandIcon' } },
+        // 触发方式
+        { i18nKey: 'app.compMenu.gridExpandTrigger', routerLink: { name: 'ComponentGridExpandTrigger' } },
+        // 展开按钮的显示隐藏
+        { i18nKey: 'app.compMenu.gridExpandVisibleMethod', routerLink: { name: 'ComponentGridExpandVisibleMethod' } },
+        // 展开与关闭的控制
+        { i18nKey: 'app.compMenu.gridExpandToggleMethod', routerLink: { name: 'ComponentGridExpandToggleMethod' } },
         // 序号列
         { i18nKey: 'app.compMenu.gridExpandCustomSeq', routerLink: { name: 'ComponentGridExpandCustomSeq' } },
         // 使用冻结列
         { i18nKey: 'app.compMenu.gridExpandFixed', routerLink: { name: 'ComponentGridExpandFixed' } },
-        // 实现展开子表格
-        { i18nKey: 'app.compMenu.gridExpandChildTable', routerLink: { name: 'ComponentGridExpandChildTable' } },
         // 展开模式
         { i18nKey: 'app.compMenu.gridExpandMode', routerLink: { name: 'ComponentGridExpandMode' } },
         // 展保持全部展开状态开模式
         { i18nKey: 'app.compMenu.gridExpandKeepAll', routerLink: { name: 'ComponentGridExpandKeepAll' } },
         // 懒加载
         { i18nKey: 'app.compMenu.gridExpandLazy', routerLink: { name: 'ComponentGridExpandLazy' } },
+        // 实现展开子表格
+        { i18nKey: 'app.compMenu.gridExpandChildTable', routerLink: { name: 'ComponentGridExpandChildTable' } },
         // 实现弹窗选择到子表格
         { i18nKey: 'app.compMenu.gridExpandSelectModalTable', routerLink: { name: 'ComponentGridExpandSelectModalTable' } },
         // 实现联动复选框
@@ -576,6 +594,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridFilterFooter', routerLink: { name: 'ComponentGridFilterFooter' } },
         // 自定义图标
         { i18nKey: 'app.compMenu.gridFilterIcon', routerLink: { name: 'ComponentGridFilterIcon' } },
+        // 显示隐藏图标
+        { i18nKey: 'app.compMenu.gridFilterIconVisibleMethod', routerLink: { name: 'ComponentGridFilterIconVisibleMethod' } },
         // 服务端筛选
         { i18nKey: 'app.compMenu.gridFilterRemote', routerLink: { name: 'ComponentGridFilterRemote' } },
         // 服务端分页筛选
@@ -586,17 +606,15 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridFilterManual', routerLink: { name: 'ComponentGridFilterManual' } },
         // 手动筛选
         { i18nKey: 'app.compMenu.gridFilterSetFilter', routerLink: { name: 'ComponentGridFilterSetFilter' } },
-        // 显示隐藏图标
-        { i18nKey: 'app.compMenu.gridFilterIconVisibleMethod', routerLink: { name: 'ComponentGridFilterIconVisibleMethod' } },
         {
           // 浮动筛选
           i18nKey: 'app.compMenu.gridFloatingFilter',
           children: [
             { title: 'VxeInput', routerLink: { name: 'ComponentGridFilterFloatingVxeInput' } },
             { title: 'VxeNumberInput', routerLink: { name: 'ComponentGridFilterFloatingVxeNumberInput' } },
+            { title: 'VxeSelect', routerLink: { name: 'ComponentGridFilterFloatingVxeSelect' } },
             { title: 'VxeDatePicker', routerLink: { name: 'ComponentGridFilterFloatingVxeDatePicker' } },
             { title: 'VxeDateRangePicker', routerLink: { name: 'ComponentGridFilterFloatingVxeDateRangePicker' } },
-            { title: 'VxeSelect', routerLink: { name: 'ComponentGridFilterFloatingVxeSelect' } },
             { title: 'VxeTreeSelect', routerLink: { name: 'ComponentGridFilterFloatingVxeTreeSelect' } },
             // 显示图标
             { i18nKey: 'app.compMenu.gridFilterFloatingShowIcon', routerLink: { name: 'ComponentGridFilterFloatingShowIcon' } },
@@ -658,22 +676,28 @@ export const gridNavConfig: NavVO = {
       // 右键菜单
       i18nKey: 'app.compMenu.gridContextMenu',
       children: [
+        // 表头菜单
+        { i18nKey: 'app.compMenu.gridMenuHeader', routerLink: { name: 'ComponentGridMenuHeader' } },
+        // 单元格菜单
+        { i18nKey: 'app.compMenu.gridMenuBody', routerLink: { name: 'ComponentGridMenuBody' } },
+        // 表尾菜单
+        { i18nKey: 'app.compMenu.gridMenuFooter', routerLink: { name: 'ComponentGridMenuFooter' } },
         // 自定义前缀
         { i18nKey: 'app.compMenu.gridMenuPrefixConfig', routerLink: { name: 'ComponentGridMenuPrefixConfig' } },
         // 自定义后缀
         { i18nKey: 'app.compMenu.gridMenuSuffixConfig', routerLink: { name: 'ComponentGridMenuSuffixConfig' } },
         // 完整右键菜单
         { i18nKey: 'app.compMenu.gridMenuFull', routerLink: { name: 'ComponentGridMenuFull' } },
+        // 设置宽度
+        { i18nKey: 'app.compMenu.gridMenuWidth', routerLink: { name: 'ComponentGridMenuWidth' } },
+        // 自定义样式
+        { i18nKey: 'app.compMenu.gridMenuClassName', routerLink: { name: 'ComponentGridMenuClassName' } },
         // 同步权限控制
         { i18nKey: 'app.compMenu.gridMenuPrivilege', routerLink: { name: 'ComponentGridMenuPrivilege' } },
         // 异步权限控制
         { i18nKey: 'app.compMenu.gridMenuLoading', routerLink: { name: 'ComponentGridMenuLoading' } },
         // 权限码
         { i18nKey: 'app.compMenu.gridMenuPermissionCode', routerLink: { name: 'ComponentGridMenuPermissionCode' } },
-        // 设置宽度
-        { i18nKey: 'app.compMenu.gridMenuWidth', routerLink: { name: 'ComponentGridMenuWidth' } },
-        // 自定义样式
-        { i18nKey: 'app.compMenu.gridMenuClassName', routerLink: { name: 'ComponentGridMenuClassName' } },
         // 便捷配置 Code 插件
         { i18nKey: 'app.compMenu.gridConvenientCodePlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-menu/grid/full`, linkTarget: '_blank' }
       ]
@@ -702,8 +726,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridToolbarButtons', routerLink: { name: 'ComponentGridToolbarButtons' } },
         // 右侧按钮
         { i18nKey: 'app.compMenu.gridToolbarTools', routerLink: { name: 'ComponentGridToolbarTools' } },
-        // 个性化设置
-        { i18nKey: 'app.compMenu.gridToolbarCustom', routerLink: { name: 'ComponentGridToolbarCustom' } },
+        // 刷新列表
+        { i18nKey: 'app.compMenu.gridToolbarRefresh', routerLink: { name: 'ComponentGridToolbarRefresh' } },
         // 打印功能
         { i18nKey: 'app.compMenu.gridToolbarPrint', routerLink: { name: 'ComponentGridToolbarPrint' } },
         // 最大化显示
@@ -712,8 +736,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridToolbarImport', routerLink: { name: 'ComponentGridToolbarImport' } },
         // 导出数据
         { i18nKey: 'app.compMenu.gridToolbarExport', routerLink: { name: 'ComponentGridToolbarExport' } },
-        // 刷新列表
-        { i18nKey: 'app.compMenu.gridToolbarRefresh', routerLink: { name: 'ComponentGridToolbarRefresh' } },
+        // 个性化设置
+        { i18nKey: 'app.compMenu.gridToolbarCustom', routerLink: { name: 'ComponentGridToolbarCustom' } },
         // 完整功能
         { i18nKey: 'app.compMenu.gridToolbarFull', routerLink: { name: 'ComponentGridToolbarFull' } },
         // 自定义图标
@@ -752,6 +776,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridCustomDrawer', routerLink: { name: 'ComponentGridCustomDrawer' } },
         // 弹出层展示模式
         { i18nKey: 'app.compMenu.gridCustomMaxHeight', routerLink: { name: 'ComponentGridCustomMaxHeight' } },
+        // 实现显示/隐藏列
+        { i18nKey: 'app.compMenu.gridCustomManual', routerLink: { name: 'ComponentGridCustomManual' } },
         // 默认隐藏列
         { i18nKey: 'app.compMenu.gridCustomDefHide', routerLink: { name: 'ComponentGridCustomDefHide' } },
         // 禁用操作操作
@@ -867,16 +893,18 @@ export const gridNavConfig: NavVO = {
       // 树结构
       i18nKey: 'app.compMenu.gridTree',
       children: [
+        // 基础使用
+        { i18nKey: 'app.compMenu.gridTreeBasic', routerLink: { name: 'ComponentGridTreeBasic' } },
         // 平级结构
         { i18nKey: 'app.compMenu.gridTreeLeveling', routerLink: { name: 'ComponentGridTreeLeveling' } },
         // 层级结构
         { i18nKey: 'app.compMenu.gridTreeHierarchy', routerLink: { name: 'ComponentGridTreeHierarchy' } },
         // 斑马线样式
         { i18nKey: 'app.compMenu.gridTreeStripe', routerLink: { name: 'ComponentGridTreeStripe' } },
-        // 自定义图标
-        { i18nKey: 'app.compMenu.gridTreeIcon', routerLink: { name: 'ComponentGridTreeIcon' } },
         // 序号模式
         { i18nKey: 'app.compMenu.gridTreeSeqMode', routerLink: { name: 'ComponentGridTreeSeqMode' } },
+        // 自定义图标
+        { i18nKey: 'app.compMenu.gridTreeIcon', routerLink: { name: 'ComponentGridTreeIcon' } },
         // 显示连接线
         {
           // 显示连接线
@@ -894,6 +922,14 @@ export const gridNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.gridTreeLineColor', routerLink: { name: 'ComponentGridTreeLineColor' } }
           ]
         },
+        // 表格最大高度
+        { i18nKey: 'app.compMenu.gridTreeMaxHeight', routerLink: { name: 'ComponentGridTreeMaxHeight' } },
+        // 手风琴效果
+        { i18nKey: 'app.compMenu.gridTreeAccordion', routerLink: { name: 'ComponentGridTreeAccordion' } },
+        // 高亮行
+        { i18nKey: 'app.compMenu.gridTreeCurrentRow', routerLink: { name: 'ComponentGridTreeCurrentRow' } },
+        // 高亮列
+        { i18nKey: 'app.compMenu.gridTreeCurrentColumn', routerLink: { name: 'ComponentGridTreeCurrentColumn' } },
         // 单选框
         { i18nKey: 'app.compMenu.gridTreeRadio', routerLink: { name: 'ComponentGridTreeRadio' } },
         {
@@ -902,6 +938,8 @@ export const gridNavConfig: NavVO = {
           children: [
             // 基础
             { i18nKey: 'app.compMenu.gridTreeCheckboxBase', routerLink: { name: 'ComponentGridTreeCheckboxBase' } },
+            // 默认选中
+            { i18nKey: 'app.compMenu.gridTreeCheckboxDefaultCheck', routerLink: { name: 'ComponentGridTreeCheckboxDefaultCheck' } },
             // 显示字段内容
             { i18nKey: 'app.compMenu.gridTreeCheckboxLabelField', routerLink: { name: 'ComponentGridTreeCheckboxLabelField' } },
             // 父子不关联
@@ -910,16 +948,20 @@ export const gridNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.gridTreeCheckboxStrictlyHeader', routerLink: { name: 'ComponentGridTreeCheckboxStrictlyHeader' } }
           ]
         },
-        // 冻结列
-        { i18nKey: 'app.compMenu.gridTreeFixed', routerLink: { name: 'ComponentGridTreeFixed' } },
         // 排序
         { i18nKey: 'app.compMenu.gridTreeSort', routerLink: { name: 'ComponentGridTreeSort' } },
         // 筛选
         { i18nKey: 'app.compMenu.gridTreeFilter', routerLink: { name: 'ComponentGridTreeFilter' } },
+        // 冻结列
+        { i18nKey: 'app.compMenu.gridTreeFixed', routerLink: { name: 'ComponentGridTreeFixed' } },
         // 默认展开
         { i18nKey: 'app.compMenu.gridTreeExpandRowKeys', routerLink: { name: 'ComponentGridTreeExpandRowKeys' } },
         // 同时使用展开行
         { i18nKey: 'app.compMenu.gridTreeExpandRow', routerLink: { name: 'ComponentGridTreeExpandRow' } },
+        // 同时使用展开行
+        { i18nKey: 'app.compMenu.gridTreeExpand', routerLink: { name: 'ComponentGridTreeExpand' } },
+        // 同时使用展开行 - 懒加载
+        { i18nKey: 'app.compMenu.gridTreeExpandLazy', routerLink: { name: 'ComponentGridTreeExpandLazy' } },
         // 数据分组
         { i18nKey: 'app.compMenu.gridTreeGroup', routerLink: { name: 'ComponentGridTreeGroup' } },
         // 多字段分组
@@ -928,6 +970,10 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridTreeSpanMethod', routerLink: { name: 'ComponentGridTreeSpanMethod' } },
         // 懒加载
         { i18nKey: 'app.compMenu.gridTreeLazy', routerLink: { name: 'ComponentGridTreeLazy' } },
+        // 懒加载 - 可编辑
+        { i18nKey: 'app.compMenu.gridTreeLazyEdit', routerLink: { name: 'ComponentGridTreeLazyEdit' } },
+        // 右键菜单
+        { i18nKey: 'app.compMenu.gridTreeMenu', routerLink: { name: 'ComponentGridTreeMenu' } },
         // 实现产品列表带明细
         { i18nKey: 'app.compMenu.gridTreeProduct1', routerLink: { name: 'ComponentGridTreeProduct1' } },
         // 单元格选取
@@ -972,6 +1018,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridCellRenderVxeTextEllipsis', routerLink: { name: 'ComponentGridCellRenderVxeTextEllipsis' } },
         // VxeRate 评分
         { i18nKey: 'app.compMenu.gridCellRenderVxeRate', routerLink: { name: 'ComponentGridCellRenderVxeRate' } },
+        // VxeSlider 滑块
+        { i18nKey: 'app.compMenu.gridCellRenderVxeSlider', routerLink: { name: 'ComponentGridCellRenderVxeSlider' } },
         // VxeUpload 上传
         { i18nKey: 'app.compMenu.gridCellRenderVxeUpload', routerLink: { name: 'ComponentGridCellRenderVxeUpload' } },
         // FormatNumberInput 格式化数值
@@ -998,22 +1046,32 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridCellTemplateVxeLink', routerLink: { name: 'ComponentGridCellTemplateVxeLink' } },
         // VxeTag 标签
         { i18nKey: 'app.compMenu.gridCellTemplateVxeTag', routerLink: { name: 'ComponentGridCellTemplateVxeTag' } },
+        // VxeSwitch 开关
+        { i18nKey: 'app.compMenu.gridCellTemplateVxeSwitch', routerLink: { name: 'ComponentGridCellTemplateVxeSwitch' } },
+        // VxeRadioGroup 单选组
+        { i18nKey: 'app.compMenu.gridCellTemplateVxeRadioGroup', routerLink: { name: 'ComponentGridCellTemplateVxeRadioGroup' } },
         // VxeCheckbox 复选框
         { i18nKey: 'app.compMenu.gridCellTemplateVxeCheckbox', routerLink: { name: 'ComponentGridCellTemplateVxeCheckbox' } },
         // VxeCheckboxGroup 复选组
         { i18nKey: 'app.compMenu.gridCellTemplateVxeCheckboxGroup', routerLink: { name: 'ComponentGridCellTemplateVxeCheckboxGroup' } },
-        // VxeSwitch 开关
-        { i18nKey: 'app.compMenu.gridCellTemplateVxeSwitch', routerLink: { name: 'ComponentGridCellTemplateVxeSwitch' } },
-        // VxeButtonGroup 按钮组
-        { i18nKey: 'app.compMenu.gridCellTemplateVxeButtonGroup', routerLink: { name: 'ComponentGridCellTemplateVxeButtonGroup' } },
-        // VxeButton 按钮
-        { i18nKey: 'app.compMenu.gridCellTemplateVxeButton', routerLink: { name: 'ComponentGridCellTemplateVxeButton' } },
-        // VxeImage 图片
-        { i18nKey: 'app.compMenu.gridCellTemplateVxeImage', routerLink: { name: 'ComponentGridCellTemplateVxeImage' } },
         // VxeInput 单行输入框
         { i18nKey: 'app.compMenu.gridCellTemplateVxeInput', routerLink: { name: 'ComponentGridCellTemplateVxeInput' } },
         // VxeTextarea 文本域
         { i18nKey: 'app.compMenu.gridCellTemplateVxeTextarea', routerLink: { name: 'ComponentGridCellTemplateVxeTextarea' } },
+        // VxeButton 按钮
+        { i18nKey: 'app.compMenu.gridCellTemplateVxeButton', routerLink: { name: 'ComponentGridCellTemplateVxeButton' } },
+        // VxeButtonGroup 按钮组
+        { i18nKey: 'app.compMenu.gridCellTemplateVxeButtonGroup', routerLink: { name: 'ComponentGridCellTemplateVxeButtonGroup' } },
+        // VxeRate 评分
+        { i18nKey: 'app.compMenu.gridCellTemplateVxeRate', routerLink: { name: 'ComponentGridCellTemplateVxeRate' } },
+        // VxeSlider 滑块
+        { i18nKey: 'app.compMenu.gridCellTemplateVxeSlider', routerLink: { name: 'ComponentGridCellTemplateVxeSlider' } },
+        // VxeImage 图片
+        { i18nKey: 'app.compMenu.gridCellTemplateVxeImage', routerLink: { name: 'ComponentGridCellTemplateVxeImage' } },
+        // VxeImageGroup 图片组
+        { i18nKey: 'app.compMenu.gridCellTemplateVxeImageGroup', routerLink: { name: 'ComponentGridCellTemplateVxeImageGroup' } },
+        // VxeTextEllipsis 文本溢出省略
+        { i18nKey: 'app.compMenu.gridCellTemplateVxeTextEllipsis', routerLink: { name: 'ComponentGridCellTemplateVxeTextEllipsis' } },
         // VxeUpload 上传
         { i18nKey: 'app.compMenu.gridCellTemplateVxeUpload', routerLink: { name: 'ComponentGridCellTemplateVxeUpload' } },
         // VxeModal 弹窗
@@ -1034,14 +1092,28 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridEditClick', routerLink: { name: 'ComponentGridEditClick' } },
         // 双击编辑
         { i18nKey: 'app.compMenu.gridEditDblclick', routerLink: { name: 'ComponentGridEditDblclick' } },
-        // 自动清除编辑
-        { i18nKey: 'app.compMenu.gridEditAutoClear', routerLink: { name: 'ComponentGridEditAutoClear' } },
         // 手动编辑
         { i18nKey: 'app.compMenu.gridEditManual', routerLink: { name: 'ComponentGridEditManual' } },
         // 编辑模式
         { i18nKey: 'app.compMenu.gridEditMode', routerLink: { name: 'ComponentGridEditMode' } },
+        // 自动清除编辑
+        { i18nKey: 'app.compMenu.gridEditAutoClear', routerLink: { name: 'ComponentGridEditAutoClear' } },
+        // 编辑与聚焦
+        { i18nKey: 'app.compMenu.gridEditAutoFocus', routerLink: { name: 'ComponentGridEditAutoFocus' } },
         // 编辑状态
         { i18nKey: 'app.compMenu.gridEditStatus', routerLink: { name: 'ComponentGridEditStatus' } },
+        // 空值占位符
+        { i18nKey: 'app.compMenu.gridEditCellPlaceholder', routerLink: { name: 'ComponentGridEditCellPlaceholder' } },
+        // 禁用单元格编辑
+        { i18nKey: 'app.compMenu.gridEditCellDisable', routerLink: { name: 'ComponentGridEditCellDisable' } },
+        // 禁用行编辑
+        { i18nKey: 'app.compMenu.gridEditRowDisable', routerLink: { name: 'ComponentGridEditRowDisable' } },
+        // 编辑之前拦截
+        { i18nKey: 'app.compMenu.gridEditBeforeEdit', routerLink: { name: 'ComponentGridEditBeforeEdit' } },
+        // 单元格校验
+        { i18nKey: 'app.compMenu.gridEditCellValid', routerLink: { name: 'ComponentGridEditCellValid' } },
+        // 行校验
+        { i18nKey: 'app.compMenu.gridEditRowValid', routerLink: { name: 'ComponentGridEditRowValid' } },
         {
           // 临时数据 - 内置增删改
           i18nKey: 'app.compMenu.gridTempDataBuiltinCrud',
@@ -1070,24 +1142,50 @@ export const gridNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.gridEditHandleOriginalUpdate', routerLink: { name: 'ComponentGridEditHandleOriginalUpdate' } }
           ]
         },
-        // 行校验
-        { i18nKey: 'app.compMenu.gridEditRowValid', routerLink: { name: 'ComponentGridEditRowValid' } },
-        // 禁用行编辑
-        { i18nKey: 'app.compMenu.gridEditRowDisable', routerLink: { name: 'ComponentGridEditRowDisable' } },
-        // 禁用单元格编辑
-        { i18nKey: 'app.compMenu.gridEditCellDisable', routerLink: { name: 'ComponentGridEditCellDisable' } },
-        // 单元格校验
-        { i18nKey: 'app.compMenu.gridEditCellValid', routerLink: { name: 'ComponentGridEditCellValid' } },
-        // 编辑之前拦截
-        { i18nKey: 'app.compMenu.gridEditBeforeEdit', routerLink: { name: 'ComponentGridEditBeforeEdit' } },
-        // 负数自动标红
-        { i18nKey: 'app.compMenu.gridEditShowNegativeStatus', routerLink: { name: 'ComponentGridEditShowNegativeStatus' } },
+        // 插入临时数据
+        { i18nKey: 'app.compMenu.gridEditInsert', routerLink: { name: 'ComponentGridEditInsert' } },
+        // 修改数据
+        { i18nKey: 'app.compMenu.gridEditUpdate', routerLink: { name: 'ComponentGridEditUpdate' } },
+        // 删除行数据
+        { i18nKey: 'app.compMenu.gridEditRemove', routerLink: { name: 'ComponentGridEditRemove' } },
+        // 标记删除行
+        { i18nKey: 'app.compMenu.gridEditPending', routerLink: { name: 'ComponentGridEditPending' } },
+        // 还原数据
+        { i18nKey: 'app.compMenu.gridEditRevert', routerLink: { name: 'ComponentGridEditRevert' } },
+        // 自动选中
+        { i18nKey: 'app.compMenu.gridEditSelect', routerLink: { name: 'ComponentGridEditSelect' } },
+        // 实现行保存功能
+        { i18nKey: 'app.compMenu.gridEditRowSave', routerLink: { name: 'ComponentGridEditRowSave' } },
+        // 实现单元格实时保存
+        { i18nKey: 'app.compMenu.gridEditRealtimeSave', routerLink: { name: 'ComponentGridEditRealtimeSave' } },
         // 实现复选框启用编辑
         { i18nKey: 'app.compMenu.gridEditCheckboxCol', routerLink: { name: 'ComponentGridEditCheckboxCol' } },
+        // 实现每行独立下拉选项
+        { i18nKey: 'app.compMenu.gridEditSelectRowOption', routerLink: { name: 'ComponentGridEditSelectRowOption' } },
+        // 实现每行唯一下拉选项
+        { i18nKey: 'app.compMenu.gridEditUniqueSelect', routerLink: { name: 'ComponentGridEditUniqueSelect' } },
+        // 实现多列下拉联动
+        { i18nKey: 'app.compMenu.gridEditCascadingSelect', routerLink: { name: 'ComponentGridEditCascadingSelect' } },
+        // 实现联动禁用
+        { i18nKey: 'app.compMenu.gridEditLinkageDisabled', routerLink: { name: 'ComponentGridEditLinkageDisabled' } },
+        // 实现多行文本编辑
+        { i18nKey: 'app.compMenu.gridEditMultiLineText', routerLink: { name: 'ComponentGridEditMultiLineText' } },
+        // 设置行高
+        { i18nKey: 'app.compMenu.gridEditRowHeight', routerLink: { name: 'ComponentGridEditRowHeight' } },
+        // 使用合并行与列
+        { i18nKey: 'app.compMenu.gridEditSpan', routerLink: { name: 'ComponentGridEditSpan' } },
+        // 使用右键菜单
+        { i18nKey: 'app.compMenu.gridEditMenu', routerLink: { name: 'ComponentGridEditMenu' } },
+        // 树结构
+        { i18nKey: 'app.compMenu.gridEditTree', routerLink: { name: 'ComponentGridEditTree' } },
+        // 实现附件列表
+        { i18nKey: 'app.compMenu.gridEditFileList', routerLink: { name: 'ComponentGridEditFileList' } },
         // 实现行字段的合计
         { i18nKey: 'app.compMenu.gridEditRowImmediately', routerLink: { name: 'ComponentGridEditRowImmediately' } },
         // 实现表尾实时合计
         { i18nKey: 'app.compMenu.gridEditFooterImmediately', routerLink: { name: 'ComponentGridEditFooterImmediately' } },
+        // 负数自动标红
+        { i18nKey: 'app.compMenu.gridEditShowNegativeStatus', routerLink: { name: 'ComponentGridEditShowNegativeStatus' } },
         // 实现弹窗编辑表单
         { i18nKey: 'app.compMenu.gridEditModalForm', routerLink: { name: 'ComponentGridEditModalForm' } },
         // 实现弹窗选择数据
@@ -1096,12 +1194,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridEditDrawerForm', routerLink: { name: 'ComponentGridEditDrawerForm' } },
         // 实现抽屉选择数据
         { i18nKey: 'app.compMenu.gridEditDrawerSelect', routerLink: { name: 'ComponentGridEditDrawerSelect' } },
-        // 实现每行独立下拉选项
-        { i18nKey: 'app.compMenu.gridEditSelectRowOption', routerLink: { name: 'ComponentGridEditSelectRowOption' } },
-        // 实现行保存功能
-        { i18nKey: 'app.compMenu.gridEditRowSave', routerLink: { name: 'ComponentGridEditRowSave' } },
-        // 实现单元格实时保存
-        { i18nKey: 'app.compMenu.gridEditRealtimeSave', routerLink: { name: 'ComponentGridEditRealtimeSave' } },
+        // 自定义实现编辑
+        { i18nKey: 'app.compMenu.gridEditCustomMultiRow', routerLink: { name: 'ComponentGridEditCustomMultiRow' } },
         // 复制与粘贴
         { i18nKey: 'app.compMenu.gridCopyAndPaste', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'areaClip' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2Fclip%2Fbase' } } },
         // 渲染图表
@@ -1136,18 +1230,18 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridEditRenderVxeCascader', routerLink: { name: 'ComponentGridEditRenderVxeCascader' } },
         // VxeTableSelect 下拉表格选择
         { i18nKey: 'app.compMenu.gridEditRenderVxeTableSelect', routerLink: { name: 'ComponentGridEditRenderVxeTableSelect' } },
-        // 集成第三方扩展插件
-        { i18nKey: 'app.compMenu.gridIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/grid/edit/el-input`, linkTarget: '_blank' },
-        // 事件监听
-        { i18nKey: 'app.compMenu.gridEditRenderEvents', routerLink: { name: 'ComponentGridEditRenderEvents' } },
-        // 阻止激活编辑
-        { i18nKey: 'app.compMenu.gridEditRenderBeforeEdit', routerLink: { name: 'ComponentGridEditRenderBeforeEdit' } },
         // 启用与关闭
         { i18nKey: 'app.compMenu.gridEditRenderEnabled', routerLink: { name: 'ComponentGridEditRenderEnabled' } },
         // 禁用编辑
         { i18nKey: 'app.compMenu.gridEditRenderDisableEdit', routerLink: { name: 'ComponentGridEditRenderDisableEdit' } },
         // 切换编辑与只读
         { i18nKey: 'app.compMenu.gridEditRenderReadonly', routerLink: { name: 'ComponentGridEditRenderReadonly' } },
+        // 阻止激活编辑
+        { i18nKey: 'app.compMenu.gridEditRenderBeforeEdit', routerLink: { name: 'ComponentGridEditRenderBeforeEdit' } },
+        // 事件监听
+        { i18nKey: 'app.compMenu.gridEditRenderEvents', routerLink: { name: 'ComponentGridEditRenderEvents' } },
+        // 集成第三方扩展插件
+        { i18nKey: 'app.compMenu.gridIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/grid/edit/el-input`, linkTarget: '_blank' },
         {
           // 自定义渲染器
           i18nKey: 'app.compMenu.gridCustomRenderer',
@@ -1364,12 +1458,6 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridCustomData', routerLink: { name: 'ComponentGridExportData' } },
         // 格式化导出内容
         { i18nKey: 'app.compMenu.gridExportExportMethod', routerLink: { name: 'ComponentGridExportExportMethod' } },
-        // 高级导出
-        { i18nKey: 'app.compMenu.gridExportAdvanced', routerLink: { name: 'ComponentGridExportAdvanced' } },
-        // 弹窗参数
-        { i18nKey: 'app.compMenu.gridExportModelOptions', routerLink: { name: 'ComponentGridExportModelOptions' } },
-        // 功能设置
-        { i18nKey: 'app.compMenu.gridExportSettingOptions', routerLink: { name: 'ComponentGridExportSettingOptions' } },
         // 排除列
         { i18nKey: 'app.compMenu.gridExportExcludeFields', routerLink: { name: 'ComponentGridExportExcludeFields' } },
         // 指定列
@@ -1380,6 +1468,12 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridExportCheckMethod', routerLink: { name: 'ComponentGridExportCheckMethod' } },
         // 单元格类型
         { i18nKey: 'app.compMenu.gridExportCellType', routerLink: { name: 'ComponentGridExportCellType' } },
+        // 高级导出
+        { i18nKey: 'app.compMenu.gridExportAdvanced', routerLink: { name: 'ComponentGridExportAdvanced' } },
+        // 弹窗参数
+        { i18nKey: 'app.compMenu.gridExportModelOptions', routerLink: { name: 'ComponentGridExportModelOptions' } },
+        // 功能设置
+        { i18nKey: 'app.compMenu.gridExportSettingOptions', routerLink: { name: 'ComponentGridExportSettingOptions' } },
         // 服务端导出
         { i18nKey: 'app.compMenu.gridExportRemote', routerLink: { name: 'ComponentGridExportRemote' } },
         // 自定义保存类型
@@ -1448,24 +1542,24 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridPrintBase', routerLink: { name: 'ComponentGridPrintBase' } },
         // 列宽
         { i18nKey: 'app.compMenu.gridPrintWidth', routerLink: { name: 'ComponentGridPrintWidth' } },
-        // 自定义顶部和底部
-        { i18nKey: 'app.compMenu.gridPrintBeforeMethod', routerLink: { name: 'ComponentGridPrintBeforeMethod' } },
-        // 高级打印
-        { i18nKey: 'app.compMenu.gridPrintAdvanced', routerLink: { name: 'ComponentGridPrintAdvanced' } },
-        // 弹窗参数
-        { i18nKey: 'app.compMenu.gridPrintModelOptions', routerLink: { name: 'ComponentGridPrintModelOptions' } },
-        // 功能设置
-        { i18nKey: 'app.compMenu.gridPrintSettingOptions', routerLink: { name: 'ComponentGridPrintSettingOptions' } },
-        // 指定列
-        { i18nKey: 'app.compMenu.gridPrintColumns', routerLink: { name: 'ComponentGridPrintColumns' } },
-        // 禁止勾选列
-        { i18nKey: 'app.compMenu.gridPrintCheckMethod', routerLink: { name: 'ComponentGridPrintCheckMethod' } },
         // 自定义页眉/标题
         { i18nKey: 'app.compMenu.gridPrintHeader', routerLink: { name: 'ComponentGridPrintHeader' } },
         // 自定义页尾/页码
         { i18nKey: 'app.compMenu.gridPrintFooter', routerLink: { name: 'ComponentGridPrintFooter' } },
         // 设置边距
         { i18nKey: 'app.compMenu.gridPrintMargin', routerLink: { name: 'ComponentGridPrintMargin' } },
+        // 自定义顶部和底部
+        { i18nKey: 'app.compMenu.gridPrintBeforeMethod', routerLink: { name: 'ComponentGridPrintBeforeMethod' } },
+        // 指定列
+        { i18nKey: 'app.compMenu.gridPrintColumns', routerLink: { name: 'ComponentGridPrintColumns' } },
+        // 禁止勾选列
+        { i18nKey: 'app.compMenu.gridPrintCheckMethod', routerLink: { name: 'ComponentGridPrintCheckMethod' } },
+        // 高级打印
+        { i18nKey: 'app.compMenu.gridPrintAdvanced', routerLink: { name: 'ComponentGridPrintAdvanced' } },
+        // 弹窗参数
+        { i18nKey: 'app.compMenu.gridPrintModelOptions', routerLink: { name: 'ComponentGridPrintModelOptions' } },
+        // 功能设置
+        { i18nKey: 'app.compMenu.gridPrintSettingOptions', routerLink: { name: 'ComponentGridPrintSettingOptions' } },
         {
           // 自定义插槽模板
           i18nKey: 'app.compMenu.gridCustomSlotTemplate',
@@ -1557,7 +1651,9 @@ export const gridNavConfig: NavVO = {
         // 可编辑 + 纵向和横向
         { i18nKey: 'app.compMenu.gridScrollHVEdit', routerLink: { name: 'ComponentGridScrollHVEdit' } },
         // 百万级数据量
-        { i18nKey: 'app.compMenu.gridScrollBigData', routerLink: { name: 'ComponentGridScrollBigData' }, keywords: 'big' }
+        { i18nKey: 'app.compMenu.gridScrollBigData', routerLink: { name: 'ComponentGridScrollBigData' }, keywords: 'big' },
+        // 按键导航
+        { i18nKey: 'app.compMenu.gridScrollKeyboard', routerLink: { name: 'ComponentGridScrollKeyboard' } }
       ]
     },
     {

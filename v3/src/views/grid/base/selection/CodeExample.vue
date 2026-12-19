@@ -8,6 +8,14 @@
       </template>
     </CodeLight>
 
+    <CodeLight path="grid/base/selection/Demo5">
+      <template #tip>
+        <vxe-tip status="primary" title="触发方式">
+          <div>通过配置 <ApiLink name="grid" prop="trigger"/>=row 设置触发方式，点击行可勾选</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
+
     <CodeLight path="grid/base/selection/Demo6">
       <template #tip>
         <vxe-tip status="primary" title="复选框">

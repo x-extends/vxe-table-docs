@@ -175,10 +175,10 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.tableCheckboxVisibleMethod', routerLink: { name: 'ComponentTableCheckboxVisibleMethod' } },
             // 鼠标滑动范围选择
             { i18nKey: 'app.compMenu.tableCheckboxRange', routerLink: { name: 'ComponentTableCheckboxRange' } },
-            // 单元格选择-复选框
-            { i18nKey: 'app.compMenu.tableCellSelectCheckbox', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_checkbox' }, query: { previewPath: '%2FextendCellArea%2Ftable%2FareaCheckbox' } } },
             // 自定义模板
-            { i18nKey: 'app.compMenu.tableCheckboxTemplate', routerLink: { name: 'ComponentTableCheckboxTemplate' } }
+            { i18nKey: 'app.compMenu.tableCheckboxTemplate', routerLink: { name: 'ComponentTableCheckboxTemplate' } },
+            // 单元格选择-复选框
+            { i18nKey: 'app.compMenu.tableCellSelectCheckbox', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_checkbox' }, query: { previewPath: '%2FextendCellArea%2Ftable%2FareaCheckbox' } } }
           ]
         },
         {
@@ -436,8 +436,6 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.tableToolbarButtons', routerLink: { name: 'ComponentTableToolbarButtons' } },
             // 右侧按钮
             { i18nKey: 'app.compMenu.tableToolbarTools', routerLink: { name: 'ComponentTableToolbarTools' } },
-            // 个性化设置
-            { i18nKey: 'app.compMenu.tableToolbarCustom', routerLink: { name: 'ComponentTableToolbarCustom' } },
             // 刷新功能
             { i18nKey: 'app.compMenu.tableToolbarRefresh', routerLink: { name: 'ComponentTableToolbarRefresh' } },
             // 打印功能
@@ -446,6 +444,8 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.tableToolbarImport', routerLink: { name: 'ComponentTableToolbarImport' } },
             // 导出功能
             { i18nKey: 'app.compMenu.tableToolbarExport', routerLink: { name: 'ComponentTableToolbarExport' } },
+            // 个性化设置
+            { i18nKey: 'app.compMenu.tableToolbarCustom', routerLink: { name: 'ComponentTableToolbarCustom' } },
             {
               // 自定义插槽模板
               i18nKey: 'app.compMenu.tableCustomSlotTemplate',
@@ -476,6 +476,8 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.tableCustomModal', routerLink: { name: 'ComponentTableCustomModal' } },
             // 抽屉模式
             { i18nKey: 'app.compMenu.tableCustomDrawer', routerLink: { name: 'ComponentTableCustomDrawer' } },
+            // 实现显示/隐藏列
+            { i18nKey: 'app.compMenu.tableCustomManual', routerLink: { name: 'ComponentTableCustomManual' } },
             // 默认隐藏列
             { i18nKey: 'app.compMenu.tableCustomDefHide', routerLink: { name: 'ComponentTableCustomDefHide' } },
             // 禁用操作操作
@@ -511,9 +513,7 @@ export const tableNavConfig: NavVO = {
             // 自定义服务端保存
             { i18nKey: 'app.compMenu.tableCustomRemote', routerLink: { name: 'ComponentTableCustomRemote' } },
             // 实现服务端保存与恢复
-            { i18nKey: 'app.compMenu.tableCustomRemoteFull', routerLink: { name: 'ComponentTableCustomRemoteFull' } },
-            // 实现显示/隐藏列
-            { i18nKey: 'app.compMenu.tableCustomManual', routerLink: { name: 'ComponentTableCustomManual' } }
+            { i18nKey: 'app.compMenu.tableCustomRemoteFull', routerLink: { name: 'ComponentTableCustomRemoteFull' } }
           ]
         },
         {
@@ -963,10 +963,10 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.tableSpecifyData', routerLink: { name: 'ComponentTableExportData' } },
             // 格式化单元格内容
             { i18nKey: 'app.compMenu.tableExportExportMethod', routerLink: { name: 'ComponentTableExportExportMethod' } },
-            // 高级导出
-            { i18nKey: 'app.compMenu.tableExportAdvanced', routerLink: { name: 'ComponentTableExportAdvanced' } },
             // 指定默认列
-            { i18nKey: 'app.compMenu.tableExportColumns', routerLink: { name: 'ComponentTableExportColumns' } }
+            { i18nKey: 'app.compMenu.tableExportColumns', routerLink: { name: 'ComponentTableExportColumns' } },
+            // 高级导出
+            { i18nKey: 'app.compMenu.tableExportAdvanced', routerLink: { name: 'ComponentTableExportAdvanced' } }
           ]
         },
         {
@@ -1098,14 +1098,14 @@ export const tableNavConfig: NavVO = {
           // 功能示例
           i18nKey: 'app.compMenu.tableFeatureExamples',
           children: [
-            // 在页签中使用
-            { i18nKey: 'app.compMenu.tableOtherTabs', routerLink: { name: 'ComponentTableOtherTabs' } },
             // 实现多行文本溢出省略
             { i18nKey: 'app.compMenu.tableOtherLineEllipsis', routerLink: { name: 'ComponentTableOtherLineEllipsis' } },
-            // 实现记账凭证
-            { i18nKey: 'app.compMenu.tableOtherBookkeepingVoucher', routerLink: { name: 'ComponentTableOtherBookkeepingVoucher' } },
+            // 在页签中使用
+            { i18nKey: 'app.compMenu.tableOtherTabs', routerLink: { name: 'ComponentTableOtherTabs' } },
             // 实现折叠列
             { i18nKey: 'app.compMenu.tableOtherCollapseColumn', routerLink: { name: 'ComponentTableOtherCollapseColumn' } },
+            // 实现记账凭证
+            { i18nKey: 'app.compMenu.tableOtherBookkeepingVoucher', routerLink: { name: 'ComponentTableOtherBookkeepingVoucher' } },
             // 实现左边树和右边表格
             { i18nKey: 'app.compMenu.tableOtherLeftRight', routerLink: { name: 'ComponentTableOtherLeftRight' } }
           ]
@@ -1237,30 +1237,6 @@ export const tableNavConfig: NavVO = {
           ]
         },
         {
-          // 可编辑
-          i18nKey: 'app.compMenu.tableEditable',
-          children: [
-            // 实现一个金额输入
-            { i18nKey: 'app.compMenu.globalRendererTableEditMyEditAmount', routerLink: { name: 'GlobalRendererTableEditMyEditAmount' }, keywords: 'edit-render' },
-            // 实现一个下拉表格
-            { i18nKey: 'app.compMenu.globalRendererTableEditMyEditPulldown', routerLink: { name: 'GlobalRendererTableEditMyEditPulldown' }, keywords: 'edit-render' },
-            // 与 cell-render 组合使用
-            { i18nKey: 'app.compMenu.globalRendererTableEditMixRender', routerLink: { name: 'GlobalRendererTableEditMixRender' }, keywords: 'edit-render' },
-            // 集成第三方扩展插件
-            { i18nKey: 'app.compMenu.tableIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/table/edit/el-input`, linkTarget: '_blank' }
-          ]
-        },
-        {
-          // 展开行
-          i18nKey: 'app.compMenu.tableExpandRow',
-          children: [
-            // 实现一个展开列表
-            { i18nKey: 'app.compMenu.globalRendererTableExpandMyExpandList', routerLink: { name: 'GlobalRendererTableExpandMyExpandList' }, keywords: 'content-render' },
-            // 实现一个展开表格
-            { i18nKey: 'app.compMenu.globalRendererTableExpandMyExpandTable', routerLink: { name: 'GlobalRendererTableExpandMyExpandTable' }, keywords: 'content-render' }
-          ]
-        },
-        {
           // 工具栏
           i18nKey: 'app.compMenu.tableToolbar',
           children: [
@@ -1294,6 +1270,30 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.globalRendererTableMyEmptyImg', routerLink: { name: 'GlobalRendererTableMyEmptyImg' }, keywords: 'empty-render' },
             // 实现一个空数据显示图片
             { i18nKey: 'app.compMenu.globalRendererTableMyEmptyText', routerLink: { name: 'GlobalRendererTableMyEmptyText' }, keywords: 'empty-render' }
+          ]
+        },
+        {
+          // 展开行
+          i18nKey: 'app.compMenu.tableExpandRow',
+          children: [
+            // 实现一个展开列表
+            { i18nKey: 'app.compMenu.globalRendererTableExpandMyExpandList', routerLink: { name: 'GlobalRendererTableExpandMyExpandList' }, keywords: 'content-render' },
+            // 实现一个展开表格
+            { i18nKey: 'app.compMenu.globalRendererTableExpandMyExpandTable', routerLink: { name: 'GlobalRendererTableExpandMyExpandTable' }, keywords: 'content-render' }
+          ]
+        },
+        {
+          // 可编辑
+          i18nKey: 'app.compMenu.tableEditable',
+          children: [
+            // 实现一个金额输入
+            { i18nKey: 'app.compMenu.globalRendererTableEditMyEditAmount', routerLink: { name: 'GlobalRendererTableEditMyEditAmount' }, keywords: 'edit-render' },
+            // 实现一个下拉表格
+            { i18nKey: 'app.compMenu.globalRendererTableEditMyEditPulldown', routerLink: { name: 'GlobalRendererTableEditMyEditPulldown' }, keywords: 'edit-render' },
+            // 与 cell-render 组合使用
+            { i18nKey: 'app.compMenu.globalRendererTableEditMixRender', routerLink: { name: 'GlobalRendererTableEditMixRender' }, keywords: 'edit-render' },
+            // 集成第三方扩展插件
+            { i18nKey: 'app.compMenu.tableIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/table/edit/el-input`, linkTarget: '_blank' }
           ]
         }
       ]

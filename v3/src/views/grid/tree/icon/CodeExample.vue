@@ -15,5 +15,13 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="grid/tree/icon/Demo3">
+      <template #tip>
+        <vxe-tip status="primary" title="自定义图标">
+          <div>还可以通过 <ApiLink name="grid" prop="tree-config"/>={<ApiLink name="grid" prop="toggleMethod"/>} 方法实现展开与关闭的细节处理，返回值用来决定是否允许继续执行</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>
