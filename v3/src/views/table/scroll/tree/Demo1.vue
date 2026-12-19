@@ -20,7 +20,7 @@
       <vxe-column type="checkbox" width="60"></vxe-column>
       <vxe-column type="seq" width="300" tree-node></vxe-column>
       <vxe-column field="id" title="Id" width="120"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="200"></vxe-column>
+      <vxe-column field="name" title="姓名" min-width="200"></vxe-column>
       <vxe-column field="attr1" title="Attr1" width="120"></vxe-column>
       <vxe-column field="attr2" title="Attr2" width="160"></vxe-column>
       <vxe-column field="attr3" title="Attr3" width="120"></vxe-column>

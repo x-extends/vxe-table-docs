@@ -6,7 +6,7 @@
       :edit-config="{mode: 'row', trigger: 'click'}"
       :data="tableData">
       <vxe-column type="seq" width="60"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="180" :edit-render="{name: 'VxeInput'}"></vxe-column>
+      <vxe-column field="name" title="姓名" min-width="180" :edit-render="{name: 'VxeInput'}"></vxe-column>
       <vxe-column field="color1" title="颜色1" width="100" :edit-render="{name: 'VxeColorPicker'}"></vxe-column>
       <vxe-column field="color1" title="颜色2" width="100" :edit-render="color2EditRender"></vxe-column>
     </vxe-table>
@@ -27,8 +27,8 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const tableData: RowVO[] = [
-      { id: 10001, name: 'Test1', color1: '', color2: '#FF00FF' },
-      { id: 10002, name: 'Test2', color1: '#409eff', color2: '' }
+      { id: 10001, name: '张三1', color1: '', color2: '#FF00FF' },
+      { id: 10002, name: '李四2', color1: '#409eff', color2: '' }
     ]
 
     const color2EditRender: VxeColumnPropTypes.EditRender<RowVO> = {

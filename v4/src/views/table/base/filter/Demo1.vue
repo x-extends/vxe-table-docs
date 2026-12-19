@@ -6,9 +6,9 @@
       :data="tableData"
     >
       <vxe-column field="id" title="ID"></vxe-column>
-      <vxe-column field="name" title="Name"></vxe-column>
-      <vxe-column field="sex" title="Sex" :filters="sexOptions" :filter-multiple="false"></vxe-column>
-      <vxe-column field="age" title="Age" :filters="ageOptions"></vxe-column>
+      <vxe-column field="name" title="姓名"></vxe-column>
+      <vxe-column field="sex" title="性别" :filters="sexOptions" :filter-multiple="false"></vxe-column>
+      <vxe-column field="age" title="年龄" :filters="ageOptions"></vxe-column>
       <vxe-column field="time" title="Time"></vxe-column>
     </vxe-table>
   </div>
@@ -28,15 +28,15 @@ interface RowVO {
 }
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', role: 'Develop', sex: 'Women', age: 28, address: 'test abc' },
-  { id: 10002, name: 'Test2', role: 'Test', sex: 'Man', age: 22, address: 'Guangzhou' },
-  { id: 10003, name: 'Test3', role: 'PM', sex: 'Women', age: 32, address: 'Shanghai' },
-  { id: 10004, name: 'Test4', role: 'Designer', sex: 'Man', age: 24, address: 'Shanghai' }
+  { id: 10001, name: '张三1', role: '开发工程师', sex: '女', age: 28, address: '上海市浦东新区' },
+  { id: 10002, name: '李四2', role: '测试工程师', sex: '男', age: 22, address: '广州市天河区' },
+  { id: 10003, name: '王五3', role: '产品经理', sex: '女', age: 32, address: '深圳市南山区' },
+  { id: 10004, name: '赵六4', role: '设计师', sex: '男', age: 24, address: '深圳市南山区' }
 ])
 
 const sexOptions = ref<VxeColumnPropTypes.Filters>([
-  { label: 'Man', value: 'Man' },
-  { label: 'Women', value: 'Women' }
+  { label: '男', value: '男' },
+  { label: '女', value: '女' }
 ])
 
 const ageOptions = ref<VxeColumnPropTypes.Filters>([

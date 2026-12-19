@@ -5,7 +5,7 @@
       show-overflow
       :data="tableData">
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="200"></vxe-column>
+      <vxe-column field="name" title="姓名" min-width="200"></vxe-column>
       <vxe-column field="hobby1" title="只读" width="300" :cell-render="hobby1CellRender"></vxe-column>
       <vxe-column field="hobby2" title="编辑" width="300" :cell-render="hobby2CellRender"></vxe-column>
     </vxe-table>
@@ -54,9 +54,9 @@ export default Vue.extend({
     }
 
     const tableData : RowVO[] = [
-      { id: 10001, name: 'Test1', role: 'Develop', hobby1: '', hobby2: '3' },
-      { id: 10002, name: 'Test2', role: 'Test', hobby1: '2', hobby2: '' },
-      { id: 10003, name: 'Test3', role: 'PM', hobby1: '1', hobby2: '2' }
+      { id: 10001, name: '张三1', role: '开发工程师', hobby1: '', hobby2: '3' },
+      { id: 10002, name: '李四2', role: '测试工程师', hobby1: '2', hobby2: '' },
+      { id: 10003, name: '王五3', role: '产品经理', hobby1: '1', hobby2: '2' }
     ]
 
     return {

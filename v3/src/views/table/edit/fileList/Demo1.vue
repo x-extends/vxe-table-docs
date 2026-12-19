@@ -16,14 +16,14 @@
       :edit-config="{trigger: 'click', mode: 'cell'}">
       <vxe-column type="checkbox" width="60"></vxe-column>
       <vxe-column type="seq" width="60"></vxe-column>
-      <vxe-column field="name" title="Name" :edit-render="{}">
+      <vxe-column field="name" title="姓名" :edit-render="{}">
         <template #edit="{ row }">
           <input type="text" v-model="row.name">
         </template>
       </vxe-column>
-      <vxe-column field="type" title="Type"></vxe-column>
-      <vxe-column field="size" title="Size"></vxe-column>
-      <vxe-column field="date" title="Date"></vxe-column>
+      <vxe-column field="type" title="类型"></vxe-column>
+      <vxe-column field="size" title="尺寸"></vxe-column>
+      <vxe-column field="date" title="日期"></vxe-column>
     </vxe-table>
   </div>
 </template>

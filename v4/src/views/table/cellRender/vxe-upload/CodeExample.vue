@@ -10,7 +10,7 @@
 
     <CodeLight path="table/cellRender/vxe-upload/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="上传图片">
           上传图片
         </vxe-tip>
       </template>

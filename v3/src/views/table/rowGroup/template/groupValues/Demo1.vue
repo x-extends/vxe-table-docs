@@ -6,7 +6,7 @@
       height="500"
       :aggregate-config="aggregateConfig"
       :data="tableData">
-      <vxe-column field="name" title="Name" min-width="300" row-group-node>
+      <vxe-column field="name" title="姓名" min-width="300" row-group-node>
         <template #group-content="{ groupContent }">
           <span style="color: blue">⭐{{ groupContent }}</span>
         </template>
@@ -14,14 +14,14 @@
           <span style="color: red;">🔥{{ row[column.field] }}</span>
         </template>
       </vxe-column>
-      <vxe-column field="role" title="Role"></vxe-column>
-      <vxe-column field="sex" title="Sex"></vxe-column>
-      <vxe-column field="num" title="Num" agg-func>
+      <vxe-column field="role" title="岗位"></vxe-column>
+      <vxe-column field="sex" title="性别"></vxe-column>
+      <vxe-column field="num" title="数量" agg-func>
         <template #group-values="{ aggValue }">
           <span style="color: orange;">数量（{{ aggValue }}）</span>
         </template>
       </vxe-column>
-      <vxe-column field="address" title="Address"></vxe-column>
+      <vxe-column field="address" title="地址"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -48,26 +48,26 @@ export default Vue.extend({
     }
 
     const tableData: RowVO[] = [
-      { id: 10001, name: 'Test1', role: 'Develop', sex: 'Women', age: 28, num: 250, date: '2025-02-01', address: 'test abc' },
-      { id: 10002, name: 'Test2', role: 'Test', sex: 'Man', age: 22, num: 425, date: '2025-01-01', address: 'Guangzhou' },
-      { id: 10003, name: 'Test3', role: 'PM', sex: 'Women', age: 32, num: 100, date: '2025-05-01', address: 'Shanghai' },
-      { id: 10004, name: 'Test4', role: 'Designer', sex: 'Man', age: 32, num: 789, date: '2025-01-01', address: 'test abc' },
-      { id: 10005, name: 'Test5', role: 'Develop', sex: 'Man', age: 30, num: 485, date: '2025-01-01', address: 'Shanghai' },
-      { id: 10006, name: 'Test6', role: 'Designer', sex: 'Man', age: 30, num: 865, date: '2025-03-01', address: 'test abc' },
-      { id: 10007, name: 'Test7', role: 'Test', sex: 'Women', age: 29, num: 105, date: '2025-05-01', address: 'test abc' },
-      { id: 10008, name: 'Test8', role: 'PM', sex: 'Women', age: 35, num: 648, date: '2025-11-01', address: 'test abc' },
-      { id: 10009, name: 'Test9', role: 'Test', sex: 'Man', age: 21, num: 235, date: '2025-05-01', address: 'test abc' },
-      { id: 10010, name: 'Test10', role: 'PM', sex: 'Women', age: 28, num: 10, date: '2025-03-01', address: 'test abc' },
-      { id: 10011, name: 'Test11', role: 'Test', sex: 'Women', age: 29, num: 25, date: '2025-03-01', address: 'test abc' },
-      { id: 10012, name: 'Test12', role: 'Develop', sex: 'Man', age: 37, num: 435, date: '2025-10-01', address: 'test abc' },
-      { id: 10013, name: 'Test13', role: 'Test', sex: 'Women', age: 24, num: 209, date: '2025-02-01', address: 'test abc' },
-      { id: 10014, name: 'Test14', role: 'Develop', sex: 'Man', age: 34, num: 305, date: '2025-08-01', address: 'test abc' },
-      { id: 10015, name: 'Test15', role: 'Designer', sex: 'Man', age: 21, num: 305, date: '2025-05-01', address: 'test abc' },
-      { id: 10016, name: 'Test16', role: 'Designer', sex: 'Women', age: 21, num: 202, date: '2025-10-01', address: 'test abc' },
-      { id: 10017, name: 'Test17', role: 'Test', sex: 'Man', age: 31, num: 45, date: '2025-12-01', address: 'test abc' },
-      { id: 10018, name: 'Test18', role: 'Develop', sex: 'Women', age: 32, num: 405, date: '2025-10-01', address: 'test abc' },
-      { id: 10019, name: 'Test19', role: 'Test', sex: 'Man', age: 37, num: 980, date: '2025-02-01', address: 'test abc' },
-      { id: 10020, name: 'Test20', role: 'Develop', sex: 'Man', age: 41, num: 808, date: '2025-03-01', address: 'test abc' }
+      { id: 10001, name: '张三1', role: '开发工程师', sex: '女', age: 28, num: 250, date: '2025-02-01', address: '上海市浦东新区' },
+      { id: 10002, name: '李四2', role: '测试工程师', sex: '男', age: 22, num: 425, date: '2025-01-01', address: '广州市天河区' },
+      { id: 10003, name: '王五3', role: '产品经理', sex: '女', age: 32, num: 100, date: '2025-05-01', address: '深圳市南山区' },
+      { id: 10004, name: '赵六4', role: '设计师', sex: '男', age: 32, num: 789, date: '2025-01-01', address: '上海市浦东新区' },
+      { id: 10005, name: '张三5', role: '开发工程师', sex: '男', age: 30, num: 485, date: '2025-01-01', address: '深圳市南山区' },
+      { id: 10006, name: '李四6', role: '设计师', sex: '男', age: 30, num: 865, date: '2025-03-01', address: '上海市浦东新区' },
+      { id: 10007, name: '王五7', role: '测试工程师', sex: '女', age: 29, num: 105, date: '2025-05-01', address: '上海市浦东新区' },
+      { id: 10008, name: '赵六8', role: '产品经理', sex: '女', age: 35, num: 648, date: '2025-11-01', address: '上海市浦东新区' },
+      { id: 10009, name: '张三9', role: '测试工程师', sex: '男', age: 21, num: 235, date: '2025-05-01', address: '上海市浦东新区' },
+      { id: 10010, name: '李四10', role: '产品经理', sex: '女', age: 28, num: 10, date: '2025-03-01', address: '上海市浦东新区' },
+      { id: 10011, name: '王五11', role: '测试工程师', sex: '女', age: 29, num: 25, date: '2025-03-01', address: '上海市浦东新区' },
+      { id: 10012, name: '赵六12', role: '开发工程师', sex: '男', age: 37, num: 435, date: '2025-10-01', address: '上海市浦东新区' },
+      { id: 10013, name: '张三13', role: '测试工程师', sex: '女', age: 24, num: 209, date: '2025-02-01', address: '上海市浦东新区' },
+      { id: 10014, name: '李四14', role: '开发工程师', sex: '男', age: 34, num: 305, date: '2025-08-01', address: '上海市浦东新区' },
+      { id: 10015, name: '王五15', role: '设计师', sex: '男', age: 21, num: 305, date: '2025-05-01', address: '上海市浦东新区' },
+      { id: 10016, name: '赵六16', role: '设计师', sex: '女', age: 21, num: 202, date: '2025-10-01', address: '上海市浦东新区' },
+      { id: 10017, name: '张三17', role: '测试工程师', sex: '男', age: 31, num: 45, date: '2025-12-01', address: '上海市浦东新区' },
+      { id: 10018, name: '李四18', role: '开发工程师', sex: '女', age: 32, num: 405, date: '2025-10-01', address: '上海市浦东新区' },
+      { id: 10019, name: '王五19', role: '测试工程师', sex: '男', age: 37, num: 980, date: '2025-02-01', address: '上海市浦东新区' },
+      { id: 10020, name: '赵六20', role: '开发工程师', sex: '男', age: 41, num: 808, date: '2025-03-01', address: '上海市浦东新区' }
     ]
 
     return {

@@ -5,7 +5,7 @@
         <vxe-tip status="primary" title="删除">
           直接对数据进行操作，可以保持数据同步
         </vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="error" title="放弃内部 CRUD 管理器">
           放弃内部 CRUD 管理器，自行操作数据源，CRUD 管理器 内部的相关方法不可使用
         </vxe-tip>
       </template>
@@ -16,7 +16,7 @@
         <vxe-tip status="primary" title="删除">
           树节点同步移除数据
         </vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="error" title="放弃内部 CRUD 管理器">
           放弃内部 CRUD 管理器，自行操作数据源，CRUD 管理器 内部的相关方法不可使用
         </vxe-tip>
       </template>

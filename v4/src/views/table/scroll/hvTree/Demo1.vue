@@ -23,7 +23,7 @@
     >
       <vxe-column type="checkbox" width="60"></vxe-column>
       <vxe-column type="seq" width="60"></vxe-column>
-      <vxe-column field="name" title="Name" tree-node min-width="300"></vxe-column>
+      <vxe-column field="name" title="姓名" tree-node min-width="300"></vxe-column>
       <vxe-column field="id" title="Id" width="100"></vxe-column>
       <vxe-column field="parentId" title="Parent Id" width="100"></vxe-column>
       <vxe-column field="describe" title="Describe" width="400"></vxe-column>

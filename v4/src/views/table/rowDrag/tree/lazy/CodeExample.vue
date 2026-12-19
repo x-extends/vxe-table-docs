@@ -14,7 +14,7 @@
 
     <CodeLight path="table/rowDrag/tree/lazy/Demo2" preview-path="/resource/docsImg/table_row_drag_tree_lazy_auto_expand_to_child.gif">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="在拖拽到子级时自动展开父级">
           通过  <ApiLink name="table" prop="row-drag-config" />.<ApiLink name="table" prop="isAutoExpandToChild" /> 设置在拖拽到子级时自动展开父级,如果是懒加载行则自动触发加载
         </vxe-tip>
       </template>

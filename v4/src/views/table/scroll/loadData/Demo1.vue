@@ -18,10 +18,10 @@
     >
       <vxe-column type="checkbox" width="60"></vxe-column>
       <vxe-column type="seq" title="序号" width="100"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="180"></vxe-column>
-      <vxe-column field="role" title="Role" width="200"></vxe-column>
-      <vxe-column field="num" title="Num" width="200"></vxe-column>
-      <vxe-column field="address" title="Address" width="200"></vxe-column>
+      <vxe-column field="name" title="姓名" min-width="180"></vxe-column>
+      <vxe-column field="role" title="岗位" width="200"></vxe-column>
+      <vxe-column field="num" title="数量" width="200"></vxe-column>
+      <vxe-column field="address" title="地址" width="200"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -58,7 +58,7 @@ const loadList = (size = 200) => {
         name: `名称${i} 名称名称 称`,
         role: `role ${i}`,
         num: 20,
-        address: 'shenzhen shen'
+        address: '深圳市南山区'
       })
     }
 

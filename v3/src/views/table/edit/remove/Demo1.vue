@@ -19,17 +19,17 @@
       :edit-config="{trigger: 'click', mode: 'cell'}">
       <vxe-column type="checkbox" width="60"></vxe-column>
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name" :edit-render="{autofocus: '.vxe-input--inner'}">
+      <vxe-column field="name" title="姓名" :edit-render="{autofocus: '.vxe-input--inner'}">
         <template #edit="{ row }">
           <vxe-input v-model="row.name" type="text"></vxe-input>
         </template>
       </vxe-column>
-      <vxe-column field="sex" title="Sex" :edit-render="{}">
+      <vxe-column field="sex" title="性别" :edit-render="{}">
         <template #edit="{ row }">
           <vxe-input v-model="row.sex" type="text"></vxe-input>
         </template>
       </vxe-column>
-      <vxe-column field="age" title="Age" :edit-render="{}">
+      <vxe-column field="age" title="年龄" :edit-render="{}">
         <template #edit="{ row }">
           <vxe-input v-model="row.age" type="text"></vxe-input>
         </template>
@@ -59,12 +59,12 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const tableData: RowVO[] = [
-      { id: 10001, name: 'Test1', role: 'Develop', sex: '0', age: 28, address: 'test abc' },
-      { id: 10002, name: 'Test2', role: 'Test', sex: '1', age: 22, address: 'Guangzhou' },
-      { id: 10003, name: 'Test3', role: 'PM', sex: '0', age: 32, address: 'Shanghai' },
-      { id: 10004, name: 'Test4', role: 'Designer', sex: '1', age: 23, address: 'test abc' },
-      { id: 10005, name: 'Test5', role: 'Develop', sex: '1', age: 30, address: 'Shanghai' },
-      { id: 10006, name: 'Test6', role: 'Designer', sex: '1', age: 21, address: 'test abc' }
+      { id: 10001, name: '张三1', role: '开发工程师', sex: '0', age: 28, address: '上海市浦东新区' },
+      { id: 10002, name: '李四2', role: '测试工程师', sex: '1', age: 22, address: '广州市天河区' },
+      { id: 10003, name: '王五3', role: '产品经理', sex: '0', age: 32, address: '深圳市南山区' },
+      { id: 10004, name: '赵六4', role: '设计师', sex: '1', age: 23, address: '上海市浦东新区' },
+      { id: 10005, name: '张三5', role: '开发工程师', sex: '1', age: 30, address: '深圳市南山区' },
+      { id: 10006, name: '李四6', role: '设计师', sex: '1', age: 21, address: '上海市浦东新区' }
     ]
 
     return {

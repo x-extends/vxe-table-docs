@@ -10,7 +10,7 @@
 
     <CodeLight path="table/editRender/vxe-select/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="分组选项">
           分组选项
         </vxe-tip>
       </template>
@@ -18,10 +18,10 @@
 
     <CodeLight path="table/editRender/vxe-select/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="超大量选项列表">
           超大量选项列表
         </vxe-tip>
-        <vxe-tip status="success">
+        <vxe-tip status="success" title="流畅渲染百万级超大量选项列表">
           支持流畅渲染百万级超大量选项列表
         </vxe-tip>
       </template>

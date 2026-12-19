@@ -5,11 +5,11 @@
       :column-config="{useKey: true}"
       :data="tableData">
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="userInfo.name" title="Name"></vxe-column>
-      <vxe-column field="other[0].sex" title="Sex"></vxe-column>
-      <vxe-column field="userInfo.age" title="Age"></vxe-column>
+      <vxe-column field="userInfo.name" title="姓名"></vxe-column>
+      <vxe-column field="other[0].sex" title="性别"></vxe-column>
+      <vxe-column field="userInfo.age" title="年龄"></vxe-column>
       <vxe-column field="other[1].more.content" title="Html" type="html" show-overflow></vxe-column>
-      <vxe-column field="role" title="Role" show-overflow></vxe-column>
+      <vxe-column field="role" title="岗位" show-overflow></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -36,7 +36,7 @@ export default Vue.extend({
   data () {
     const tableData: VxeTablePropTypes.Data<RowVO> = [
       {
-        userInfo: { name: 'Test1', age: 22 },
+        userInfo: { name: '张三1', age: 22 },
         other: [
           { sex: '女' },
           { more: { content: '<div><span style="color: red">我是 Htmp 片段</span></div>' } }
@@ -44,7 +44,7 @@ export default Vue.extend({
         role: '设计师'
       },
       {
-        userInfo: { name: 'Test2', age: 28 },
+        userInfo: { name: '李四2', age: 28 },
         other: [
           { sex: '男' },
           { more: { content: '<img height="40" src="https://vxeui.com/resource/img/546.gif">' } }
@@ -52,7 +52,7 @@ export default Vue.extend({
         role: '后端'
       },
       {
-        userInfo: { name: 'Test3', age: 20 },
+        userInfo: { name: '王五3', age: 20 },
         other: [
           { sex: '女' },
           { more: { content: '<img height="40" src="https://n.sinaimg.cn/sinacn17/w120h120/20180314/89fc-fyscsmv5911424.gif">' } }
@@ -60,7 +60,7 @@ export default Vue.extend({
         role: '程序员鼓励师'
       },
       {
-        userInfo: { name: 'Test4', age: 26 },
+        userInfo: { name: '赵六4', age: 26 },
         other: [
           { sex: '男' },
           { more: { content: '<a href="https://github.com/x-extends/vxe-table">我是链接</a>' } }

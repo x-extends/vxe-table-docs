@@ -2,7 +2,7 @@
   <div>
     <CodeLight path="table/template/header/Demo1">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="表头单元格模板">
           表头单元格模板，使用插槽 <ApiLink name="column" prop="header" /> 来自定义模板
         </vxe-tip>
         <vxe-tip status="error" title="小提示">
@@ -13,7 +13,7 @@
 
     <CodeLight path="table/template/header/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="分组列">
           分组列
         </vxe-tip>
       </template>

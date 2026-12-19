@@ -11,10 +11,10 @@
       :data="tableData"
     >
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="300" tree-node drag-sort></vxe-column>
-      <vxe-column field="size" title="Size"></vxe-column>
-      <vxe-column field="type" title="Type"></vxe-column>
-      <vxe-column field="date" title="Date"></vxe-column>
+      <vxe-column field="name" title="姓名" min-width="300" tree-node drag-sort></vxe-column>
+      <vxe-column field="size" title="尺寸"></vxe-column>
+      <vxe-column field="type" title="类型"></vxe-column>
+      <vxe-column field="date" title="日期"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -36,10 +36,10 @@ interface RowVO {
 const tableRef = ref<VxeTableInstance<RowVO>>()
 
 const tableData = ref<RowVO[]>([
-  { id: 10000, parentId: null, name: 'Test1', type: 'mp3', size: 1024, date: '2020-08-01', hasChild: true },
-  { id: 10050, parentId: null, name: 'Test2', type: 'mp4', size: 0, date: '2021-04-01', hasChild: false },
-  { id: 23666, parentId: null, name: 'Test9', type: 'xlsx', size: 2048, date: '2020-11-01', hasChild: true },
-  { id: 24555, parentId: null, name: 'Test16', type: 'avi', size: 224, date: '2020-10-01', hasChild: true }
+  { id: 10000, parentId: null, name: '张三1', type: 'mp3', size: 1024, date: '2020-08-01', hasChild: true },
+  { id: 10050, parentId: null, name: '李四2', type: 'mp4', size: 0, date: '2021-04-01', hasChild: false },
+  { id: 23666, parentId: null, name: '张三9', type: 'xlsx', size: 2048, date: '2020-11-01', hasChild: true },
+  { id: 24555, parentId: null, name: '赵六16', type: 'avi', size: 224, date: '2020-10-01', hasChild: true }
 ])
 
 const rowConfig = reactive<VxeTablePropTypes.RowConfig<RowVO>>({

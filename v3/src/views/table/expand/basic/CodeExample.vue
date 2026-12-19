@@ -8,7 +8,7 @@
 
     <CodeLight path="table/expand/basic/Demo2">
       <template #tip>
-        <vxe-tip status="primary">边框</vxe-tip>
+        <vxe-tip status="primary" title="边框">边框</vxe-tip>
       </template>
     </CodeLight>
   </div>

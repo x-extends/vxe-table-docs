@@ -10,7 +10,7 @@
 
     <CodeLight path="table/base/rowKey/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="行主键生成逻辑">
           自定义行主键生成逻辑，生成规则可以通过 <ApiLink name="table" prop="row-config" />.<ApiLink name="table" prop="createKeyMethod" /> 来自定义，也可以全局定义。
         </vxe-tip>
       </template>

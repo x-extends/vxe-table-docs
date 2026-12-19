@@ -14,10 +14,10 @@
       :data="tableData"
       @toggle-tree-expand="toggleExpandChangeEvent"
     >
-      <vxe-column field="name" title="Name" tree-node></vxe-column>
-      <vxe-column field="size" title="Size"></vxe-column>
-      <vxe-column field="type" title="Type"></vxe-column>
-      <vxe-column field="date" title="Date"></vxe-column>
+      <vxe-column field="name" title="姓名" tree-node></vxe-column>
+      <vxe-column field="size" title="尺寸"></vxe-column>
+      <vxe-column field="type" title="类型"></vxe-column>
+      <vxe-column field="date" title="日期"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -48,12 +48,12 @@ const tableData = ref<RowVO[]>([
   { id: 1000, name: 'test abc1', type: 'mp3', size: 1024, date: '2020-08-01' },
   {
     id: 1005,
-    name: 'Test2',
+    name: '李四2',
     type: 'mp4',
     size: 0,
     date: '2021-04-01',
     children: [
-      { id: 24300, name: 'Test3', type: 'avi', size: 1024, date: '2020-03-01' },
+      { id: 24300, name: '王五3', type: 'avi', size: 1024, date: '2020-03-01' },
       { id: 20045, name: 'test abc4', type: 'html', size: 600, date: '2021-04-01' },
       {
         id: 10053,
@@ -63,13 +63,13 @@ const tableData = ref<RowVO[]>([
         date: '2021-04-01',
         children: [
           { id: 24330, name: 'test abc5', type: 'txt', size: 25, date: '2021-10-01' },
-          { id: 21011, name: 'Test6', type: 'pdf', size: 512, date: '2020-01-01' },
-          { id: 22200, name: 'Test7', type: 'js', size: 1024, date: '2021-06-01' }
+          { id: 21011, name: '李四6', type: 'pdf', size: 512, date: '2020-01-01' },
+          { id: 22200, name: '王五7', type: 'js', size: 1024, date: '2021-06-01' }
         ]
       }
     ]
   },
-  { id: 23666, name: 'Test8', type: 'xlsx', size: 2048, date: '2020-11-01' },
+  { id: 23666, name: '赵六8', type: 'xlsx', size: 2048, date: '2020-11-01' },
   { id: 24555, name: 'test abc9', type: 'avi', size: 224, date: '2020-10-01' }
 ])
 

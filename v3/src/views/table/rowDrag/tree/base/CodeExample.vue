@@ -5,7 +5,7 @@
         <vxe-tip status="primary" title="树结构">
           树结构的拖动，默认情况下可以拖拽第一级的数据
         </vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="error" title="树拖拽注意事项">
           树拖拽功能仅支持 <ApiLink name="table" prop="tree-config"/>.<ApiLink name="table" prop="transform"/> 模式
         </vxe-tip>
       </template>

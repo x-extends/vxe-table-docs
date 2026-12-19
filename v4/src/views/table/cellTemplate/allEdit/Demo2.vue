@@ -9,27 +9,27 @@
       :virtual-y-config="{enabled: true}"
     >
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="200">
+      <vxe-column field="name" title="姓名" min-width="200">
         <template #default="{ row }">
           <vxe-input v-model="row.name"></vxe-input>
         </template>
       </vxe-column>
-      <vxe-column field="nickname" title="Nickname" width="300">
+      <vxe-column field="nickname" title="昵称" width="300">
         <template #default="{ row }">
           <vxe-input v-model="row.nickname"></vxe-input>
         </template>
       </vxe-column>
-      <vxe-column field="role" title="Role" width="300">
+      <vxe-column field="role" title="岗位" width="300">
         <template #default="{ row }">
           <vxe-input v-model="row.role"></vxe-input>
         </template>
       </vxe-column>
-      <vxe-column field="age" title="Age" width="140">
+      <vxe-column field="age" title="年龄" width="140">
         <template #default="{ row }">
           <vxe-number-input v-model="row.age"></vxe-number-input>
         </template>
       </vxe-column>
-      <vxe-column field="sex" title="Sex" width="140">
+      <vxe-column field="sex" title="性别" width="140">
         <template #default="{ row }">
           <vxe-input v-model="row.sex"></vxe-input>
         </template>
@@ -58,7 +58,7 @@ const loadList = () => {
     const list: RowVO[] = []
     for (let i = 0; i < 1000; i++) {
       list.push(
-        { id: 10000 + i, name: 'Test' + i, nickname: 'Nickname' + i, role: i % 3 ? 'Test' : 'Develop', age: i % 2 ? 18 : null }
+        { id: 10000 + i, name: '测试工程师' + i, nickname: 'Nickname' + i, role: i % 3 ? '测试工程师' : '开发工程师', age: i % 2 ? 18 : null }
       )
     }
     tableData.value = list

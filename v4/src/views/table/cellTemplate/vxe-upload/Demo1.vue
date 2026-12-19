@@ -7,7 +7,7 @@
       :data="tableData"
     >
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="180"></vxe-column>
+      <vxe-column field="name" title="姓名" min-width="180"></vxe-column>
       <vxe-column field="fileList1" title="附件列表" width="240">
         <template #default="{ row }">
           <vxe-upload v-model="row.fileList1" progress-text="{percent}%" :more-config="{maxCount: 1, layout: 'horizontal'}" readonly></vxe-upload>
@@ -50,7 +50,7 @@ interface RowVO {
 const tableData = ref<RowVO[]>([
   {
     id: 10001,
-    name: 'Test1',
+    name: '张三1',
     imgList1: [],
     imgList2: [],
     fileList1: [
@@ -62,7 +62,7 @@ const tableData = ref<RowVO[]>([
   },
   {
     id: 10002,
-    name: 'Test2',
+    name: '李四2',
     imgList1: [
       { name: 'fj562.png', url: 'https://vxeui.com/resource/img/fj562.png' },
       { name: 'fj573.jpeg', url: 'https://vxeui.com/resource/img/fj573.jpeg' }
@@ -76,7 +76,7 @@ const tableData = ref<RowVO[]>([
   },
   {
     id: 10003,
-    name: 'Test3',
+    name: '王五3',
     imgList1: [
       { name: 'fj577.jpg', url: 'https://vxeui.com/resource/img/fj577.jpg' }
     ],

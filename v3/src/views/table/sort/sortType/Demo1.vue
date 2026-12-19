@@ -5,8 +5,8 @@
       height="300"
       :data="tableData">
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name"></vxe-column>
-      <vxe-column field="role" title="Role"></vxe-column>
+      <vxe-column field="name" title="姓名"></vxe-column>
+      <vxe-column field="role" title="岗位"></vxe-column>
       <vxe-column field="num1" title="按字符串排序" sort-type="string" sortable></vxe-column>
       <vxe-column field="num2" title="按数值排序" sort-type="number" sortable></vxe-column>
     </vxe-table>

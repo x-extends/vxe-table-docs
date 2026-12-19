@@ -12,11 +12,11 @@
           <vxe-checkbox v-model="row.checked3"></vxe-checkbox>
         </template>
       </vxe-column>
-      <vxe-column field="name" title="Name" width="160"></vxe-column>
-      <vxe-column field="sex" title="Sex"></vxe-column>
+      <vxe-column field="name" title="姓名" width="160"></vxe-column>
+      <vxe-column field="sex" title="性别"></vxe-column>
       <vxe-column field="num" title="Number"></vxe-column>
-      <vxe-column field="age" title="Age"></vxe-column>
-      <vxe-column field="address" title="Address"></vxe-column>
+      <vxe-column field="age" title="年龄"></vxe-column>
+      <vxe-column field="address" title="地址"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -38,8 +38,8 @@ interface RowVO {
 }
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', role: 'Develop', sex: '0', age: 28, num: 234, address: 'test abc', checked1: false, checked2: false, checked3: false },
-  { id: 10002, name: 'Test2', role: 'Test', sex: '1', age: 22, num: 34, address: 'Guangzhou', checked1: false, checked2: false, checked3: false },
-  { id: 10003, name: 'Test3', role: 'PM', sex: '0', age: 32, num: 12, address: 'Shanghai', checked1: false, checked2: false, checked3: false }
+  { id: 10001, name: '张三1', role: '开发工程师', sex: '0', age: 28, num: 234, address: '上海市浦东新区', checked1: false, checked2: false, checked3: false },
+  { id: 10002, name: '李四2', role: '测试工程师', sex: '1', age: 22, num: 34, address: '广州市天河区', checked1: false, checked2: false, checked3: false },
+  { id: 10003, name: '王五3', role: '产品经理', sex: '0', age: 32, num: 12, address: '深圳市南山区', checked1: false, checked2: false, checked3: false }
 ])
 </script>

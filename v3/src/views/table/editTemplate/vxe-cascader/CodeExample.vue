@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="table/editRender/vxe-cascader/Demo1">
+    <CodeLight path="table/editTemplate/vxe-cascader/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="级联选择">
           查看 <ApiLink name="cascader" redirect/> 文档 API

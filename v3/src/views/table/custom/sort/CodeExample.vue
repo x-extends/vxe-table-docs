@@ -10,8 +10,8 @@
 
     <CodeLight path="table/custom/sort/Demo2">
       <template #tip>
-        <vxe-tip status="primary">分组列头和平级拖拽 </vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="primary" title="分组列头和平级拖拽">分组列头和平级拖拽 </vxe-tip>
+        <vxe-tip status="error" title="允许拖拽列顺序注意事项">
           分组列头的子列拖拽只对 <ApiLink name="table" prop="custom-config"/>.<ApiLink name="table" prop="immediate"/> 有效
         </vxe-tip>
       </template>
@@ -19,8 +19,8 @@
 
     <CodeLight path="table/custom/sort/Demo3">
       <template #tip>
-        <vxe-tip status="primary">分组列头和跨级拖拽 </vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="primary" title="分组列头和跨级拖拽">分组列头和跨级拖拽 </vxe-tip>
+        <vxe-tip status="error" title="允许拖拽列顺序注意事项">
           分组列头的子列拖拽只对 <ApiLink name="table" prop="custom-config"/>.<ApiLink name="table" prop="immediate"/> 有效
         </vxe-tip>
       </template>

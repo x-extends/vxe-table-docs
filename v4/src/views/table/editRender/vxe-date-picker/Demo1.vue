@@ -7,7 +7,7 @@
       :data="tableData"
     >
       <vxe-column type="seq" width="60"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="180" :edit-render="nameEditRender"></vxe-column>
+      <vxe-column field="name" title="姓名" min-width="180" :edit-render="nameEditRender"></vxe-column>
       <vxe-column field="date" title="日期" width="180" :edit-render="dateEditRender"></vxe-column>
       <vxe-column field="year" title="年份" width="180" :edit-render="yearEditRender"></vxe-column>
       <vxe-column field="quarter" title="季度" width="180" :edit-render="{ name: 'VxeDatePicker', props: { type: 'quarter' } }"></vxe-column>
@@ -40,9 +40,9 @@ interface RowVO {
 }
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', role: 'Develop', sex: 'Man', date: '', time: '', year: '', quarter: '', month: '', week: '', datetime: '', address: 'test abc' },
-  { id: 10002, name: 'Test2', role: 'Test', sex: 'Women', date: '', time: '', year: '', quarter: '', month: '', week: '', datetime: '', address: 'Guangzhou' },
-  { id: 10003, name: 'Test3', role: 'PM', sex: 'Man', date: '2024-06-06', time: '10:30:45', year: '2024', quarter: '2024-01-01', month: '2024-06', week: '2024-06-03', datetime: '2024-06-06 10:30:45', address: 'Shanghai' }
+  { id: 10001, name: '张三1', role: '开发工程师', sex: '男', date: '', time: '', year: '', quarter: '', month: '', week: '', datetime: '', address: '上海市浦东新区' },
+  { id: 10002, name: '李四2', role: '测试工程师', sex: '女', date: '', time: '', year: '', quarter: '', month: '', week: '', datetime: '', address: '广州市天河区' },
+  { id: 10003, name: '王五3', role: '产品经理', sex: '男', date: '2024-06-06', time: '10:30:45', year: '2024', quarter: '2024-01-01', month: '2024-06', week: '2024-06-03', datetime: '2024-06-06 10:30:45', address: '深圳市南山区' }
 ])
 
 const nameEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeInputProps>>({

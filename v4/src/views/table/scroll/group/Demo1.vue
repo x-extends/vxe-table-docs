@@ -11,14 +11,14 @@
     >
       <vxe-column type="seq" width="70"></vxe-column>
       <vxe-colgroup title="分组1">
-        <vxe-column field="name" title="Name"></vxe-column>
-        <vxe-column field="role" title="Role"></vxe-column>
+        <vxe-column field="name" title="姓名"></vxe-column>
+        <vxe-column field="role" title="岗位"></vxe-column>
       </vxe-colgroup>
       <vxe-colgroup title="分组2">
-        <vxe-column field="sex" title="Sex"></vxe-column>
+        <vxe-column field="sex" title="性别"></vxe-column>
       </vxe-colgroup>
-      <vxe-column field="age" title="Age"></vxe-column>
-      <vxe-column field="address" title="Address"></vxe-column>
+      <vxe-column field="age" title="年龄"></vxe-column>
+      <vxe-column field="address" title="地址"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -43,11 +43,11 @@ const loadList = (size = 200) => {
   for (let i = 0; i < size; i++) {
     dataList.push({
       id: 10000 + i,
-      name: 'Test' + i,
+      name: '测试工程师' + i,
       role: 'Developer',
       sex: '男',
       age: 40,
-      address: 'Address'
+      address: '广州市天河区'
     })
   }
   tableData.value = dataList

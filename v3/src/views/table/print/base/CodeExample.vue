@@ -2,9 +2,11 @@
   <div>
     <CodeLight path="table/print/base/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="打印表格"></vxe-tip>
+        <vxe-tip status="primary" title="打印表格">
+          打印当前表格内容
+        </vxe-tip>
       </template>
-      <vxe-tip status="error">
+      <vxe-tip status="error" title="按需加载组件">
         如果是按需加载，打印功能需要导入 <ApiLink name="print" redirect/> 组件
       </vxe-tip>
     </CodeLight>

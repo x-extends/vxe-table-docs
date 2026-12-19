@@ -8,7 +8,7 @@
 
     <CodeLight path="table/colResizable/group/Demo2">
       <template #tip>
-        <vxe-tip status="primary">左右冻结列的分组表头拖动</vxe-tip>
+        <vxe-tip status="primary" title="左右冻结列的分组表头拖动">左右冻结列的分组表头拖动</vxe-tip>
       </template>
     </CodeLight>
   </div>

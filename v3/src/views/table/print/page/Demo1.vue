@@ -8,9 +8,9 @@
       ref="tableRef"
       :data="tableData">
       <vxe-column field="id" title="ID" width="60"></vxe-column>
-      <vxe-column field="name" title="Name"></vxe-column>
-      <vxe-column field="sex" title="Sex"></vxe-column>
-      <vxe-column field="address" title="Address"></vxe-column>
+      <vxe-column field="name" title="姓名"></vxe-column>
+      <vxe-column field="sex" title="性别"></vxe-column>
+      <vxe-column field="address" title="地址"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -35,11 +35,11 @@ export default Vue.extend({
     for (let i = 0; i < 100; i++) {
       list.push({
         id: 10001 + i,
-        name: 'Test1',
-        role: 'Develop',
+        name: '张三1',
+        role: '开发工程师',
         age: 66,
-        sex: 'Man',
-        address: 'test abc'
+        sex: '男',
+        address: '上海市浦东新区'
       })
     }
 

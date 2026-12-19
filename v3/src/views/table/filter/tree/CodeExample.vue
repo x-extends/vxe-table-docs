@@ -5,7 +5,7 @@
         <vxe-tip status="primary" title="树结构筛选">
           通过 <ApiLink name="table" prop="sort-config"/>.<ApiLink name="table" prop="isDeep"/>=true 设置深层筛选，树结构会同时对每个层级的子节点进行筛选，如果父节点被匹配则子节点也被匹配
         </vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="error" title="树结构注意事项">
           需要注意仅支持 <ApiLink name="table" prop="tree-config"/>.<ApiLink name="table" prop="transform"/> 模式
         </vxe-tip>
       </template>
@@ -13,10 +13,10 @@
 
     <CodeLight path="table/filter/tree/Demo2" previewPath="/resource/docsImg/table_filter_tree.gif">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="需要对每个层级的子节点进行筛选">
           如果需要对每个层级的子节点进行筛选，通过设置 <ApiLink name="table" prop="filter-config"/>.<ApiLink name="table" prop="isEvery"/> 则会对每一行进行筛选，该模式下如果不存在子级，则父级就转为普通节点，不可展开。
         </vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="error" title="树结构注意事项">
           需要注意仅支持 <ApiLink name="table" prop="tree-config"/>.<ApiLink name="table" prop="transform"/> 模式
         </vxe-tip>
       </template>

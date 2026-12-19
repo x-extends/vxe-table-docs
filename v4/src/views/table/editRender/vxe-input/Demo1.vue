@@ -7,8 +7,8 @@
       :data="tableData"
     >
       <vxe-column type="seq" width="60"></vxe-column>
-      <vxe-column field="name" title="Name" :edit-render="nameEditRender"></vxe-column>
-      <vxe-column field="role" title="Role" :edit-render="roleEditRender"></vxe-column>
+      <vxe-column field="name" title="姓名" :edit-render="nameEditRender"></vxe-column>
+      <vxe-column field="role" title="岗位" :edit-render="roleEditRender"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -27,9 +27,9 @@ interface RowVO {
 }
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', role: 'Develop', sex: 'Man', address: 'test abc' },
-  { id: 10002, name: 'Test2', role: 'Test', sex: 'Women', address: 'Guangzhou' },
-  { id: 10003, name: 'Test3', role: 'PM', sex: 'Women', address: 'Shanghai' }
+  { id: 10001, name: '张三1', role: '开发工程师', sex: '男', address: '上海市浦东新区' },
+  { id: 10002, name: '李四2', role: '测试工程师', sex: '女', address: '广州市天河区' },
+  { id: 10003, name: '王五3', role: '产品经理', sex: '女', address: '深圳市南山区' }
 ])
 
 const nameEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeInputProps>>({

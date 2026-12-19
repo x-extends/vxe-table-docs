@@ -7,17 +7,17 @@
       :column-config="{resizable: true}"
       :edit-config="{trigger: 'click', mode: 'cell'}">
       <vxe-column type="seq" width="60"></vxe-column>
-      <vxe-column field="name" title="Name" :edit-render="{autofocus: '.vxe-input--inner', placeholder: '请点击输入...'}">
+      <vxe-column field="name" title="姓名" :edit-render="{autofocus: '.vxe-input--inner', placeholder: '请点击输入...'}">
         <template #edit="{ row }">
           <vxe-input v-model="row.name" type="text"></vxe-input>
         </template>
       </vxe-column>
-      <vxe-column field="nickname" title="Role" :edit-render="{placeholder: '请输入昵称'}">
+      <vxe-column field="nickname" title="岗位" :edit-render="{placeholder: '请输入昵称'}">
         <template #edit="{ row }">
           <vxe-input v-model="row.nickname" type="text" placeholder="请输入昵称"></vxe-input>
         </template>
       </vxe-column>
-      <vxe-column field="sex" title="Sex" :edit-render="{placeholder: '请选择'}">
+      <vxe-column field="sex" title="性别" :edit-render="{placeholder: '请选择'}">
         <template #default="{ row }">
           <span>{{ formatSex(row.sex) }}</span>
         </template>
@@ -42,7 +42,7 @@
           <vxe-number-input v-model="row.num1" type="float" :digits="2" placeholder="请输入数值"></vxe-number-input>
         </template>
       </vxe-column>
-      <vxe-column field="date12" title="Date" :edit-render="{placeholder: '请选择日期'}">
+      <vxe-column field="date12" title="日期" :edit-render="{placeholder: '请选择日期'}">
         <template #edit="{ row }">
           <vxe-date-picker v-model="row.date12" type="date" placeholder="请选择日期" transfer></vxe-date-picker>
         </template>
@@ -76,14 +76,14 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const tableData: RowVO[] = [
-      { id: 10001, name: '', nickname: 'T1', role: 'Develop', sex: '', sex2: ['0'], num1: 40, age: 28, address: 'Shenzhen', date12: '', date13: '' },
-      { id: 10002, name: 'Test2', nickname: 'T2', role: 'Designer', sex: '1', sex2: ['0', '1'], num1: 44, age: 22, address: 'Guangzhou', date12: '', date13: '2020-08-20' },
-      { id: 10003, name: '', nickname: 'T3', role: '', sex: '0', sex2: ['1'], num1: 200, age: 32, address: 'Shanghai', date12: '2020-09-10', date13: '' },
-      { id: 10004, name: 'Test4', nickname: 'T4', role: '', sex: '', sex2: [], num1: 30, age: 23, address: 'Shenzhen', date12: '', date13: '2020-12-04' },
-      { id: 10005, name: 'Test5', nickname: '', role: 'Develop', sex: '0', sex2: ['1', '0'], num1: 20, age: 30, address: 'Shanghai', date12: '2020-09-20', date13: '' },
-      { id: 10006, name: 'Test6', nickname: 'T6', role: 'Designer', sex: '', sex2: ['0'], num1: 10, age: 21, address: 'Shenzhen', date12: '', date13: '' },
-      { id: 10007, name: '', nickname: '', role: 'Develop', sex: '0', sex2: ['0'], num1: 5, age: 29, address: 'Shenzhen', date12: '2020-01-02', date13: '2020-09-20' },
-      { id: 10008, name: 'Test8', nickname: 'T8', role: 'PM', sex: '', sex2: [], num1: 2, age: 35, address: 'Shenzhen', date12: '', date13: '' }
+      { id: 10001, name: '', nickname: 'T1', role: '开发工程师', sex: '', sex2: ['0'], num1: 40, age: 28, address: '深圳市南山区', date12: '', date13: '' },
+      { id: 10002, name: '李四2', nickname: 'T2', role: '设计师', sex: '1', sex2: ['0', '1'], num1: 44, age: 22, address: '广州市天河区', date12: '', date13: '2020-08-20' },
+      { id: 10003, name: '', nickname: 'T3', role: '', sex: '0', sex2: ['1'], num1: 200, age: 32, address: '深圳市南山区', date12: '2020-09-10', date13: '' },
+      { id: 10004, name: '赵六4', nickname: 'T4', role: '', sex: '', sex2: [], num1: 30, age: 23, address: '深圳市南山区', date12: '', date13: '2020-12-04' },
+      { id: 10005, name: '张三5', nickname: '', role: '开发工程师', sex: '0', sex2: ['1', '0'], num1: 20, age: 30, address: '深圳市南山区', date12: '2020-09-20', date13: '' },
+      { id: 10006, name: '李四6', nickname: 'T6', role: '设计师', sex: '', sex2: ['0'], num1: 10, age: 21, address: '深圳市南山区', date12: '', date13: '' },
+      { id: 10007, name: '', nickname: '', role: '开发工程师', sex: '0', sex2: ['0'], num1: 5, age: 29, address: '深圳市南山区', date12: '2020-01-02', date13: '2020-09-20' },
+      { id: 10008, name: '赵六8', nickname: 'T8', role: '产品经理', sex: '', sex2: [], num1: 2, age: 35, address: '深圳市南山区', date12: '', date13: '' }
     ]
 
     const sexOptions = [

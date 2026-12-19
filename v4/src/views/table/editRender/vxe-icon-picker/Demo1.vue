@@ -7,7 +7,7 @@
       :data="tableData"
     >
       <vxe-column type="seq" width="60"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="180" :edit-render="{name: 'VxeInput'}"></vxe-column>
+      <vxe-column field="name" title="姓名" min-width="180" :edit-render="{name: 'VxeInput'}"></vxe-column>
       <vxe-column field="icon1" title="图标1" width="100" :edit-render="{name: 'VxeIconPicker'}"></vxe-column>
       <vxe-column field="icon2" title="图标2" width="100" :edit-render="icon2EditRender"></vxe-column>
     </vxe-table>
@@ -26,8 +26,8 @@ interface RowVO {
 }
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', icon1: '', icon2: 'vxe-icon-home' },
-  { id: 10002, name: 'Test2', icon1: 'vxe-icon-home', icon2: '' }
+  { id: 10001, name: '张三1', icon1: '', icon2: 'vxe-icon-home' },
+  { id: 10002, name: '李四2', icon1: 'vxe-icon-home', icon2: '' }
 ])
 
 const icon2EditRender = reactive<VxeColumnPropTypes.EditRender<RowVO>>({

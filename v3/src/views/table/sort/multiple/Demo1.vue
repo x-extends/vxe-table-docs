@@ -7,9 +7,9 @@
       :data="tableData"
       @sort-change="sortChangeEvent">
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name" sortable></vxe-column>
-      <vxe-column field="role" title="Role" sortable></vxe-column>
-      <vxe-column field="num" title="Num" sortable></vxe-column>
+      <vxe-column field="name" title="姓名" sortable></vxe-column>
+      <vxe-column field="role" title="岗位" sortable></vxe-column>
+      <vxe-column field="num" title="数量" sortable></vxe-column>
     </vxe-table>
   </div>
 </template>

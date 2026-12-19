@@ -16,13 +16,13 @@
       :virtual-y-config="{enabled: true}">
       <vxe-column type="checkbox" width="60"></vxe-column>
       <vxe-column type="seq" width="100"></vxe-column>
-      <vxe-column field="name" title="Name" sortable width="200" :edit-render="{name: 'input'}"></vxe-column>
-      <vxe-column field="age" title="Age" width="200" :edit-render="{name: 'input'}"></vxe-column>
-      <vxe-column field="sex" title="Sex" width="200" :edit-render="{name: 'input'}"></vxe-column>
+      <vxe-column field="name" title="姓名" sortable width="200" :edit-render="{name: 'input'}"></vxe-column>
+      <vxe-column field="age" title="年龄" width="200" :edit-render="{name: 'input'}"></vxe-column>
+      <vxe-column field="sex" title="性别" width="200" :edit-render="{name: 'input'}"></vxe-column>
       <vxe-column field="rate" title="Rate" width="200" :edit-render="{name: 'input'}"></vxe-column>
       <vxe-column field="region" title="Region" width="200" :edit-render="{name: 'input'}"></vxe-column>
       <vxe-column field="time" title="Time" width="200" :edit-render="{name: 'input'}"></vxe-column>
-      <vxe-column field="address" title="Address" width="300" show-overflow></vxe-column>
+      <vxe-column field="address" title="地址" width="300" show-overflow></vxe-column>
       <vxe-column field="updateTime" title="UpdateTime" width="200"></vxe-column>
       <vxe-column field="createTime" title="CreateTime" width="200"></vxe-column>
     </vxe-table>
@@ -51,7 +51,7 @@ export default Vue.extend({
           age: 18,
           num2: 234,
           rate: 3,
-          address: 'shenzhen'
+          address: '深圳市南山区'
         })
       }
       return list

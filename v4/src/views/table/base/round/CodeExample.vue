@@ -8,8 +8,8 @@
 
     <CodeLight path="table/base/round/Demo2">
       <template #tip>
-        <vxe-tip status="primary">出现滚动条时</vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="primary" title="出现滚动条">出现滚动条时</vxe-tip>
+        <vxe-tip status="error" title="原生滚动条的样式受限于浏览器支持情况">
           原生滚动条的样式受限于浏览器支持情况，可以自行通过样式去修改
         </vxe-tip>
       </template>

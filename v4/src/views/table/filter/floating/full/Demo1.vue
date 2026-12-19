@@ -9,10 +9,10 @@
       :floating-filter-config="floatingFilterConfig"
       :data="tableData"
     >
-      <vxe-column field="name" title="Name" :filter-render="nameFilterRender"></vxe-column>
-      <vxe-column field="sex" title="Sex" :filter-render="sexFilterRender"></vxe-column>
-      <vxe-column field="age" title="Age" :filter-render="ageFilterRender"></vxe-column>
-      <vxe-column field="date" title="Date" :filter-render="dateFilterRender"></vxe-column>
+      <vxe-column field="name" title="姓名" :filter-render="nameFilterRender"></vxe-column>
+      <vxe-column field="sex" title="性别" :filter-render="sexFilterRender"></vxe-column>
+      <vxe-column field="age" title="年龄" :filter-render="ageFilterRender"></vxe-column>
+      <vxe-column field="date" title="日期" :filter-render="dateFilterRender"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -51,8 +51,8 @@ const sexFilterRender = reactive<VxeColumnPropTypes.FilterRender>({
     clearable: true
   },
   options: [
-    { label: 'Man', value: 'Man' },
-    { label: 'Women', value: 'Women' }
+    { label: '男', value: '男' },
+    { label: '女', value: '女' }
   ]
 })
 
@@ -71,15 +71,15 @@ const dateFilterRender = reactive<VxeColumnPropTypes.FilterRender>({
 })
 
 const tableData = ref([
-  { id: 10001, name: 'Test1', role: 'Develop', sex: 'Women', age: 28, date: '2025-10-01' },
-  { id: 10002, name: 'Test2', role: 'Test', sex: 'Man', age: 22, date: '2025-10-02' },
-  { id: 10003, name: 'Test3', role: 'PM', sex: 'Women', age: 32, date: '2025-10-05' },
-  { id: 10004, name: 'Test4', role: 'Designer', sex: 'Man', age: 54, date: '2025-10-14' },
-  { id: 10005, name: 'Test5', role: 'Develop', sex: 'Man', age: 44, date: '2025-09-01' },
-  { id: 10006, name: 'Test6', role: 'Develop', sex: 'Women', age: 24, date: '2025-08-15' },
-  { id: 10007, name: 'Test7', role: 'Test', sex: 'Man', age: 52, date: '2025-11-12' },
-  { id: 10008, name: 'Test8', role: 'PM', sex: 'Women', age: 34, date: '2025-11-27' },
-  { id: 10009, name: 'Test9', role: 'PM', sex: 'Man', age: 24, date: '2025-10-18' },
-  { id: 100010, name: 'Test10', role: 'Develop', sex: 'Women', age: 24, date: '2025-10-25' }
+  { id: 10001, name: '张三1', role: '开发工程师', sex: '女', age: 28, date: '2025-10-01' },
+  { id: 10002, name: '李四2', role: '测试工程师', sex: '男', age: 22, date: '2025-10-02' },
+  { id: 10003, name: '王五3', role: '产品经理', sex: '女', age: 32, date: '2025-10-05' },
+  { id: 10004, name: '赵六4', role: '设计师', sex: '男', age: 54, date: '2025-10-14' },
+  { id: 10005, name: '张三5', role: '开发工程师', sex: '男', age: 44, date: '2025-09-01' },
+  { id: 10006, name: '李四6', role: '开发工程师', sex: '女', age: 24, date: '2025-08-15' },
+  { id: 10007, name: '王五7', role: '测试工程师', sex: '男', age: 52, date: '2025-11-12' },
+  { id: 10008, name: '赵六8', role: '产品经理', sex: '女', age: 34, date: '2025-11-27' },
+  { id: 10009, name: '张三9', role: '产品经理', sex: '男', age: 24, date: '2025-10-18' },
+  { id: 100010, name: '李四10', role: '开发工程师', sex: '女', age: 24, date: '2025-10-25' }
 ])
 </script>

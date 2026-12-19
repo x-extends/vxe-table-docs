@@ -12,9 +12,9 @@
       :data="tableData"
     >
       <vxe-column type="seq" width="60"></vxe-column>
-      <vxe-column field="name" title="Name"></vxe-column>
-      <vxe-column field="sex" title="Sex"></vxe-column>
-      <vxe-column field="age" title="Age"></vxe-column>
+      <vxe-column field="name" title="姓名"></vxe-column>
+      <vxe-column field="sex" title="性别"></vxe-column>
+      <vxe-column field="age" title="年龄"></vxe-column>
       <vxe-column title="操作" width="100">
         <template #default="{ row }">
           <vxe-button mode="text" status="primary" icon="vxe-icon-edit" @click="editRow(row)">编辑</vxe-button>
@@ -73,8 +73,8 @@ const defaultData: RowVO = {
 const sexItemRender = reactive<VxeFormItemPropTypes.ItemRender<RowVO, VxeSelectProps>>({
   name: 'VxeSelect',
   options: [
-    { label: '女', value: 'Women' },
-    { label: '男', value: 'Man' }
+    { label: '女', value: '女' },
+    { label: '男', value: '男' }
   ]
 })
 
@@ -105,10 +105,10 @@ const formOptions = reactive<VxeFormProps<RowVO>>({
 })
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', nickname: '', role: 'Develop', sex: '', age: 28, address: 'test abc' },
-  { id: 10002, name: 'Test2', nickname: 'Test 2', role: 'Test', sex: '', age: null, address: 'Guangzhou' },
-  { id: 10003, name: 'Test3', nickname: '', role: 'PM', sex: 'Man', age: null, address: 'Shanghai' },
-  { id: 10004, name: 'Test4', nickname: 'Test 4', role: 'Designer', sex: '', age: 24, address: 'Shanghai' }
+  { id: 10001, name: '张三1', nickname: '', role: '开发工程师', sex: '', age: 28, address: '上海市浦东新区' },
+  { id: 10002, name: '李四2', nickname: 'Test 2', role: '测试工程师', sex: '', age: null, address: '广州市天河区' },
+  { id: 10003, name: '王五3', nickname: '', role: '产品经理', sex: '男', age: null, address: '深圳市南山区' },
+  { id: 10004, name: '赵六4', nickname: 'Test 4', role: '设计师', sex: '', age: 24, address: '深圳市南山区' }
 ])
 
 const addEvent = () => {

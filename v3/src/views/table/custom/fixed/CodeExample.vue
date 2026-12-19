@@ -10,7 +10,7 @@
 
     <CodeLight path="table/custom/fixed/Demo2">
       <template #tip>
-        <vxe-tip status="primary">弹窗模式 </vxe-tip>
+        <vxe-tip status="primary" title="弹窗模式">弹窗模式 </vxe-tip>
       </template>
     </CodeLight>
   </div>

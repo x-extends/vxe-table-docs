@@ -2,7 +2,7 @@ import { NavVO, otherUrl, vxeVersion } from '@/common/nav'
 import { gridNavConfig } from './grid'
 
 export const tableNavConfig: NavVO = {
-  // Table 表格
+  // 表格
   i18nKey: 'app.compNames.table',
   icon: 'vxe-icon-table',
   children: [

@@ -14,10 +14,10 @@
       :data="tableData"
       @current-row-change="currentRowChangeEvent"
     >
-      <vxe-column field="name" title="Name"></vxe-column>
-      <vxe-column field="sex" title="Sex"></vxe-column>
-      <vxe-column field="age" title="Age"></vxe-column>
-      <vxe-column field="address" title="Address" show-overflow></vxe-column>
+      <vxe-column field="name" title="姓名"></vxe-column>
+      <vxe-column field="sex" title="性别"></vxe-column>
+      <vxe-column field="age" title="年龄"></vxe-column>
+      <vxe-column field="address" title="地址" show-overflow></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -37,10 +37,10 @@ interface RowVO {
 const tableRef = ref<VxeTableInstance<RowVO>>()
 
 const tableData = ref<RowVO[]>([
-  { name: 'Test1', role: 'Develop', sex: 'Man', age: 28, content: 'test abc' },
-  { name: 'Test2', role: 'Test', sex: 'Women', age: 41, content: 'Guangzhou' },
-  { name: 'Test3', role: 'PM', sex: 'Man', age: 32, content: 'Shanghai' },
-  { name: 'Test4', role: 'Designer', sex: 'Women', age: 24, content: 'Shanghai' }
+  { name: '张三1', role: '开发工程师', sex: '男', age: 28, content: '上海市浦东新区' },
+  { name: '李四2', role: '测试工程师', sex: '女', age: 41, content: '广州市天河区' },
+  { name: '王五3', role: '产品经理', sex: '男', age: 32, content: '深圳市南山区' },
+  { name: '赵六4', role: '设计师', sex: '女', age: 24, content: '深圳市南山区' }
 ])
 
 const currentRowChangeEvent: VxeTableEvents.CurrentRowChange<RowVO> = ({ rowIndex }) => {

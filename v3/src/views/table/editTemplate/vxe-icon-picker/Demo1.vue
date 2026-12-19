@@ -6,7 +6,7 @@
       :edit-config="editConfig"
       :data="tableData">
       <vxe-column type="seq" width="60"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="180" :edit-render="{autoFocus: 'input'}">
+      <vxe-column field="name" title="姓名" min-width="180" :edit-render="{autoFocus: 'input'}">
         <template #edit="{ row }">
           <vxe-input v-model="row.name" clearable></vxe-input>
         </template>
@@ -37,8 +37,8 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const tableData: RowVO[] = [
-      { id: 10001, name: 'Test1', icon: '', iconList: [] },
-      { id: 10002, name: 'Test2', icon: 'vxe-icon-home', iconList: [] }
+      { id: 10001, name: '张三1', icon: '', iconList: [] },
+      { id: 10002, name: '李四2', icon: 'vxe-icon-home', iconList: [] }
     ]
 
     const editConfig: VxeTablePropTypes.EditConfig<RowVO> = {

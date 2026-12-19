@@ -10,7 +10,7 @@
 
     <CodeLight path="table/tree/line/color/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="连接线颜色">
           还可以通过 <ApiLink name="table" prop="tree-config" />.<ApiLink name="table" prop="lineColor" /> 来设置连接线颜色
         </vxe-tip>
       </template>

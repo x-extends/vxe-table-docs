@@ -24,8 +24,8 @@
           <div class="label-ellipsis">{{ row.address }}</div>
         </template>
       </vxe-column>
-      <vxe-column field="num" title="Num" width="200"></vxe-column>
-      <vxe-column field="address" title="Address" width="200"></vxe-column>
+      <vxe-column field="num" title="数量" width="200"></vxe-column>
+      <vxe-column field="address" title="地址" width="200"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -54,7 +54,7 @@ const mockList = (size: number) => {
       imgUrl: 'https://vxeui.com/resource/img/546.gif',
       info: `info ${i}`,
       num: 20,
-      address: 'shenzhen shen'
+      address: '深圳市南山区'
     })
   }
   return list

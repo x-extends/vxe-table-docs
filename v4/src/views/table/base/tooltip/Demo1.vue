@@ -13,9 +13,9 @@
       <vxe-column field="seq" type="seq" width="70"></vxe-column>
       <vxe-column field="name" title="名称"></vxe-column>
       <vxe-column field="role" title="角色"></vxe-column>
-      <vxe-column field="date" title="Date"></vxe-column>
+      <vxe-column field="date" title="日期"></vxe-column>
       <vxe-column field="rate" title="Rate"></vxe-column>
-      <vxe-column field="address" title="Address" width="160"></vxe-column>
+      <vxe-column field="address" title="地址" width="160"></vxe-column>
       <vxe-column type="html" field="content" title="Content" width="200"></vxe-column>
     </vxe-table>
   </div>
@@ -35,11 +35,11 @@ interface RowVO {
 }
 
 const tableData = ref<RowVO[]>([
-  { name: 'Test1', role: '前端', date: '2020-02-28', rate: 5, address: 'address1', content: 'xxxxx1<br>换行换行11111111111' },
-  { name: 'Test2', role: '后端', date: '2020-02-22', rate: 2, address: 'address2', content: 'xxxxx1<br>换行换行2' },
-  { name: 'Test3', role: '前端', date: '2020-01-01', rate: 0, address: 'address3', content: 'xxxxx1<br>换行换行<br>3333' },
-  { name: 'Test4', role: '设计师', date: '2020-02-23', rate: 1, address: 'address4', content: 'xxxxx1<br>换行换行4' },
-  { name: 'Test5', role: '前端', date: '2020-01-20', rate: 3, address: 'address5', content: 'xxxxx1<br>换行换行55' }
+  { name: '张三1', role: '前端', date: '2020-02-28', rate: 5, address: '上海市浦东新区', content: 'xxxxx1<br>换行换行11111111111' },
+  { name: '李四2', role: '后端', date: '2020-02-22', rate: 2, address: '广州市天河区', content: 'xxxxx1<br>换行换行2' },
+  { name: '王五3', role: '前端', date: '2020-01-01', rate: 0, address: '深圳市南山区', content: 'xxxxx1<br>换行换行<br>3333' },
+  { name: '赵六4', role: '设计师', date: '2020-02-23', rate: 1, address: '北京市朝阳区', content: 'xxxxx1<br>换行换行4' },
+  { name: '张三5', role: '前端', date: '2020-01-20', rate: 3, address: '杭州市西湖区', content: 'xxxxx1<br>换行换行55' }
 ])
 
 const headerTooltipConfig = reactive<VxeTablePropTypes.HeaderTooltipConfig<RowVO>>({

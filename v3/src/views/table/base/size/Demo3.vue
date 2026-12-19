@@ -6,11 +6,11 @@
       <vxe-column type="seq" width="70"></vxe-column>
       <vxe-column type="radio" width="60"></vxe-column>
       <vxe-column type="checkbox" width="60"></vxe-column>
-      <vxe-column field="name" title="Name"></vxe-column>
-      <vxe-column field="age" title="Age" sortable></vxe-column>
-      <vxe-column field="sex" title="Sex" :filters="sexOptions"></vxe-column>
+      <vxe-column field="name" title="姓名"></vxe-column>
+      <vxe-column field="age" title="年龄" sortable></vxe-column>
+      <vxe-column field="sex" title="性别" :filters="sexOptions"></vxe-column>
       <vxe-column field="sex2" title="Sex2" sortable :filters="sexOptions" :filter-multiple="false"></vxe-column>
-      <vxe-column field="address" title="Address" show-overflow></vxe-column>
+      <vxe-column field="address" title="地址" show-overflow></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -30,9 +30,9 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const tableData: RowVO[] = [
-      { id: 10001, name: 'Test1', role: 'Develop', sex: 'Man', age: 28, address: 'test abc' },
-      { id: 10002, name: 'Test2', role: 'Test', sex: 'Women', age: 22, address: 'Guangzhou' },
-      { id: 10003, name: 'Test3', role: 'Develop', sex: 'Women', age: 23, address: 'Guangzhou' }
+      { id: 10001, name: '张三1', role: '开发工程师', sex: '男', age: 28, address: '上海市浦东新区' },
+      { id: 10002, name: '李四2', role: '测试工程师', sex: '女', age: 22, address: '广州市天河区' },
+      { id: 10003, name: '王五3', role: '开发工程师', sex: '女', age: 23, address: '广州市天河区' }
     ]
 
     const sexOptions = [

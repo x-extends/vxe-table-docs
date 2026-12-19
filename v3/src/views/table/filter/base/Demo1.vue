@@ -8,10 +8,10 @@
       height="300"
       :data="tableData">
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name" :filters="nameOptions"></vxe-column>
-      <vxe-column field="sex" title="Sex" :filters="sexOptions"></vxe-column>
-      <vxe-column field="age" title="Age" :filters="ageOptions"></vxe-column>
-      <vxe-column field="address" title="Address"></vxe-column>
+      <vxe-column field="name" title="姓名" :filters="nameOptions"></vxe-column>
+      <vxe-column field="sex" title="性别" :filters="sexOptions"></vxe-column>
+      <vxe-column field="age" title="年龄" :filters="ageOptions"></vxe-column>
+      <vxe-column field="address" title="地址"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -32,21 +32,21 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const nameOptions = [
-      { label: 'Test1', value: 'Test1' },
-      { label: 'Test2', value: 'Test2' },
-      { label: 'Test3', value: 'Test3' },
-      { label: 'Test4', value: 'Test4' },
-      { label: 'Test5', value: 'Test5' },
-      { label: 'Test6', value: 'Test6' },
-      { label: 'Test7', value: 'Test7' },
-      { label: 'Test8', value: 'Test8' },
-      { label: 'Test9', value: 'Test9' },
-      { label: 'Test10', value: 'Test10' }
+      { label: '张三1', value: '张三1' },
+      { label: '李四2', value: '李四2' },
+      { label: '王五3', value: '王五3' },
+      { label: '赵六4', value: '赵六4' },
+      { label: '张三5', value: '张三5' },
+      { label: '李四6', value: '李四6' },
+      { label: '王五7', value: '王五7' },
+      { label: '赵六8', value: '赵六8' },
+      { label: '张三9', value: '张三9' },
+      { label: '李四10', value: '李四10' }
     ]
 
     const sexOptions = [
-      { label: 'Man', value: 'Man' },
-      { label: 'Women', value: 'Women' }
+      { label: '男', value: '男' },
+      { label: '女', value: '女' }
     ]
 
     const ageOptions = [
@@ -56,26 +56,26 @@ export default Vue.extend({
     ]
 
     const tableData = [
-      { id: 10001, name: 'Test1', role: 'Develop', sex: 'Women', age: 28, address: 'test abc' },
-      { id: 10002, name: 'Test2', role: 'Test', sex: 'Man', age: 22, address: 'Guangzhou' },
-      { id: 10003, name: 'Test3', role: 'PM', sex: 'Women', age: 32, address: 'Shanghai' },
-      { id: 10004, name: 'Test4', role: 'Designer', sex: 'Man', age: 54, address: 'Shanghai' },
-      { id: 10005, name: 'Test5', role: 'Develop', sex: 'Man', age: 44, address: 'Guangzhou' },
-      { id: 10006, name: 'Test6', role: 'Develop', sex: 'Women', age: 24, address: 'Shanghai' },
-      { id: 10007, name: 'Test7', role: 'Test', sex: 'Man', age: 52, address: 'test abc' },
-      { id: 10008, name: 'Test8', role: 'PM', sex: 'Women', age: 34, address: 'Guangzhou' },
-      { id: 10009, name: 'Test9', role: 'PM', sex: 'Man', age: 24, address: 'test abc' },
-      { id: 100010, name: 'Test10', role: 'Test', sex: 'Women', age: 39, address: 'Shanghai' },
-      { id: 100011, name: 'Test12', role: 'PM', sex: 'Women', age: 37, address: 'test abc' },
-      { id: 100012, name: 'Test12', role: 'Develop', sex: 'Man', age: 44, address: 'test abc' },
-      { id: 100013, name: 'Test13', role: 'Develop', sex: 'Women', age: 33, address: 'Shanghai' },
-      { id: 100014, name: 'Test14', role: 'PM', sex: 'Man', age: 46, address: 'Shanghai' },
-      { id: 100015, name: 'Test15', role: 'Test', sex: 'Women', age: 39, address: 'Guangzhou' },
-      { id: 100016, name: 'Test16', role: 'Develop', sex: 'Man', age: 24, address: 'test abc' },
-      { id: 100017, name: 'Test17', role: 'Test', sex: 'Women', age: 42, address: 'test abc' },
-      { id: 100018, name: 'Test18', role: 'Develop', sex: 'Man', age: 24, address: 'Shanghai' },
-      { id: 100019, name: 'Test19', role: 'PM', sex: 'Women', age: 51, address: 'Guangzhou' },
-      { id: 100020, name: 'Test20', role: 'Develop', sex: 'Women', age: 49, address: 'Shanghai' }
+      { id: 10001, name: '张三1', role: '开发工程师', sex: '女', age: 28, address: '上海市浦东新区' },
+      { id: 10002, name: '李四2', role: '测试工程师', sex: '男', age: 22, address: '广州市天河区' },
+      { id: 10003, name: '王五3', role: '产品经理', sex: '女', age: 32, address: '深圳市南山区' },
+      { id: 10004, name: '赵六4', role: '设计师', sex: '男', age: 54, address: '深圳市南山区' },
+      { id: 10005, name: '张三5', role: '开发工程师', sex: '男', age: 44, address: '广州市天河区' },
+      { id: 10006, name: '李四6', role: '开发工程师', sex: '女', age: 24, address: '深圳市南山区' },
+      { id: 10007, name: '王五7', role: '测试工程师', sex: '男', age: 52, address: '上海市浦东新区' },
+      { id: 10008, name: '赵六8', role: '产品经理', sex: '女', age: 34, address: '广州市天河区' },
+      { id: 10009, name: '张三9', role: '产品经理', sex: '男', age: 24, address: '上海市浦东新区' },
+      { id: 100010, name: '李四10', role: '测试工程师', sex: '女', age: 39, address: '深圳市南山区' },
+      { id: 100011, name: '赵六12', role: '产品经理', sex: '女', age: 37, address: '上海市浦东新区' },
+      { id: 100012, name: '赵六12', role: '开发工程师', sex: '男', age: 44, address: '上海市浦东新区' },
+      { id: 100013, name: '张三13', role: '开发工程师', sex: '女', age: 33, address: '深圳市南山区' },
+      { id: 100014, name: '李四14', role: '产品经理', sex: '男', age: 46, address: '深圳市南山区' },
+      { id: 100015, name: '王五15', role: '测试工程师', sex: '女', age: 39, address: '广州市天河区' },
+      { id: 100016, name: '赵六16', role: '开发工程师', sex: '男', age: 24, address: '上海市浦东新区' },
+      { id: 100017, name: '张三17', role: '测试工程师', sex: '女', age: 42, address: '上海市浦东新区' },
+      { id: 100018, name: '李四18', role: '开发工程师', sex: '男', age: 24, address: '深圳市南山区' },
+      { id: 100019, name: '王五19', role: '产品经理', sex: '女', age: 51, address: '广州市天河区' },
+      { id: 100020, name: '赵六20', role: '开发工程师', sex: '女', age: 49, address: '深圳市南山区' }
     ]
 
     return {

@@ -10,7 +10,7 @@
 
     <CodeLight path="table/expand/padding/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="内间距">
           通过样式设置内间距
         </vxe-tip>
       </template>

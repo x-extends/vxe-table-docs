@@ -6,7 +6,7 @@
       height="300"
       :data="tableData">
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="200"></vxe-column>
+      <vxe-column field="name" title="姓名" min-width="200"></vxe-column>
       <vxe-column field="status" title="标签" width="300">
         <template #default>
           <vxe-tag status="info">未开始</vxe-tag>
@@ -31,14 +31,14 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const tableData: RowVO[] = [
-      { id: 10001, name: 'Test1', status: '1' },
-      { id: 10002, name: 'Test2', status: '2' },
-      { id: 10003, name: 'Test3', status: '3' },
-      { id: 10004, name: 'Test4', status: '2' },
-      { id: 10005, name: 'Test5', status: '2' },
-      { id: 10006, name: 'Test6', status: '3' },
-      { id: 10007, name: 'Test7', status: '1' },
-      { id: 10008, name: 'Test8', status: '1' }
+      { id: 10001, name: '张三1', status: '1' },
+      { id: 10002, name: '李四2', status: '2' },
+      { id: 10003, name: '王五3', status: '3' },
+      { id: 10004, name: '赵六4', status: '2' },
+      { id: 10005, name: '张三5', status: '2' },
+      { id: 10006, name: '李四6', status: '3' },
+      { id: 10007, name: '王五7', status: '1' },
+      { id: 10008, name: '赵六8', status: '1' }
     ]
 
     return {

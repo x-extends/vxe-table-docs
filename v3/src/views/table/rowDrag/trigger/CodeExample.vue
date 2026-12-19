@@ -10,7 +10,7 @@
 
     <CodeLight path="table/rowDrag/trigger/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="拖拽整行">
           拖拽整行
         </vxe-tip>
       </template>

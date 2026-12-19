@@ -6,7 +6,7 @@
       :data="tableData"
     >
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="200"></vxe-column>
+      <vxe-column field="name" title="姓名" min-width="200"></vxe-column>
       <vxe-column field="hobbyList1" title="只读" width="300">
         <template #default="{ row }">
           <vxe-checkbox-group v-model="row.hobbyList1" :options="hobbyOptions" disabled></vxe-checkbox-group>
@@ -39,8 +39,8 @@ const hobbyOptions = ref([
 ])
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', role: 'Develop', hobbyList1: [], hobbyList2: ['1', '2'] },
-  { id: 10002, name: 'Test2', role: 'Test', hobbyList1: ['2'], hobbyList2: [] },
-  { id: 10003, name: 'Test3', role: 'PM', hobbyList1: ['1', '3'], hobbyList2: ['2'] }
+  { id: 10001, name: '张三1', role: '开发工程师', hobbyList1: [], hobbyList2: ['1', '2'] },
+  { id: 10002, name: '李四2', role: '测试工程师', hobbyList1: ['2'], hobbyList2: [] },
+  { id: 10003, name: '王五3', role: '产品经理', hobbyList1: ['1', '3'], hobbyList2: ['2'] }
 ])
 </script>

@@ -7,9 +7,9 @@
       :data="tableData"
     >
       <vxe-column type="seq" width="60"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="180" :edit-render="{}">
+      <vxe-column field="name" title="姓名" min-width="180" :edit-render="{}">
         <template #edit="{ row }">
-          <vxe-input v-model="row.name" :disabled="row.sex === 'Women'" clearable></vxe-input>
+          <vxe-input v-model="row.name" :disabled="row.sex === '女'" clearable></vxe-input>
         </template>
         <template #default="{ row }">
           <span>{{ row.name }}</span>
@@ -60,16 +60,16 @@ interface RowVO {
 }
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', nickname: 'T1', role: 'Develop', sex: 'Man', age: 28, startTime: '', endTime: '2024-12-15', address: 'Shenzhen' },
-  { id: 10002, name: 'Test2', nickname: 'T2', role: 'Test', sex: 'Women', age: 22, startTime: '2024-11-02', endTime: '2024-11-20', address: 'Guangzhou' },
-  { id: 10003, name: 'x1111', nickname: 'T3', role: 'PM', sex: 'Man', age: 32, startTime: '', endTime: '', address: 'Shanghai' },
-  { id: 10004, name: 'Test4', nickname: 'T4', role: 'Designer', sex: 'Women', age: 23, startTime: '2024-10-15', endTime: '', address: 'Shenzhen' },
-  { id: 10005, name: 'Test5', nickname: 'T5', role: 'Develop', sex: 'Women', age: 30, startTime: '', endTime: '', address: 'Shanghai' }
+  { id: 10001, name: '张三1', nickname: 'T1', role: '开发工程师', sex: '男', age: 28, startTime: '', endTime: '2024-12-15', address: '深圳市南山区' },
+  { id: 10002, name: '李四2', nickname: 'T2', role: '测试工程师', sex: '女', age: 22, startTime: '2024-11-02', endTime: '2024-11-20', address: '广州市天河区' },
+  { id: 10003, name: 'x1111', nickname: 'T3', role: '产品经理', sex: '男', age: 32, startTime: '', endTime: '', address: '深圳市南山区' },
+  { id: 10004, name: '赵六4', nickname: 'T4', role: '设计师', sex: '女', age: 23, startTime: '2024-10-15', endTime: '', address: '深圳市南山区' },
+  { id: 10005, name: '张三5', nickname: 'T5', role: '开发工程师', sex: '女', age: 30, startTime: '', endTime: '', address: '深圳市南山区' }
 ])
 
 const sexOptions = ref([
-  { label: '女', value: 'Women' },
-  { label: '男', value: 'Man' }
+  { label: '女', value: '女' },
+  { label: '男', value: '男' }
 ])
 
 const formatSexLabel = (val: string) => {

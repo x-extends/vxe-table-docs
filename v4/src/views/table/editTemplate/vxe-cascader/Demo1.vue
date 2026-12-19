@@ -7,7 +7,7 @@
       :data="tableData"
     >
       <vxe-column type="seq" width="60"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="200" :edit-render="{autoFocus: 'input'}">
+      <vxe-column field="name" title="姓名" min-width="200" :edit-render="{autoFocus: 'input'}">
         <template #edit="{ row }">
           <vxe-input v-model="row.name"></vxe-input>
         </template>
@@ -103,8 +103,8 @@ const formatRegionListLabel = (vals: string[]) => {
 }
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', role: 'Develop', region: '', regionList: [] },
-  { id: 10002, name: 'Test2', role: 'Test', region: '2-1', regionList: ['1-2', '2-1'] },
-  { id: 10003, name: 'Test3', role: 'PM', region: '', regionList: [] }
+  { id: 10001, name: '张三1', role: '开发工程师', region: '', regionList: [] },
+  { id: 10002, name: '李四2', role: '测试工程师', region: '2-1', regionList: ['1-2', '2-1'] },
+  { id: 10003, name: '王五3', role: '产品经理', region: '', regionList: [] }
 ])
 </script>

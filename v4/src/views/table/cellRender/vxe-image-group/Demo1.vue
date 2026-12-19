@@ -6,7 +6,7 @@
       :data="tableData"
     >
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="200"></vxe-column>
+      <vxe-column field="name" title="姓名" min-width="200"></vxe-column>
       <vxe-column field="imgList" title="图片组" width="300" :cell-render="imgListCellRender"></vxe-column>
     </vxe-table>
   </div>
@@ -36,16 +36,16 @@ const imgListCellRender = reactive<VxeColumnPropTypes.CellRender>({
 const tableData = ref<RowVO[]>([
   {
     id: 10001,
-    name: 'Test1',
-    role: 'Develop',
+    name: '张三1',
+    role: '开发工程师',
     imgList: [
       'https://vxeui.com/resource/img/fj581.jpeg'
     ]
   },
   {
     id: 10002,
-    name: 'Test2',
-    role: 'Test',
+    name: '李四2',
+    role: '测试工程师',
     imgList: [
       'https://vxeui.com/resource/img/fj577.jpg',
       'https://vxeui.com/resource/img/fj581.jpeg',
@@ -55,8 +55,8 @@ const tableData = ref<RowVO[]>([
   },
   {
     id: 10003,
-    name: 'Test3',
-    role: 'PM',
+    name: '王五3',
+    role: '产品经理',
     imgList: [
       'https://vxeui.com/resource/img/fj577.jpg',
       'https://vxeui.com/resource/img/fj573.jpeg'

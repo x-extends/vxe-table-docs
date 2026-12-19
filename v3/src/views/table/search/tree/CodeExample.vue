@@ -10,7 +10,7 @@
 
     <CodeLight path="table/search/tree/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="深度搜索每一项">
           深度搜索每一项
         </vxe-tip>
       </template>

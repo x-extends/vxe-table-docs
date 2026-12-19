@@ -14,22 +14,22 @@
       @menu-click="contextMenuClickEvent"
     >
       <vxe-column type="checkbox" width="120" tree-node></vxe-column>
-      <vxe-column field="name" title="Name" :edit-render="{}">
+      <vxe-column field="name" title="姓名" :edit-render="{}">
         <template #edit="{ row }">
           <vxe-input v-model="row.name" mode="text"></vxe-input>
         </template>
       </vxe-column>
-      <vxe-column field="size" title="Size" :edit-render="{}">
+      <vxe-column field="size" title="尺寸" :edit-render="{}">
         <template #edit="{ row }">
           <vxe-input v-model="row.size" mode="text"></vxe-input>
         </template>
       </vxe-column>
-      <vxe-column field="type" title="Type" :edit-render="{}">
+      <vxe-column field="type" title="类型" :edit-render="{}">
         <template #edit="{ row }">
           <vxe-input v-model="row.type" mode="text"></vxe-input>
         </template>
       </vxe-column>
-      <vxe-column field="date" title="Date" :edit-render="{}">
+      <vxe-column field="date" title="日期" :edit-render="{}">
         <template #edit="{ row }">
           <vxe-date-picker v-model="row.date" type="date"></vxe-date-picker>
         </template>
@@ -56,24 +56,24 @@ const tableRef = ref<VxeTableInstance<RowVO>>()
 const toolbarRef = ref<VxeToolbarInstance>()
 
 const tableData = ref<RowVO[]>([
-  { id: 10000, parentId: null, name: 'Test1', type: 'mp3', size: 1024, date: '2020-08-01' },
-  { id: 10050, parentId: null, name: 'Test2', type: 'mp4', size: 0, date: '2021-04-01', hasChild: true },
-  { id: 24300, parentId: 10050, name: 'Test3', type: 'avi', size: 1024, date: '2020-03-01', hasChild: true },
-  { id: 20045, parentId: 24300, name: 'Test4', type: 'html', size: 600, date: '2021-04-01' },
-  { id: 10053, parentId: 24300, name: 'Test5', type: 'avi', size: 0, date: '2021-04-01', hasChild: true },
-  { id: 24330, parentId: 10053, name: 'Test6', type: 'txt', size: 25, date: '2021-10-01' },
-  { id: 21011, parentId: 10053, name: 'Test7', type: 'pdf', size: 512, date: '2020-01-01' },
-  { id: 22200, parentId: 10053, name: 'Test8', type: 'js', size: 1024, date: '2021-06-01' },
-  { id: 23666, parentId: null, name: 'Test9', type: 'xlsx', size: 2048, date: '2020-11-01', hasChild: true },
-  { id: 23677, parentId: 23666, name: 'Test10', type: 'js', size: 1024, date: '2021-06-01', hasChild: true },
-  { id: 23671, parentId: 23677, name: 'Test11', type: 'js', size: 1024, date: '2021-06-01' },
-  { id: 23672, parentId: 23677, name: 'Test12', type: 'js', size: 1024, date: '2021-06-01' },
-  { id: 23688, parentId: 23666, name: 'Test13', type: 'js', size: 1024, date: '2021-06-01', hasChild: true },
-  { id: 23681, parentId: 23688, name: 'Test14', type: 'js', size: 1024, date: '2021-06-01' },
-  { id: 23682, parentId: 23688, name: 'Test15', type: 'js', size: 1024, date: '2021-06-01' },
-  { id: 24555, parentId: null, name: 'Test16', type: 'avi', size: 224, date: '2020-10-01', hasChild: true },
-  { id: 24566, parentId: 24555, name: 'Test17', type: 'js', size: 1024, date: '2021-06-01' },
-  { id: 24577, parentId: 24555, name: 'Test18', type: 'js', size: 1024, date: '2021-06-01' }
+  { id: 10000, parentId: null, name: '张三1', type: 'mp3', size: 1024, date: '2020-08-01' },
+  { id: 10050, parentId: null, name: '李四2', type: 'mp4', size: 0, date: '2021-04-01', hasChild: true },
+  { id: 24300, parentId: 10050, name: '王五3', type: 'avi', size: 1024, date: '2020-03-01', hasChild: true },
+  { id: 20045, parentId: 24300, name: '赵六4', type: 'html', size: 600, date: '2021-04-01' },
+  { id: 10053, parentId: 24300, name: '张三5', type: 'avi', size: 0, date: '2021-04-01', hasChild: true },
+  { id: 24330, parentId: 10053, name: '李四6', type: 'txt', size: 25, date: '2021-10-01' },
+  { id: 21011, parentId: 10053, name: '王五7', type: 'pdf', size: 512, date: '2020-01-01' },
+  { id: 22200, parentId: 10053, name: '赵六8', type: 'js', size: 1024, date: '2021-06-01' },
+  { id: 23666, parentId: null, name: '张三9', type: 'xlsx', size: 2048, date: '2020-11-01', hasChild: true },
+  { id: 23677, parentId: 23666, name: '李四10', type: 'js', size: 1024, date: '2021-06-01', hasChild: true },
+  { id: 23671, parentId: 23677, name: '王五11', type: 'js', size: 1024, date: '2021-06-01' },
+  { id: 23672, parentId: 23677, name: '赵六12', type: 'js', size: 1024, date: '2021-06-01' },
+  { id: 23688, parentId: 23666, name: '张三13', type: 'js', size: 1024, date: '2021-06-01', hasChild: true },
+  { id: 23681, parentId: 23688, name: '李四14', type: 'js', size: 1024, date: '2021-06-01' },
+  { id: 23682, parentId: 23688, name: '王五15', type: 'js', size: 1024, date: '2021-06-01' },
+  { id: 24555, parentId: null, name: '赵六16', type: 'avi', size: 224, date: '2020-10-01', hasChild: true },
+  { id: 24566, parentId: 24555, name: '张三17', type: 'js', size: 1024, date: '2021-06-01' },
+  { id: 24577, parentId: 24555, name: '李四18', type: 'js', size: 1024, date: '2021-06-01' }
 ])
 
 const treeConfig = ref<VxeTablePropTypes.TreeConfig<RowVO>>({

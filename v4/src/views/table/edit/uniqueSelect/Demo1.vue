@@ -17,12 +17,12 @@
       @edit-activated="editActivatedEvent"
     >
       <vxe-column type="seq" width="60"></vxe-column>
-      <vxe-column field="name" title="Name" :edit-render="{}">
+      <vxe-column field="name" title="姓名" :edit-render="{}">
         <template #edit="{ row }">
           <vxe-input v-model="row.name" type="text"></vxe-input>
         </template>
       </vxe-column>
-      <vxe-column field="role" title="Role" :edit-render="{}">
+      <vxe-column field="role" title="岗位" :edit-render="{}">
         <template #default="{ row }">
           <span>{{ formatRole(row) }}</span>
         </template>
@@ -32,7 +32,7 @@
           </vxe-select>
         </template>
       </vxe-column>
-      <vxe-column field="date13" title="Date" :edit-render="{}">
+      <vxe-column field="date13" title="日期" :edit-render="{}">
         <template #edit="{ row }">
           <vxe-date-picker v-model="row.date13" type="date" transfer></vxe-date-picker>
         </template>
@@ -59,8 +59,8 @@ interface RowVO {
 const tableRef = ref<VxeTableInstance<RowVO>>()
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', nickname: 'T1', role: '1', age: 28, address: 'Shenzhen', date12: '', date13: '' },
-  { id: 10002, name: 'Test2', nickname: 'T2', role: '2', age: 22, address: 'Guangzhou', date12: '', date13: '2020-08-20' }
+  { id: 10001, name: '张三1', nickname: 'T1', role: '1', age: 28, address: '深圳市南山区', date12: '', date13: '' },
+  { id: 10002, name: '李四2', nickname: 'T2', role: '2', age: 22, address: '广州市天河区', date12: '', date13: '2020-08-20' }
 ])
 
 const roleList = ref([

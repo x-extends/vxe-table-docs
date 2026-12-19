@@ -2,7 +2,7 @@
   <div>
     <CodeLight path="table/edit/manual/Demo1">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="手动编辑">
           设置 <ApiLink name="table" prop="edit-config"/>={trigger: 'manual', mode: 'row'} 启用行编辑的功能
         </vxe-tip>
       </template>
@@ -10,7 +10,7 @@
 
     <CodeLight path="table/edit/manual/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="取消还原数据">
           还可以配合 <ApiLink name="table" prop="revertData"/> 函数实现取消就还原数据
         </vxe-tip>
       </template>

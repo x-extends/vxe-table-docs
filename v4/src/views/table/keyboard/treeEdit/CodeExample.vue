@@ -2,8 +2,10 @@
   <div>
     <CodeLight path="table/keyboard/treeEdit/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="树结构编辑按键操作"></vxe-tip>
-        <vxe-tip status="error">当同时使用树编辑与按键功能时，冲突按键将被编辑功能覆盖</vxe-tip>
+        <vxe-tip status="primary" title="树结构编辑按键操作">
+          树结构表格中通过键盘按键操作单元格编辑与树节点展开收起
+        </vxe-tip>
+        <vxe-tip status="error" title="同时使用树编辑与按键功能">当同时使用树编辑与按键功能时，冲突按键将被编辑功能覆盖</vxe-tip>
       </template>
 
       <template #describe>

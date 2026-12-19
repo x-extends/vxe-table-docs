@@ -7,7 +7,7 @@
       :expand-config="expandConfig"
       :data="tableData"
     >
-      <vxe-column field="name" title="Name" tree-node></vxe-column>
+      <vxe-column field="name" title="姓名" tree-node></vxe-column>
       <vxe-column type="expand" width="80">
         <template #content="{ row }">
           <div class="expand-wrapper">
@@ -15,9 +15,9 @@
           </div>
         </template>
       </vxe-column>
-      <vxe-column field="size" title="Size"></vxe-column>
-      <vxe-column field="type" title="Type"></vxe-column>
-      <vxe-column field="date" title="Date"></vxe-column>
+      <vxe-column field="size" title="尺寸"></vxe-column>
+      <vxe-column field="type" title="类型"></vxe-column>
+      <vxe-column field="date" title="日期"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -47,23 +47,23 @@ interface RowVO {
 
 const tableData = ref<RowVO[]>([
   { id: 10000, parentId: null, name: 'test abc1', type: 'mp3', size: 1024, date: '2020-08-01', childCols: [], childData: [] },
-  { id: 10050, parentId: null, name: 'Test2', type: 'mp4', size: 0, date: '2021-04-01', childCols: [], childData: [] },
-  { id: 24300, parentId: 10050, name: 'Test3', type: 'avi', size: 1024, date: '2020-03-01', childCols: [], childData: [] },
+  { id: 10050, parentId: null, name: '李四2', type: 'mp4', size: 0, date: '2021-04-01', childCols: [], childData: [] },
+  { id: 24300, parentId: 10050, name: '王五3', type: 'avi', size: 1024, date: '2020-03-01', childCols: [], childData: [] },
   { id: 20045, parentId: 24300, name: 'test abc4', type: 'html', size: 600, date: '2021-04-01', childCols: [], childData: [] },
   { id: 10053, parentId: 24300, name: 'test abc96', type: 'avi', size: 0, date: '2021-04-01', childCols: [], childData: [] },
   { id: 24330, parentId: 10053, name: 'test abc5', type: 'txt', size: 25, date: '2021-10-01', childCols: [], childData: [] },
-  { id: 21011, parentId: 10053, name: 'Test6', type: 'pdf', size: 512, date: '2020-01-01', childCols: [], childData: [] },
-  { id: 22200, parentId: 10053, name: 'Test7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
-  { id: 23666, parentId: null, name: 'Test8', type: 'xlsx', size: 2048, date: '2020-11-01', childCols: [], childData: [] },
-  { id: 23677, parentId: 23666, name: 'Test7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
-  { id: 23671, parentId: 23677, name: 'Test7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
-  { id: 23672, parentId: 23677, name: 'Test7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
-  { id: 23688, parentId: 23666, name: 'Test7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
-  { id: 23681, parentId: 23688, name: 'Test7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
-  { id: 23682, parentId: 23688, name: 'Test7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
+  { id: 21011, parentId: 10053, name: '李四6', type: 'pdf', size: 512, date: '2020-01-01', childCols: [], childData: [] },
+  { id: 22200, parentId: 10053, name: '王五7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
+  { id: 23666, parentId: null, name: '赵六8', type: 'xlsx', size: 2048, date: '2020-11-01', childCols: [], childData: [] },
+  { id: 23677, parentId: 23666, name: '王五7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
+  { id: 23671, parentId: 23677, name: '王五7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
+  { id: 23672, parentId: 23677, name: '王五7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
+  { id: 23688, parentId: 23666, name: '王五7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
+  { id: 23681, parentId: 23688, name: '王五7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
+  { id: 23682, parentId: 23688, name: '王五7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
   { id: 24555, parentId: null, name: 'test abc9', type: 'avi', size: 224, date: '2020-10-01', childCols: [], childData: [] },
-  { id: 24566, parentId: 24555, name: 'Test7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
-  { id: 24577, parentId: 24555, name: 'Test7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] }
+  { id: 24566, parentId: 24555, name: '王五7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] },
+  { id: 24577, parentId: 24555, name: '王五7', type: 'js', size: 1024, date: '2021-06-01', childCols: [], childData: [] }
 ])
 
 // 模拟后台接口
@@ -86,12 +86,12 @@ const getColumnApi = () => {
 const getDataApi = () => {
   return new Promise<ChildVO[]>(resolve => {
     const data: ChildVO[] = XEUtils.sample([
-      { name: 'TEST1', role: 'Develop', age: 20, sex: '女' },
-      { name: 'TEST2', role: 'Develop', age: 22, sex: '女' },
-      { name: 'TEST3', role: 'Develop', age: 24, sex: '男' },
-      { name: 'TEST4', role: 'Develop', age: 26, sex: '女' },
-      { name: 'TEST5', role: 'Develop', age: 28, sex: '男' },
-      { name: 'TEST6', role: 'Develop', age: 30, sex: '男' }
+      { name: 'TEST1', role: '开发工程师', age: 20, sex: '女' },
+      { name: 'TEST2', role: '开发工程师', age: 22, sex: '女' },
+      { name: 'TEST3', role: '开发工程师', age: 24, sex: '男' },
+      { name: 'TEST4', role: '开发工程师', age: 26, sex: '女' },
+      { name: 'TEST5', role: '开发工程师', age: 28, sex: '男' },
+      { name: 'TEST6', role: '开发工程师', age: 30, sex: '男' }
     ], XEUtils.random(0, 4))
     setTimeout(() => {
       resolve(data)

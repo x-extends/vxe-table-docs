@@ -23,12 +23,12 @@
       :loading="loading"
       :data="tableData">
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name" :edit-render="{name: 'input'}"></vxe-column>
-      <vxe-column field="nickname" title="Nickname" :edit-render="{name: 'input'}"></vxe-column>
-      <vxe-column field="role" title="Role" :edit-render="{name: 'input'}"></vxe-column>
-      <vxe-column field="age" title="Age" :edit-render="{name: 'input'}"></vxe-column>
-      <vxe-column field="sex" title="Sex" :edit-render="sexEditRender"></vxe-column>
-      <vxe-column field="date" title="Date" :edit-render="{name: 'VxeDatePicker'}"></vxe-column>
+      <vxe-column field="name" title="姓名" :edit-render="{name: 'input'}"></vxe-column>
+      <vxe-column field="nickname" title="昵称" :edit-render="{name: 'input'}"></vxe-column>
+      <vxe-column field="role" title="岗位" :edit-render="{name: 'input'}"></vxe-column>
+      <vxe-column field="age" title="年龄" :edit-render="{name: 'input'}"></vxe-column>
+      <vxe-column field="sex" title="性别" :edit-render="sexEditRender"></vxe-column>
+      <vxe-column field="date" title="日期" :edit-render="{name: 'VxeDatePicker'}"></vxe-column>
       <vxe-column field="action" title="操作" width="100">
         <template #default="{ row }">
           <vxe-button mode="text" status="error" @click="removeRow(row)">删除</vxe-button>
@@ -65,8 +65,8 @@ export default Vue.extend({
     const sexEditRender: VxeColumnPropTypes.EditRender<RowVO, VxeSelectProps> = {
       name: 'VxeSelect',
       options: [
-        { label: '女', value: 'Women' },
-        { label: '男', value: 'Man' }
+        { label: '女', value: '女' },
+        { label: '男', value: '男' }
       ]
     }
 

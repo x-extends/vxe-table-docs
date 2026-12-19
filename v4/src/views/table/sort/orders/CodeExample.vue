@@ -8,7 +8,7 @@
 
     <CodeLight path="table/sort/orders/Demo2">
       <template #tip>
-        <vxe-tip status="primary">设置只能升序和倒序</vxe-tip>
+        <vxe-tip status="primary" title="升降序限制">设置只能升序和倒序</vxe-tip>
       </template>
     </CodeLight>
   </div>

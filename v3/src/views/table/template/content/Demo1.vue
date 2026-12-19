@@ -7,17 +7,17 @@
           <vxe-table
             border
             :data="row.list">
-            <vxe-column field="nickname" title="Nickname"></vxe-column>
+            <vxe-column field="nickname" title="昵称"></vxe-column>
             <vxe-column field="content" title="Content"></vxe-column>
             <vxe-column field="amount" title="Amount"></vxe-column>
           </vxe-table>
         </template>
       </vxe-column>
-      <vxe-column field="name" title="Name" width="160"></vxe-column>
-      <vxe-column field="sex" title="Sex"></vxe-column>
+      <vxe-column field="name" title="姓名" width="160"></vxe-column>
+      <vxe-column field="sex" title="性别"></vxe-column>
       <vxe-column field="num" title="Number"></vxe-column>
-      <vxe-column field="age" title="Age"></vxe-column>
-      <vxe-column field="address" title="Address"></vxe-column>
+      <vxe-column field="age" title="年龄"></vxe-column>
+      <vxe-column field="address" title="地址"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -45,12 +45,12 @@ export default Vue.extend({
     const tableData: RowVO[] = [
       {
         id: 10001,
-        name: 'Test1',
-        role: 'Develop',
+        name: '张三1',
+        role: '开发工程师',
         sex: '0',
         age: 28,
         num: 234,
-        address: 'test abc',
+        address: '上海市浦东新区',
         list: [
           { nickname: '张三', content: '内容22', amount: 99 },
           { nickname: '王五', content: '内容56', amount: 42 },
@@ -59,12 +59,12 @@ export default Vue.extend({
       },
       {
         id: 10002,
-        name: 'Test2',
-        role: 'Test',
+        name: '李四2',
+        role: '测试工程师',
         sex: '1',
         age: 22,
         num: 34,
-        address: 'Guangzhou',
+        address: '广州市天河区',
         list: [
           { nickname: '张三', content: '内容184', amount: 45 },
           { nickname: '李四', content: '内容2344', amount: 64 }

@@ -10,7 +10,7 @@
 
     <CodeLight path="table/validate/rules/Demo2">
       <template #tip>
-        <vxe-tip status="primary">行编辑的校验</vxe-tip>
+        <vxe-tip status="primary" title="行编辑的校验">行编辑的校验</vxe-tip>
       </template>
     </CodeLight>
   </div>

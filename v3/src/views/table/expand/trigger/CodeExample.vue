@@ -10,7 +10,7 @@
 
     <CodeLight path="table/expand/trigger/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="点击单元格触发">
           点击单元格触发
         </vxe-tip>
       </template>
@@ -18,7 +18,7 @@
 
     <CodeLight path="table/expand/trigger/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="点击行触发">
           点击行触发
         </vxe-tip>
       </template>
@@ -26,7 +26,7 @@
 
     <CodeLight path="table/expand/trigger/Demo4">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="手动触发">
           手动触发，只能通过函数式调用
         </vxe-tip>
       </template>

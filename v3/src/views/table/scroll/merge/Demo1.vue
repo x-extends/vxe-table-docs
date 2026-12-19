@@ -14,11 +14,11 @@
       :data="tableData"
       :footer-data="footerData">
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="Name" min-width="300"></vxe-column>
-      <vxe-column field="role" title="Role" min-width="300"></vxe-column>
-      <vxe-column field="sex" title="Sex" min-width="300"></vxe-column>
-      <vxe-column field="age" title="Age" min-width="300"></vxe-column>
-      <vxe-column field="address" title="Address" min-width="500"></vxe-column>
+      <vxe-column field="name" title="姓名" min-width="300"></vxe-column>
+      <vxe-column field="role" title="岗位" min-width="300"></vxe-column>
+      <vxe-column field="sex" title="性别" min-width="300"></vxe-column>
+      <vxe-column field="age" title="年龄" min-width="300"></vxe-column>
+      <vxe-column field="address" title="地址" min-width="500"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -82,11 +82,11 @@ export default Vue.extend({
       for (let i = 0; i < size; i++) {
         dataList.push({
           id: 10000 + i,
-          name: 'Test' + i,
+          name: '测试工程师' + i,
           role: 'Developer',
           sex: '男',
           age: 20,
-          address: 'Address abc'
+          address: '广州市天河区'
         })
       }
       this.tableData = dataList
