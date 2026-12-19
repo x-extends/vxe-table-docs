@@ -198,7 +198,7 @@
 <script lang="tsx" setup>
 import { ref, computed, defineAsyncComponent, PropType } from 'vue'
 import { getCdnHtmlTemplate } from '@/common/tmpl'
-import { demoModules } from '@/common/modules'
+import { demoGlobs } from '@/common/globs'
 import { codeCacheMaps } from '@/common/cache'
 import { useAppStore } from '@/store/app'
 import { VxeUI, VxeButtonEvents } from 'vxe-pc-ui'
@@ -264,7 +264,7 @@ const importSetupCdnCodes = ref<ImportItemVO[]>([])
 const importSetupJsCodes = ref<ImportItemVO[]>([])
 const importSetupTsCodes = ref<ImportItemVO[]>([])
 
-const DemoCode = props.path ? defineAsyncComponent(demoModules[`/src/views/${props.path}.vue`]) : null
+const DemoCode = props.path ? defineAsyncComponent(demoGlobs[`/src/views/${props.path}.vue`]) : null
 
 const gitDir = computed(() => {
   return `${import.meta.env.VITE_APP_DOCS_GITHUB_URL}/src/views/${compDir.value}`
