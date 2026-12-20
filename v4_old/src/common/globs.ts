@@ -1,5 +1,5 @@
 import { Component } from 'vue'
 
-export const demoModules = import.meta.glob<Component>([
+export const demoGlobs = import.meta.glob<Component>([
   '@/views/**/*.vue'
 ])

@@ -62,7 +62,7 @@
 <script lang="ts" setup>
 import { ref, computed, defineAsyncComponent, PropType } from 'vue'
 import { codeJsMaps, codeTsMaps } from '@/common/cache'
-import { demoModules } from '@/common/modules'
+import { demoGlobs } from '@/common/globs'
 import { VXETable } from 'vxe-table'
 
 const props = defineProps({
@@ -94,7 +94,7 @@ const importJsCodes = ref<{
   text: string
 }[]>([])
 
-const DemoCode = props.path ? defineAsyncComponent(demoModules[`/src/views/${props.path}.vue`]) : null
+const DemoCode = props.path ? defineAsyncComponent(demoGlobs[`/src/views/${props.path}.vue`]) : null
 
 const compDir = computed(() => {
   const paths = props.path?.split('/') || []
