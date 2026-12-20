@@ -3,7 +3,7 @@
     <CodeLight path="grid/editTemplate/beforeEdit/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="阻止激活编辑">
-          <div>设置 <ApiLink name="grid" prop="edit-config"/> 的 <ApiLink name="grid" prop="beforeEditMethod"/> 方法判断单元格是否禁用，例如：限制第二行不允许编辑</div>
+          <div>设置 <ApiLink name="grid" prop="edit-config" /> 的 <ApiLink name="grid" prop="beforeEditMethod" /> 方法判断单元格是否禁用，例如：限制第二行不允许编辑</div>
         </vxe-tip>
       </template>
     </CodeLight>

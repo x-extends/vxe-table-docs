@@ -3,7 +3,7 @@
     <CodeLight path="table/scroll/vertical/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="纵向虚拟滚动">
-          通过 <ApiLink name="table" prop="virtual-y-config" />.<ApiLink name="table" prop="enabled" /> 与 <ApiLink name="table" prop="virtual-y-config" />.<ApiLink name="table" prop="gt" /> 组合开启，其中 <ApiLink name="table" prop="enabled" /> 为总开关，<ApiLink name="table" prop="gt" /> 是指当总行数大于指定行数时自动开启。
+          <div>通过 <ApiLink name="table" prop="virtual-y-config" />.<ApiLink name="table" prop="enabled" /> 与 <ApiLink name="table" prop="virtual-y-config" />.<ApiLink name="table" prop="gt" /> 组合开启，其中 <ApiLink name="table" prop="enabled" /> 为总开关，<ApiLink name="table" prop="gt" /> 是指当总行数大于指定行数时自动开启。</div>
         </vxe-tip>
         <vxe-tip status="warning" title="纵向虚拟滚动">
           <div>理论上限：纵向最大可以支持 30w 行，当 <ApiLink name="table" prop="gt" /> 为 0 时为总是启用。</div>

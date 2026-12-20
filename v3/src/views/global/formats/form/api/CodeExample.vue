@@ -1,7 +1,9 @@
 <template>
   <div>
-    <vxe-tip status="primary" title="表单项 - 全局格式化">将表单项中的格式化函数注册成全局可复用，对于实现低代码/零代码平台时非常有用，可以实现完全配置化。</vxe-tip>
-    <vxe-tip status="success">
+    <vxe-tip status="primary" title="表单项 - 全局格式化">
+      <div>将表单项中的格式化函数注册成全局可复用，对于实现低代码/零代码平台时非常有用，可以实现完全配置化。</div>
+    </vxe-tip>
+    <vxe-tip status="success" title="调用方式">
       <div>调用方式： VxeUI.formats.add(code, options)</div>
     </vxe-tip>
 

@@ -11,7 +11,7 @@
     <CodeLight path="grid/base/fixedFull/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="冻结表头和列">
-          <div>固定列建议设置 <ApiLink name="table" prop="show-overflow"/> 该值，禁用自动换行，大幅提升渲染速度</div>
+          <div>固定列建议设置 <ApiLink name="table" prop="show-overflow" /> 该值，禁用自动换行，大幅提升渲染速度</div>
         </vxe-tip>
       </template>
     </CodeLight>

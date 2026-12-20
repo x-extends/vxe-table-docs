@@ -6,7 +6,7 @@
     >
       <template #tip>
         <vxe-tip status="primary" title="下拉框控件">
-          本示例创建了一个下拉框框控件
+          <div>本示例创建了一个下拉框框控件</div>
         </vxe-tip>
       </template>
     </CodeLight>

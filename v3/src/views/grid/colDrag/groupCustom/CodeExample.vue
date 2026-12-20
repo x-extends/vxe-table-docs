@@ -11,7 +11,7 @@
     <CodeLight path="grid/colDrag/groupCustom/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="分组个性化设置">
-          <div>通过 <ApiLink name="grid" prop="custom-config"/>.<ApiLink name="grid" prop="immediate"/> 支持个性化分组列的拖拽排序</div>
+          <div>通过 <ApiLink name="grid" prop="custom-config" />.<ApiLink name="grid" prop="immediate" /> 支持个性化分组列的拖拽排序</div>
         </vxe-tip>
       </template>
     </CodeLight>

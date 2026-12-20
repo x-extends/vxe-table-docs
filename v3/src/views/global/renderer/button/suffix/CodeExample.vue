@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="global/renderer/button/suffix/Demo1" :extraImports="['./demo1.button.renderer.tsx']">
       <template #tip>
-        <vxe-tip status="primary" title="后缀图标"></vxe-tip>
+        <vxe-tip status="primary" title="后缀图标">
+          <div>演示 <ApiLink name="button" /> 的后缀图标</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

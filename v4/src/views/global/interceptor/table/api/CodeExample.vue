@@ -1,7 +1,9 @@
 <template>
   <div>
-    <vxe-tip status="primary" title="全局拦截器">通过内置事件拦截器可以很容易的处理表格事件行为与第三方组件的兼容性</vxe-tip>
-    <vxe-tip status="success">
+    <vxe-tip status="primary" title="全局拦截器">
+      <div>通过内置事件拦截器可以很容易的处理表格事件行为与第三方组件的兼容性</div>
+    </vxe-tip>
+    <vxe-tip status="success" title="调用方式">
       <div>调用方式： VxeUI.interceptor.add(code, options)</div>
     </vxe-tip>
 

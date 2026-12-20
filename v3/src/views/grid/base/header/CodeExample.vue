@@ -3,7 +3,7 @@
     <CodeLight path="grid/base/header/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="隐藏表头">
-          <div>隐藏头部，通过设置 <ApiLink name="column" prop="show-header"/> 参数</div>
+          <div>隐藏头部，通过设置 <ApiLink name="column" prop="show-header" /> 参数</div>
         </vxe-tip>
       </template>
     </CodeLight>

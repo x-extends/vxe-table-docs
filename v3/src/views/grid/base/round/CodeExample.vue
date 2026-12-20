@@ -3,7 +3,7 @@
     <CodeLight path="grid/base/round/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="圆角">
-          <div>圆角边框，通过设置 <ApiLink name="grid" prop="round"/> 参数</div>
+          <div>圆角边框，通过设置 <ApiLink name="grid" prop="round" /> 参数</div>
         </vxe-tip>
       </template>
     </CodeLight>

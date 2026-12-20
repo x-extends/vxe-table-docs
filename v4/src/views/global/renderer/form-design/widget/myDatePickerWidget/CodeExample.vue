@@ -5,7 +5,9 @@
       :extra-imports="['./demoFormDesignDatePickerWidget.ts', './DemoFormDesignDatePickerWidgetView.vue', './DemoFormDesignDatePickerWidgetProps.vue', './demo1.form-design.renderer.tsx']"
     >
       <template #tip>
-        <vxe-tip status="primary" title="日期选择控件"></vxe-tip>
+        <vxe-tip status="primary" title="日期选择控件">
+          <div>演示 <ApiLink name="form-design" /> 的日期选择控件</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

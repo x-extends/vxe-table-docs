@@ -10,7 +10,7 @@
 
       <template #use>
         <vxe-tip status="success" title="安装设计器">
-          设计器可以使用内置 UI 基础库，也可以使用第三方 UI 组件库自行实现扩展控件。
+          <div>设计器可以使用内置 UI 基础库，也可以使用第三方 UI 组件库自行实现扩展控件。</div>
         </vxe-tip>
         <pre>
           <pre-code
@@ -48,7 +48,7 @@
           </pre-code>
         </pre>
         <vxe-tip status="error" title="建议版本号">
-          检查并修改 package.json 文件，将 <span class="bold red">^</span> 改成 <span class="bold red">~</span>，避免版本自动升级新功能影响旧功能
+          <div>检查并修改 package.json 文件，将 <span class="bold red">^</span> 改成 <span class="bold red">~</span>，避免版本自动升级新功能影响旧功能</div>
         </vxe-tip>
         <pre>
           <pre-code

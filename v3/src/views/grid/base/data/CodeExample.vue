@@ -25,7 +25,7 @@
           <div>通过二维数组配置表头结构，支持多级表头与复杂的列组合</div>
         </vxe-tip>
         <vxe-tip status="error" title="注意事项">
-          <div>不建议被使用，局限性很大，必须设置唯一主键，通过设置 <ApiLink name="table" prop="row-config"/>.<ApiLink name="table" prop="keyField"/> 使用</div>
+          <div>不建议被使用，局限性很大，必须设置唯一主键，通过设置 <ApiLink name="table" prop="row-config" />.<ApiLink name="table" prop="keyField" /> 使用</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -3,12 +3,12 @@
     <CodeLight path="grid/base/format/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="格式化内容">
-          <div>局部自定义 <ApiLink name="column" prop="formatter"/>、<ApiLink name="column" prop="header-formatter"/>、<ApiLink name="column" prop="footer-formatter"/> 格式化内容</div>
+          <div>局部自定义 <ApiLink name="column" prop="formatter" />、<ApiLink name="column" prop="header-formatter" />、<ApiLink name="column" prop="footer-formatter" /> 格式化内容</div>
         </vxe-tip>
         <vxe-tip status="error" title="注意事项">
-          <div><ApiLink name="column" prop="formatter"/> 只会在对应的 <ApiLink name="column" prop="field"/> 值发生改变时触发格式化，如果想要多字段关联变化请使用 自定义模板</div>
-          <div><ApiLink name="column" prop="header-formatter"/> 只会在对应的 <ApiLink name="column" prop="title"/> 值发生改变时触发格式化，如果想要多字段关联变化请使用 自定义模板</div>
-          <div><ApiLink name="column" prop="footer-formatter"/> 只会在对应的 <ApiLink name="column" prop="field"/> 值发生改变时触发格式化，如果想要多字段关联变化请使用 自定义模板</div>
+          <div><ApiLink name="column" prop="formatter" /> 只会在对应的 <ApiLink name="column" prop="field" /> 值发生改变时触发格式化，如果想要多字段关联变化请使用 自定义模板</div>
+          <div><ApiLink name="column" prop="header-formatter" /> 只会在对应的 <ApiLink name="column" prop="title" /> 值发生改变时触发格式化，如果想要多字段关联变化请使用 自定义模板</div>
+          <div><ApiLink name="column" prop="footer-formatter" /> 只会在对应的 <ApiLink name="column" prop="field" /> 值发生改变时触发格式化，如果想要多字段关联变化请使用 自定义模板</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -6,7 +6,7 @@
           <div>树结构表格中支持单元格编辑</div>
         </vxe-tip>
         <vxe-tip status="error" title="开启 模式后可支持插入子节点">
-          <div>开启 <ApiLink name="grid" prop="transform"/> 模式后可支持插入子节点</div>
+          <div>开启 <ApiLink name="grid" prop="transform" /> 模式后可支持插入子节点</div>
         </vxe-tip>
       </template>
     </CodeLight>

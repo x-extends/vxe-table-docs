@@ -6,7 +6,7 @@
     >
       <template #tip>
         <vxe-tip status="primary" title="多行输入控件">
-          本示例创建了一个多行输入框控件
+          <div>本示例创建了一个多行输入框控件</div>
         </vxe-tip>
       </template>
     </CodeLight>

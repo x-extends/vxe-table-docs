@@ -3,7 +3,7 @@
     <CodeLight path="grid/edit/autoClear/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="自动清除编辑">
-          <div>通过 <ApiLink name="grid" prop="edit-config"/>.<ApiLink name="grid" prop="autoClear"/> 设置是否自动清除编辑状态</div>
+          <div>通过 <ApiLink name="grid" prop="edit-config" />.<ApiLink name="grid" prop="autoClear" /> 设置是否自动清除编辑状态</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -3,7 +3,7 @@
     <CodeLight path="table/scroll/autoRowVH/Demo1" preview-path="/resource/docsImg/table_scroll_auto_row_vh.gif">
       <template #tip>
         <vxe-tip status="primary" title="自适应行高 + 纵向和横向虚拟滚动">
-          同时开启纵向与横向虚拟滚动与自定义行高
+          <div>同时开启纵向与横向虚拟滚动与自定义行高</div>
         </vxe-tip>
         <vxe-tip status="error" title="自适应行高 + 纵向和横向注意事项">
           <div>如果列较多的情况下 table 的性能很差的，应该使用最高性能的 grid</div>

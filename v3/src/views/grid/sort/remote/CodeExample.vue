@@ -3,7 +3,7 @@
     <CodeLight path="grid/sort/remote/Demo1" previewPath="/resource/docsImg/table_sort_remote.gif">
       <template #tip>
         <vxe-tip status="primary" title="服务端排序">
-          <div>配置 <ApiLink name="grid" prop="sort-config"/>.<ApiLink name="grid" prop="remote"/> 和 <ApiLink name="grid" prop="sort-change"/> 事件，实现服务端排序</div>
+          <div>配置 <ApiLink name="grid" prop="sort-config" />.<ApiLink name="grid" prop="remote" /> 和 <ApiLink name="grid" prop="sort-change" /> 事件，实现服务端排序</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -3,7 +3,7 @@
     <CodeLight path="grid/edit/insert/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="插入临时数据">
-          <div>调用 <ApiLink name="grid" prop="insert"/>、<ApiLink name="grid" prop="insertAt"/> 函数插入临时数据，还可以通过 <ApiLink name="grid" prop="icon"/> 自定义编辑状态的图标</div>
+          <div>调用 <ApiLink name="grid" prop="insert" />、<ApiLink name="grid" prop="insertAt" /> 函数插入临时数据，还可以通过 <ApiLink name="grid" prop="icon" /> 自定义编辑状态的图标</div>
         </vxe-tip>
         <vxe-tip status="error" title="两种编辑方式二选一">
           <div>两种方式二选一</div>

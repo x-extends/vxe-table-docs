@@ -1,7 +1,9 @@
 <template>
   <div>
-    <vxe-tip status="primary" title="全局指令">将日期范围选择器快捷按钮的指令注册成全局可复用</vxe-tip>
-    <vxe-tip status="success">
+    <vxe-tip status="primary" title="全局指令">
+      <div>将日期范围选择器快捷按钮的指令注册成全局可复用</div>
+    </vxe-tip>
+    <vxe-tip status="success" title="调用方式">
       <div>调用方式： VxeUI.commands.add(code, options)</div>
     </vxe-tip>
 

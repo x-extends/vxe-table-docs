@@ -1,7 +1,7 @@
 <template>
   <div>
     <vxe-tip status="primary" title="单元格 - 渲染器">
-      用于在查看表格中渲染自定义可复用的模板
+      <div>用于在查看表格中渲染自定义可复用的模板</div>
     </vxe-tip>
 
     <vxe-table

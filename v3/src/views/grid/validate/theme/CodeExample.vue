@@ -3,7 +3,7 @@
     <CodeLight path="grid/validate/theme/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="错误提示样式">
-          <div>通过设置 <ApiLink name="grid" prop="valid-config"/>.<ApiLink name="grid" prop="theme"/>='beautify' 设置为高亮样式</div>
+          <div>通过设置 <ApiLink name="grid" prop="valid-config" />.<ApiLink name="grid" prop="theme" />='beautify' 设置为高亮样式</div>
         </vxe-tip>
         <vxe-tip status="success" title="补充说明">
           <div>建议通过<vxe-link status="primary" :router-link="{ name: 'StartConfig'}">全局参数</vxe-link>设置，保持统一的样式</div>
@@ -22,7 +22,7 @@
     <CodeLight path="grid/validate/theme/Demo3">
       <template #tip>
         <vxe-tip status="primary" title="错误提示样式">
-          <div>通过设置 <ApiLink name="grid" prop="valid-config"/>.<ApiLink name="grid" prop="showErrorBackground"/> 显示校验错误单元格背景色</div>
+          <div>通过设置 <ApiLink name="grid" prop="valid-config" />.<ApiLink name="grid" prop="showErrorBackground" /> 显示校验错误单元格背景色</div>
         </vxe-tip>
       </template>
     </CodeLight>

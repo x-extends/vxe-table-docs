@@ -10,7 +10,7 @@
 
       <template #use>
         <vxe-tip status="success" title="安装甘特图">
-          甘特图依赖 <vxe-link  href="https://vxetable.cn" target="_blank">vxe-table v3.24+</vxe-link> 版本。
+          <div>甘特图依赖 <vxe-link  href="https://vxetable.cn" target="_blank">vxe-table v3.24+</vxe-link> 版本。</div>
         </vxe-tip>
         <pre>
           <pre-code
@@ -49,7 +49,7 @@
           </pre-code>
         </pre>
         <vxe-tip status="error" title="建议版本号">
-          检查并修改 package.json 文件，将 <span class="bold red">^</span> 改成 <span class="bold red">~</span>，避免版本自动升级新功能影响旧功能
+          <div>检查并修改 package.json 文件，将 <span class="bold red">^</span> 改成 <span class="bold red">~</span>，避免版本自动升级新功能影响旧功能</div>
         </vxe-tip>
         <pre>
           <pre-code

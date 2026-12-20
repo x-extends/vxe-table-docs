@@ -3,7 +3,7 @@
     <CodeLight path="grid/base/loading/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="加载中">
-          <div>通过设置 <ApiLink name="table" prop="loading"/> 属性可以使用自带的加载效果</div>
+          <div>通过设置 <ApiLink name="table" prop="loading" /> 属性可以使用自带的加载效果</div>
         </vxe-tip>
       </template>
     </CodeLight>

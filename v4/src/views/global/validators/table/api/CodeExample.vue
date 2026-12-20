@@ -1,7 +1,9 @@
 <template>
   <div>
-    <vxe-tip status="primary" title="全局校验">将表格中单元格的校验函数注册成全局可复用，对于实现低代码/零代码平台时非常有用，可以实现完全配置化。</vxe-tip>
-    <vxe-tip status="success">
+    <vxe-tip status="primary" title="全局校验">
+      <div>将表格中单元格的校验函数注册成全局可复用，对于实现低代码/零代码平台时非常有用，可以实现完全配置化。</div>
+    </vxe-tip>
+    <vxe-tip status="success" title="调用方式">
       <div>调用方式： VxeUI.validators.add(code, options)</div>
     </vxe-tip>
 

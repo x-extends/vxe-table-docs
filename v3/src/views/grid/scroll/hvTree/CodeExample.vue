@@ -6,7 +6,7 @@
           <div>同时纵向与横向虚拟滚动。</div>
         </vxe-tip>
         <vxe-tip status="error" title="注意事项">
-          <div>虚拟滚动仅支持 <ApiLink name="grid" prop="transform"/> 模式</div>
+          <div>虚拟滚动仅支持 <ApiLink name="grid" prop="transform" /> 模式</div>
         </vxe-tip>
       </template>
     </CodeLight>

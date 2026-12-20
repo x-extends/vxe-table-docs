@@ -1,7 +1,9 @@
 <template>
   <div>
-    <vxe-tip status="primary" title="表单设计器-右键菜单">将右键菜单的处理逻辑注册成全局可复用</vxe-tip>
-    <vxe-tip status="success">
+    <vxe-tip status="primary" title="表单设计器-右键菜单">
+      <div>将右键菜单的处理逻辑注册成全局可复用</div>
+    </vxe-tip>
+    <vxe-tip status="success" title="调用方式">
       <div>调用方式： VxeUI.menus.add(code, options)</div>
     </vxe-tip>
 

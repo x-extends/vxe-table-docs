@@ -1,7 +1,9 @@
 <template>
   <div>
-    <vxe-tip status="primary" title="全局指令">将工具栏按钮或数据代理中常用的指令注册成全局可复用</vxe-tip>
-    <vxe-tip status="success">
+    <vxe-tip status="primary" title="全局指令">
+      <div>将工具栏按钮或数据代理中常用的指令注册成全局可复用</div>
+    </vxe-tip>
+    <vxe-tip status="success" title="调用方式">
       <div>调用方式： VxeUI.commands.add(code, options)</div>
     </vxe-tip>
 

@@ -3,7 +3,7 @@
     <CodeLight path="grid/custom/visible/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="允许调整列显示隐藏">
-          <div>通过 <ApiLink name="grid" prop="custom-config"/>.<ApiLink name="grid" prop="allowVisible"/> 启用</div>
+          <div>通过 <ApiLink name="grid" prop="custom-config" />.<ApiLink name="grid" prop="allowVisible" /> 启用</div>
         </vxe-tip>
       </template>
     </CodeLight>

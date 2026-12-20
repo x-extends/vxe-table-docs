@@ -3,7 +3,7 @@
     <CodeLight path="table/scroll/keyboard/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="按键导航">
-          通过设置 keyboard-config 配置按键功能
+          <div>通过设置 keyboard-config 配置按键功能</div>
         </vxe-tip>
       </template>
 

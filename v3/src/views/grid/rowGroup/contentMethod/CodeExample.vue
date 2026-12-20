@@ -3,7 +3,7 @@
     <CodeLight path="grid/rowGroup/contentMethod/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="自定义分组内容">
-          <div>通过 <ApiLink name="grid" prop="aggregate-config"/>.<ApiLink name="grid" prop="contentMethod"/> 自定义分组内容</div>
+          <div>通过 <ApiLink name="grid" prop="aggregate-config" />.<ApiLink name="grid" prop="contentMethod" /> 自定义分组内容</div>
         </vxe-tip>
       </template>
     </CodeLight>

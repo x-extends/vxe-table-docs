@@ -5,7 +5,9 @@
       :extra-imports="['./demoFormDesignUploadImageWidget.ts', './DemoFormDesignUploadImageWidgetView.vue', './DemoFormDesignUploadImageWidgetProps.vue', './demo1.form-design.renderer.tsx']"
     >
       <template #tip>
-        <vxe-tip status="primary" title="上传图片控件"></vxe-tip>
+        <vxe-tip status="primary" title="上传图片控件">
+          <div>演示 <ApiLink name="form-design" /> 的上传图片控件</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

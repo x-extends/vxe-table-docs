@@ -3,7 +3,7 @@
     <CodeLight path="table/cellTemplate/vxe-drawer/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="抽屉">
-          查看 <ApiLink name="drawer" redirect/> 文档 API
+          <div>查看 <ApiLink name="drawer" redirect /> 文档 API</div>
         </vxe-tip>
       </template>
     </CodeLight>

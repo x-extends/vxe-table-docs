@@ -3,7 +3,7 @@
     <CodeLight path="grid/editRender/vxe-number-input/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="数值输入框">
-          <div>查看 <ApiLink name="number-input" redirect/> 文档 API</div>
+          <div>查看 <ApiLink name="number-input" redirect /> 文档 API</div>
         </vxe-tip>
       </template>
     </CodeLight>

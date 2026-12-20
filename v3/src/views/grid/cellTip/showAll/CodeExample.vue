@@ -3,7 +3,7 @@
     <CodeLight path="grid/cellTip/showAll/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="自定义单元格提示">
-          <div>可以通过 <ApiLink name="grid" prop="tooltip-config"/>.<ApiLink name="grid" prop="showAll"/> 显示全局单元格提示</div>
+          <div>可以通过 <ApiLink name="grid" prop="tooltip-config" />.<ApiLink name="grid" prop="showAll" /> 显示全局单元格提示</div>
         </vxe-tip>
       </template>
     </CodeLight>

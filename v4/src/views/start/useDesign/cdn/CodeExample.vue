@@ -5,7 +5,7 @@
         <vxe-tip status="primary" title="CDN 方式">
           <div>可以通过第三方开放的 CDN 来引用， <vxe-link :href="`https://unpkg.com/${packName}/`">unpkg</vxe-link> 或 <vxe-link :href="`https://cdn.jsdelivr.net/npm/${packName}/`">cdnjs</vxe-link> 获取到最新版本的资源，并在页面上引入即可</div>
         </vxe-tip>
-        <vxe-tip status="error" title="">
+        <vxe-tip status="error" title="注意事项">
           <div>不建议将不受信任的第三方 CDN 用于正式环境，如确实需要使用第三方 CDN 链接记得锁定版本号，锁定版本的方法请查看第三方的说明。</div>
         </vxe-tip>
       </template>

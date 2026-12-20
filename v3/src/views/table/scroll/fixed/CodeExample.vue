@@ -3,7 +3,7 @@
     <CodeLight path="table/scroll/fixed/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="冻结列+复杂渲染">
-          冻结列是影响卡顿的最大因素，建议避免同时开启左右两边冻结列
+          <div>冻结列是影响卡顿的最大因素，建议避免同时开启左右两边冻结列</div>
         </vxe-tip>
         <vxe-tip status="error" title="冻结列 + 复杂渲染注意事项">
           <div>如果列较多的情况下 table 的性能很差的，应该使用最高性能的 grid</div>

@@ -5,8 +5,8 @@
         <vxe-tip status="primary" title="组件权限控制">
           <div>通过权限控制，您可以轻松对各类组件进行精确的控制。例如：菜单、表格按钮等...</div>
         </vxe-tip>
-        <vxe-tip status="error">
-          只对支持权限码的组件有效
+        <vxe-tip status="error" title="只对支持权限码的组件有效">
+          <div>只对支持权限码的组件有效相关说明</div>
         </vxe-tip>
       </template>
 

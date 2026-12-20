@@ -11,7 +11,7 @@
     <CodeLight path="grid/custom/fixedMax/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="冻结列最大数量限制">
-          <div>通过设置 <ApiLink name="grid" prop="column-config"/>.<ApiLink name="grid" prop="maxFixedSize"/>=0 来取消最大冻结列数量限制</div>
+          <div>通过设置 <ApiLink name="grid" prop="column-config" />.<ApiLink name="grid" prop="maxFixedSize" />=0 来取消最大冻结列数量限制</div>
         </vxe-tip>
       </template>
     </CodeLight>

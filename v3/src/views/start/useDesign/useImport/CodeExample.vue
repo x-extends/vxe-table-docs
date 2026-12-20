@@ -3,9 +3,11 @@
     <CodeLight>
       <template #tip>
         <vxe-tip status="primary" title="配置按需加载 - 局部手动导入使用方式">
-          当只用得到部分组件时，只需三步，通过按需加载插件可以去掉未被使用的组件。
+          <div>当只用得到部分组件时，只需三步，通过按需加载插件可以去掉未被使用的组件。</div>
         </vxe-tip>
-        <vxe-tip status="success" title="步骤 1. 插件配置"></vxe-tip>
+        <vxe-tip status="success" title="步骤 1. 插件配置">
+          <div>安装按需加载插件，并在构建配置中完成插件配置</div>
+        </vxe-tip>
       </template>
 
       <template #use>
@@ -31,8 +33,12 @@
 
     <CodeLight>
       <template #tip>
-        <vxe-tip status="success" title="步骤 2. 导入使用" content="根据需要选择引入就可以实现按需加载模块，减少文件体积，以下是全量的组件及模块安装列表。"></vxe-tip>
-        <vxe-tip status="error" title="" content="组件按需加载是不带语言包和主题的，需要手动导入语言包和主题变量。"></vxe-tip>
+        <vxe-tip status="success" title="步骤 2. 导入使用">
+          <div>根据需要选择引入就可以实现按需加载模块，减少文件体积，以下是全量的组件及模块安装列表。</div>
+        </vxe-tip>
+        <vxe-tip status="error" title="注意事项">
+          <div>组件按需加载是不带语言包和主题的，需要手动导入语言包和主题变量。</div>
+        </vxe-tip>
       </template>
 
       <template #use>
@@ -69,7 +75,9 @@
 
     <CodeLight>
       <template #tip>
-        <vxe-tip status="success" title="步骤 3. 开始使用" content="由于没有安装，所以用到哪个就导入哪个"></vxe-tip>
+        <vxe-tip status="success" title="步骤 3. 开始使用">
+          <div>由于没有安装，所以用到哪个就导入哪个</div>
+        </vxe-tip>
       </template>
 
       <template #use>

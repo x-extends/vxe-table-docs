@@ -3,7 +3,7 @@
     <CodeLight path="grid/editTemplate/vxe-select/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="下拉框">
-          <div>查看 <ApiLink name="select" redirect/> 文档 API，支持流畅的加载大数据量选项</div>
+          <div>查看 <ApiLink name="select" redirect /> 文档 API，支持流畅的加载大数据量选项</div>
         </vxe-tip>
       </template>
     </CodeLight>

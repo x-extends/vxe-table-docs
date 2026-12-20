@@ -3,7 +3,7 @@
     <CodeLight path="grid/cellRender/vxe-text/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="文本">
-          <div>查看 <ApiLink name="text" redirect/> 文档 API</div>
+          <div>查看 <ApiLink name="text" redirect /> 文档 API</div>
         </vxe-tip>
       </template>
     </CodeLight>
