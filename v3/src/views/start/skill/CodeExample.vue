@@ -1,0 +1,19 @@
+<template>
+  <div>
+    <CodeLight>
+      <template #tip>
+        <vxe-tip status="primary" title="AI Skill">
+          <div>官方提供 AI Skill 技能包，可以通过 npx 直接在项目中局部或全局导入</div>
+        </vxe-tip>
+      </template>
+
+      <template #use>
+        <pre>
+          <pre-code language="shell">
+            npx skills add https://github.com/x-extends/vxe-skills --skill vxe-ui-v3
+          </pre-code>
+        </pre>
+      </template>
+    </CodeLight>
+  </div>
+</template>

@@ -1,6 +1,6 @@
 import { NavVO } from '@/common/nav'
 
-import { tableNavConfig } from './components/table'
+import { tableNavConfig } from './modules/table'
 
 export const navConfigList: NavVO[] = [
   { title: '切换 v3.x 旧版文档', icon: 'vxe-icon-swap', linkUrl: '/v3_old', linkTarget: '_self' },
@@ -79,6 +79,7 @@ export const navConfigList: NavVO[] = [
         ]
       },
       { i18nKey: 'app.aside.menu.globalPermission', routerLink: { name: 'StartPermission' } },
+      { i18nKey: 'app.aside.menu.globalSkill', routerLink: { name: 'StartSkill' } },
       { i18nKey: 'app.aside.menu.globalScrollbar', routerLink: { name: 'StartScrollbar' } }
     ]
   },

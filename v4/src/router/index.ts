@@ -3,8 +3,8 @@ import { createRouter, createWebHashHistory, RouteRecordRaw } from 'vue-router'
 import { globalRouteConfig } from './global'
 import { cssVarRouteConfig } from './css-var'
 
-import { tableRouteConfig } from './components/table'
-import { gridRouteConfig } from './components/grid'
+import { tableRouteConfig } from './modules/table'
+import { gridRouteConfig } from './modules/grid'
 
 import RouteLayout from '@/components/RouteLayout.vue'
 import PageLayout from '@/components/PageLayout.vue'
@@ -150,6 +150,7 @@ const routes: Array<RouteRecordRaw> = [
         name: 'StartPermission',
         component: () => import('@/views/start/permission/CodeExample.vue')
       },
+      { path: 'skill', name: 'StartSkill', component: () => import('@/views/start/skill/CodeExample.vue') },
       { path: 'scrollbar', name: 'StartScrollbar', component: () => import('@/views/start/scrollbar/CodeExample.vue') },
       {
         path: 'freeDonation',
