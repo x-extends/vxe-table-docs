@@ -32,9 +32,9 @@
             content="
               // ...
               import VxeUIBase from 'vxe-pc-ui'
-              import 'vxe-pc-ui/es/style.css'
+              import 'vxe-pc-ui/lib/style.css'
               import VxeUITable from 'vxe-table'
-              import 'vxe-table/es/style.css'
+              import 'vxe-table/lib/style.css'
               // ...
 
               // 打印版本号
