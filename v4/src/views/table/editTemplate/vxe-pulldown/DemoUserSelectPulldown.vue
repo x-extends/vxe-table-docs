@@ -18,7 +18,10 @@
 import { ref, nextTick } from 'vue'
 
 defineProps({
-  modelValue: String
+  modelValue: {
+    type: String,
+    default: ''
+  }
 })
 
 const emit = defineEmits([

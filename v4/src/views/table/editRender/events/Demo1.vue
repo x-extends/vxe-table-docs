@@ -59,7 +59,7 @@ const sexEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeSelectPro
     { label: '男', value: '男' }
   ],
   events: {
-    change (cellParams, targetParams) {
+    change (cellParams) {
       const { row, column } = cellParams
       console.log('sex', row[column.field])
     }

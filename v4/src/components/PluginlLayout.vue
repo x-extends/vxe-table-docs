@@ -43,8 +43,14 @@ import PageAside from '@/components/PageAside.vue'
 import PageFooter from '@/components/PageFooter.vue'
 
 const props = defineProps({
-  pluginType: String,
-  navConfigList: Array as PropType<NavVO[]>
+  pluginType: {
+    type: String,
+    default: ''
+  },
+  navConfigList: {
+    type: Array as PropType<NavVO[]>,
+    default: () => ([])
+  }
 })
 
 const route = useRoute()

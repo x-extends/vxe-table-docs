@@ -35,8 +35,14 @@ import { VxeTableDefines, VxeGlobalRendererHandles } from 'vxe-table'
 import XEUtils from 'xe-utils'
 
 const props = defineProps({
-  renderOpts: Object as PropType<VxeGlobalRendererHandles.RenderTableFilterOptions>,
-  renderParams: Object as PropType<VxeGlobalRendererHandles.RenderTableFilterParams>
+  renderOpts: {
+    type: Object as PropType<VxeGlobalRendererHandles.RenderTableFilterOptions>,
+    default: () => ({})
+  },
+  renderParams: {
+    type: Object as PropType<VxeGlobalRendererHandles.RenderTableFilterParams>,
+    default: () => ({})
+  }
 })
 
 interface ColValItem {

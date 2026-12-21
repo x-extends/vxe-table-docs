@@ -89,7 +89,7 @@ import { computed } from 'vue'
 import { useAppStore } from '@/store/app'
 
 const appStore = useAppStore()
-const utilCDNLib = computed(() => appStore.utilCDNLib)
+// const utilCDNLib = computed(() => appStore.utilCDNLib)
 const uiCDNLib = computed(() => appStore.uiCDNLib)
 const tableCDNLib = computed(() => appStore.tableCDNLib)
 const designCDNLib = computed(() => appStore.designCDNLib)

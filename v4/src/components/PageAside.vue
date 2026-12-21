@@ -1,4 +1,5 @@
 <template>
+  <!-- eslint-disable vue/no-v-html -->
   <div ref="asideElemRef" class="page-aside">
     <div v-if="showLeft" class="nav-top">
       <VersionList v-if="!isOfflineDocs" />
@@ -64,8 +65,14 @@ import XEUtils from 'xe-utils'
 import VersionList from './VersionList.vue'
 
 const props = defineProps({
-  navConfigList: Array as PropType<NavVO[]>,
-  showLeft: Boolean
+  navConfigList: {
+    type: Array as PropType<NavVO[]>,
+    default: () => ([])
+  },
+  showLeft: {
+    type: Boolean,
+    default: false
+  }
 })
 
 const route = useRoute()

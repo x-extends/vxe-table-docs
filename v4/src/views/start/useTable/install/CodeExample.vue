@@ -96,7 +96,7 @@ import { useAppStore } from '@/store/app'
 
 const appStore = useAppStore()
 const coreCDNLib = computed(() => appStore.coreCDNLib)
-const utilCDNLib = computed(() => appStore.utilCDNLib)
+// const utilCDNLib = computed(() => appStore.utilCDNLib)
 const uiCDNLib = computed(() => appStore.uiCDNLib)
 const tableCDNLib = computed(() => appStore.tableCDNLib)
 const tableLibVersion = computed(() => appStore.tableCDNLib ? appStore.tableCDNLib.split('@')[1] : '')

@@ -55,7 +55,7 @@ const findCustomSetting = (id: string) => {
         } else {
           resolve({})
         }
-      } catch (e) {
+      } catch {
         resolve({})
       }
     }, 500)

@@ -7,10 +7,22 @@
 import { computed, inject } from 'vue'
 
 defineProps({
-  name: String,
-  q: String,
-  prop: String,
-  redirect: Boolean
+  name: {
+    type: String,
+    default: ''
+  },
+  q: {
+    type: String,
+    default: ''
+  },
+  prop: {
+    type: String,
+    default: ''
+  },
+  redirect: {
+    type: Boolean,
+    default: false
+  }
 })
 
 const pluginType = inject('pluginType', '' as string)

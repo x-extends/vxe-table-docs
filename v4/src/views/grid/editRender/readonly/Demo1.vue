@@ -8,7 +8,7 @@
 
 <script lang="ts" setup>
 import { reactive } from 'vue'
-import type { VxeGridProps, VxeTablePropTypes, VxeColumnPropTypes, VxeWithRequired } from 'vxe-table'
+import type { VxeGridProps, VxeColumnPropTypes, VxeWithRequired } from 'vxe-table'
 import type { VxeSelectProps } from 'vxe-pc-ui'
 
 interface RowVO {

@@ -7,7 +7,6 @@
 <script lang="tsx" setup>
 import { ref, reactive } from 'vue'
 import type { VxeGridProps, VxeGridInstance } from 'vxe-table'
-import { VxeNumberInput } from 'vxe-pc-ui'
 
 interface RowVO {
   id: number

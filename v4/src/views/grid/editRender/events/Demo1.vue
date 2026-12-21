@@ -35,7 +35,7 @@ const sexEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeSelectPro
     { label: '男', value: '男' }
   ],
   events: {
-    change (cellParams, targetParams) {
+    change (cellParams) {
       const { row, column } = cellParams
       console.log('sex', row[column.field])
     }
@@ -45,7 +45,7 @@ const sexEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeSelectPro
 const ageEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeNumberInputProps>>({
   name: 'VxeNumberInput',
   events: {
-    change (cellParams, targetParams) {
+    change (cellParams) {
       const { row, column } = cellParams
       console.log('age', row[column.field])
     }

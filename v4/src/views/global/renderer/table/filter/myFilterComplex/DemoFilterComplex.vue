@@ -20,8 +20,14 @@ import { VxeInput, VxeRadio, VxeButton } from 'vxe-pc-ui'
 import { VxeTableDefines, VxeGlobalRendererHandles } from 'vxe-table'
 
 const props = defineProps({
-  renderOpts: Object as PropType<VxeGlobalRendererHandles.RenderTableFilterOptions>,
-  renderParams: Object as PropType<VxeGlobalRendererHandles.RenderTableFilterParams>
+  renderOpts: {
+    type: Object as PropType<VxeGlobalRendererHandles.RenderTableFilterOptions>,
+    default: () => ({})
+  },
+  renderParams: {
+    type: Object as PropType<VxeGlobalRendererHandles.RenderTableFilterParams>,
+    default: () => ({})
+  }
 })
 
 const currOption = ref<VxeTableDefines.FilterOption>()

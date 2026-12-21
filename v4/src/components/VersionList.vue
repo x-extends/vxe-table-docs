@@ -37,7 +37,7 @@ const appStore = useAppStore()
 const packName = computed(() => appStore.packName)
 const apiBaseUrl = computed(() => appStore.apiBaseUrl)
 const resBaseUrl = computed(() => appStore.resBaseUrl)
-const siteBaseUrl = computed(() => appStore.siteBaseUrl)
+// const siteBaseUrl = computed(() => appStore.siteBaseUrl)
 const isPluginDocs = computed(() => appStore.isPluginDocs)
 
 const pluginType = inject('pluginType', '' as string)
@@ -88,39 +88,39 @@ const showBetaVersion = computed(() => {
   return false
 })
 
-const newBetsVersionList = computed(() => {
-  const betaList = betaVersionList.value
-  const stableList = stableVersionList.value
-  if (selectStableVersion.value) {
-    if (betaList.length) {
-      const stableNums = selectStableVersion.value.split('-')[0].split('.')
-      const stable1 = XEUtils.toNumber(stableNums[0])
-      const stable2 = XEUtils.toNumber(stableNums[1])
-      const stable3 = XEUtils.toNumber(stableNums[2])
-      return betaList.filter((pack) => {
-        const betaNums = pack.value.split('-')[0].split('.')
-        const beta1 = XEUtils.toNumber(betaNums[0])
-        const beta2 = XEUtils.toNumber(betaNums[1])
-        const beta3 = XEUtils.toNumber(betaNums[2])
-        if (beta1 > stable1) {
-          return true
-        } else if (beta1 === stable1) {
-          if (beta2 > stable2) {
-            return true
-          } else if (beta2 === stable2) {
-            if (beta3 > stable3) {
-              return true
-            }
-          }
-        }
-        return false
-      })
-    }
-  } else {
-    return betaList.filter((item) => item.value.indexOf('4.') === 0)
-  }
-  return stableList
-})
+// const newBetsVersionList = computed(() => {
+//   const betaList = betaVersionList.value
+//   const stableList = stableVersionList.value
+//   if (selectStableVersion.value) {
+//     if (betaList.length) {
+//       const stableNums = selectStableVersion.value.split('-')[0].split('.')
+//       const stable1 = XEUtils.toNumber(stableNums[0])
+//       const stable2 = XEUtils.toNumber(stableNums[1])
+//       const stable3 = XEUtils.toNumber(stableNums[2])
+//       return betaList.filter((pack) => {
+//         const betaNums = pack.value.split('-')[0].split('.')
+//         const beta1 = XEUtils.toNumber(betaNums[0])
+//         const beta2 = XEUtils.toNumber(betaNums[1])
+//         const beta3 = XEUtils.toNumber(betaNums[2])
+//         if (beta1 > stable1) {
+//           return true
+//         } else if (beta1 === stable1) {
+//           if (beta2 > stable2) {
+//             return true
+//           } else if (beta2 === stable2) {
+//             if (beta3 > stable3) {
+//               return true
+//             }
+//           }
+//         }
+//         return false
+//       })
+//     }
+//   } else {
+//     return betaList.filter((item) => item.value.indexOf('4.') === 0)
+//   }
+//   return stableList
+// })
 
 const getVersion = () => {
   if (isPluginDocs.value) {

@@ -12,7 +12,10 @@ const props = defineProps({
     type: String,
     default: 'javascript'
   },
-  content: String
+  content: {
+    type: String,
+    default: ''
+  }
 })
 
 const codeRef = ref() as Ref<HTMLElement>

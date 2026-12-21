@@ -22,7 +22,10 @@ interface RowVO {
 }
 
 defineProps({
-  modelValue: String
+  modelValue: {
+    type: String,
+    default: ''
+  }
 })
 
 const emit = defineEmits([

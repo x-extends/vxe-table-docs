@@ -11,7 +11,10 @@
 import { PropType } from 'vue'
 
 defineProps({
-  confs: Array as PropType<any[]>
+  confs: {
+    type: Array as PropType<any[]>,
+    default: () => ([])
+  }
 })
 </script>
 

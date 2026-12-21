@@ -213,8 +213,14 @@ interface ImportItemVO {
 }
 
 const props = defineProps({
-  path: String,
-  previewPath: String,
+  path: {
+    type: String,
+    default: ''
+  },
+  previewPath: {
+    type: String,
+    default: ''
+  },
   extraImports: {
     type: Array as PropType<string[]>,
     default: () => []
@@ -251,7 +257,7 @@ const showSetupTs = ref(false)
 const optionCdnLoading = ref(false)
 const optionJsLoading = ref(false)
 const optionTsLoading = ref(false)
-const setupCdnLoading = ref(false)
+// const setupCdnLoading = ref(false)
 const setupJsLoading = ref(false)
 const setupTsLoading = ref(false)
 
@@ -266,9 +272,9 @@ const importSetupTsCodes = ref<ImportItemVO[]>([])
 
 const DemoCode = props.path ? defineAsyncComponent(demoGlobs[`/src/views/${props.path}.vue`]) : null
 
-const gitDir = computed(() => {
-  return `${import.meta.env.VITE_APP_DOCS_GITHUB_URL}/src/views/${compDir.value}`
-})
+// const gitDir = computed(() => {
+//   return `${import.meta.env.VITE_APP_DOCS_GITHUB_URL}/src/views/${compDir.value}`
+// })
 
 const compDir = computed(() => {
   const paths = props.path?.split('/') || []
@@ -444,38 +450,38 @@ const loadOptionTsCode = () => {
   return Promise.resolve()
 }
 
-const loadSetupCdnCode = () => {
-  const compPath = props.path
-  if (compPath) {
-    setupCdnLoading.value = true
-    const exampleBaeUrl = `${siteBaseUrl.value}${import.meta.env.BASE_URL}`
-    Promise.all([
-      getExampleText(`${resBaseUrl.value}/resource/useCdn/vxe-examples-v${docsVersion.value}.txt`),
-      getExampleText(`${exampleBaeUrl}example/js/${compPath}.vue`),
-      ...(props.extraImports?.map(impPath => {
-        const { filePath, fileType, codeLang } = parseJsFilePath(impPath)
-        return getExampleText(`${exampleBaeUrl}example/js/${filePath}.${fileType}?v=${import.meta.env.VITE_APP_DATE_NOW}`).then(text => {
-          return {
-            path: `${filePath}.${fileType}`,
-            name: getFileName(`${filePath}.${fileType}`),
-            lang: codeLang,
-            text,
-            isExpand: false
-          }
-        })
-      }) || [])
-    ]).then(([tmpl, text1, ...impTexts]) => {
-      setupCdnCodeText.value = getCdnHtmlTemplate(tmpl, text1) || i18n.global.t('app.docs.button.noExample')
-      importSetupCdnCodes.value = []// impTexts || i18n.global.t('app.docs.button.noExample')
-      setupCdnLoading.value = false
-    }).catch(() => {
-      setupCdnLoading.value = false
-    })
-  } else {
-    setupCdnLoading.value = false
-  }
-  return Promise.resolve()
-}
+// const loadSetupCdnCode = () => {
+//   const compPath = props.path
+//   if (compPath) {
+//     setupCdnLoading.value = true
+//     const exampleBaeUrl = `${siteBaseUrl.value}${import.meta.env.BASE_URL}`
+//     Promise.all([
+//       getExampleText(`${resBaseUrl.value}/resource/useCdn/vxe-examples-v${docsVersion.value}.txt`),
+//       getExampleText(`${exampleBaeUrl}example/js/${compPath}.vue`),
+//       ...(props.extraImports?.map(impPath => {
+//         const { filePath, fileType, codeLang } = parseJsFilePath(impPath)
+//         return getExampleText(`${exampleBaeUrl}example/js/${filePath}.${fileType}?v=${import.meta.env.VITE_APP_DATE_NOW}`).then(text => {
+//           return {
+//             path: `${filePath}.${fileType}`,
+//             name: getFileName(`${filePath}.${fileType}`),
+//             lang: codeLang,
+//             text,
+//             isExpand: false
+//           }
+//         })
+//       }) || [])
+//     ]).then(([tmpl, text1, ...impTexts]) => {
+//       setupCdnCodeText.value = getCdnHtmlTemplate(tmpl, text1) || i18n.global.t('app.docs.button.noExample')
+//       importSetupCdnCodes.value = []// impTexts || i18n.global.t('app.docs.button.noExample')
+//       setupCdnLoading.value = false
+//     }).catch(() => {
+//       setupCdnLoading.value = false
+//     })
+//   } else {
+//     setupCdnLoading.value = false
+//   }
+//   return Promise.resolve()
+// }
 
 const loadSetupJsCode = () => {
   const compPath = props.path
@@ -580,18 +586,18 @@ const toggleOptionTsVisible = () => {
   }
 }
 
-const toggleSetupCdnVisible = () => {
-  showOptionCdn.value = false
-  showOptionJs.value = false
-  showOptionTs.value = false
-  showSetupCdn.value = !showSetupCdn.value
-  showSetupJs.value = false
-  showSetupTs.value = false
-  collapseList.value = ['demo']
-  if (showSetupCdn.value) {
-    loadSetupCdnCode()
-  }
-}
+// const toggleSetupCdnVisible = () => {
+//   showOptionCdn.value = false
+//   showOptionJs.value = false
+//   showOptionTs.value = false
+//   showSetupCdn.value = !showSetupCdn.value
+//   showSetupJs.value = false
+//   showSetupTs.value = false
+//   collapseList.value = ['demo']
+//   if (showSetupCdn.value) {
+//     loadSetupCdnCode()
+//   }
+// }
 
 const toggleSetupJsVisible = () => {
   showOptionCdn.value = false
