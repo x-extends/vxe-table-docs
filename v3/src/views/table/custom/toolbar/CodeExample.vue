@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="table/custom/toolbar/Demo1" previewPath="/resource/docsImg/table_custom_toolbar.gif">
+    <CodeLight path="table/custom/toolbar/Demo1" preview-path="/resource/docsImg/table_custom_toolbar.gif">
       <template #tip>
         <vxe-tip status="primary" title="列个性化设置功能">
           <div>通过设置 <ApiLink name="toolbar" prop="custom" /> 启用列个性化设置功能</div>

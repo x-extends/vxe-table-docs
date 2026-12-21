@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="table/edit/handleTemp/pending/Demo1" previewPath="/resource/docsImg/table_handleTemp_pending.gif">
+    <CodeLight path="table/edit/handleTemp/pending/Demo1" preview-path="/resource/docsImg/table_handleTemp_pending.gif">
       <template #tip>
         <vxe-tip status="primary" title="标记">
           <div>标记为待删除状态，通过调用 <ApiLink name="table" prop="setPendingRow" /> 方法标记为待删除状态</div>

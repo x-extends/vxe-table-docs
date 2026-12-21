@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="grid/rowDrag/template/tip/Demo1" previewPath="/resource/docsImg/table_row_drag_template_tip.gif">
+    <CodeLight path="grid/rowDrag/template/tip/Demo1" preview-path="/resource/docsImg/table_row_drag_template_tip.gif">
       <template #tip>
         <vxe-tip status="primary" title="自定义拖拽提示插槽">
           <div>通过插槽 tip 自定义拖拽提示内容</div>

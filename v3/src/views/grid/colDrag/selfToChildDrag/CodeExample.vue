@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="grid/colDrag/selfToChildDrag/Demo1" previewPath="/resource/docsImg/table_col_self_to_child_drag_sort.gif">
+    <CodeLight path="grid/colDrag/selfToChildDrag/Demo1" preview-path="/resource/docsImg/table_col_self_to_child_drag_sort.gif">
       <template #tip>
         <vxe-tip status="primary" title="自己拖拽给自己子级">
           <div>通过 <ApiLink name="grid" prop="column-drag-config" />.<ApiLink name="grid" prop="isSelfToChildDrag" /> 启用允许自己拖拽给自己的子级</div>

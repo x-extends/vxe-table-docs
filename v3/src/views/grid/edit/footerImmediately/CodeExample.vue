@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="grid/edit/footerImmediately/Demo1" previewPath="/resource/docsImg/table_edit_footer_Immediately.gif">
+    <CodeLight path="grid/edit/footerImmediately/Demo1" preview-path="/resource/docsImg/table_edit_footer_Immediately.gif">
       <template #tip>
         <vxe-tip status="primary" title="实现表尾实时合计">
           <div>通过表尾来实现合计功能，数据发生变化时实时统计</div>

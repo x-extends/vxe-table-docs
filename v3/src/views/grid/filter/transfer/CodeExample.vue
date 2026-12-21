@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="grid/filter/transfer/Demo1" previewPath="/resource/docsImg/table_filter_transfer.gif">
+    <CodeLight path="grid/filter/transfer/Demo1" preview-path="/resource/docsImg/table_filter_transfer.gif">
       <template #tip>
         <vxe-tip status="primary" title="挂载到 body 中">
           <div>通过 <ApiLink name="grid" prop="filter-config" />.<ApiLink name="grid" prop="transfer" /> 将元素挂载到 body 中，可以实现筛选面板自适应转向</div>

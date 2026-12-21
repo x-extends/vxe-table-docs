@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="grid/tree/lazy/Demo1" previewPath="/resource/docsImg/table_tree_lazy.gif">
+    <CodeLight path="grid/tree/lazy/Demo1" preview-path="/resource/docsImg/table_tree_lazy.gif">
       <template #tip>
         <vxe-tip status="primary" title="懒加载">
           <div>树表格的懒加载，通过配置 <ApiLink name="grid" prop="row-config" />.<ApiLink name="grid" prop="keyField" /> 和 <ApiLink name="grid" prop="tree-config" />={<ApiLink name="grid" prop="lazy" />, <ApiLink name="grid" prop="loadMethod" />} 加载方法来开启树形懒加载</div>

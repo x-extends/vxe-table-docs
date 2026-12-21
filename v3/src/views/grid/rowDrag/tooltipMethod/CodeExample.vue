@@ -8,7 +8,7 @@
       </template>
     </CodeLight>
 
-    <CodeLight path="grid/rowDrag/tooltipMethod/Demo2" previewPath="/resource/docsImg/table_row_drag_template_tip.gif">
+    <CodeLight path="grid/rowDrag/tooltipMethod/Demo2" preview-path="/resource/docsImg/table_row_drag_template_tip.gif">
       <template #tip>
         <vxe-tip status="primary" title="自定义提示">
           <div>自定义 <ApiLink name="grid" prop="row-drag-tip" /> 插槽模板</div>

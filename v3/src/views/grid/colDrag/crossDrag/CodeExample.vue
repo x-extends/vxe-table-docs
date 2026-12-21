@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="grid/colDrag/crossDrag/Demo1" previewPath="/resource/docsImg/table_col_cross_drag_sort.gif">
+    <CodeLight path="grid/colDrag/crossDrag/Demo1" preview-path="/resource/docsImg/table_col_cross_drag_sort.gif">
       <template #tip>
         <vxe-tip status="primary" title="跨层级拖拽">
           <div>通过 <ApiLink name="grid" prop="column-drag-config" />.<ApiLink name="grid" prop="isCrossDrag" /> 启用跨层级拖拽</div>
