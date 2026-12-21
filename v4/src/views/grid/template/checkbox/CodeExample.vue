@@ -19,7 +19,7 @@
     <CodeLight path="grid/template/checkbox/Demo3">
       <template #tip>
         <vxe-tip status="primary" title="自定义复选框模板">
-          <div>放弃自带功能，自定义实现</div>
+          <div>放弃内置复选框功能，通过插槽自行实现勾选逻辑</div>
         </vxe-tip>
       </template>
     </CodeLight>

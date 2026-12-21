@@ -11,7 +11,7 @@
     <CodeLight path="grid/rowGroup/footer/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="表尾合计">
-          <div>合并为一组，实现表头合计</div>
+          <div>将所有数据合并为一组，通过分组行的统计值实现合计展示</div>
         </vxe-tip>
       </template>
     </CodeLight>

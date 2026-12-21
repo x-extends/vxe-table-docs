@@ -11,7 +11,7 @@
     <CodeLight path="grid/editRender/vxe-number-input/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="显示中文金额">
-          <div>显示中文金额</div>
+          <div>通过 <code>props.type</code>='amount' 及中文金额格式化，在单元格中显示中文大写金额</div>
         </vxe-tip>
       </template>
     </CodeLight>

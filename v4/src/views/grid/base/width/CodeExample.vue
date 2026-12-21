@@ -22,7 +22,7 @@
     <CodeLight path="grid/base/width/Demo3">
       <template #tip>
         <vxe-tip status="primary" title="设置百分比">
-          <div>设置百分比</div>
+          <div>列宽支持百分比设置，例如 <ApiLink name="column" prop="width" />="30%"，列会按容器宽度比例分配</div>
         </vxe-tip>
       </template>
     </CodeLight>

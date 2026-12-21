@@ -11,7 +11,7 @@
     <CodeLight path="grid/proxy/sort/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="默认排序">
-          <div>默认排序</div>
+          <div>通过 <ApiLink name="grid" prop="sort-config" />.<ApiLink name="grid" prop="defaultSort" /> 设置默认排序字段与排序方式，查询时自动携带排序参数</div>
         </vxe-tip>
       </template>
     </CodeLight>

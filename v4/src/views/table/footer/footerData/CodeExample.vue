@@ -14,7 +14,7 @@
     <CodeLight path="table/footer/footerData/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="多行表尾数据">
-          <div>多行表尾数据</div>
+          <div>通过 <ApiLink name="table" prop="footer-data" /> 传入多行数据，数组中的每个对象对应一行表尾</div>
         </vxe-tip>
       </template>
     </CodeLight>

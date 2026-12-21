@@ -38,7 +38,7 @@
     <CodeLight path="grid/base/selection/Demo8">
       <template #tip>
         <vxe-tip status="primary" title="多选可单选同时使用">
-          <div>多选可单选同时使用</div>
+          <div>在同一表格中同时使用 <code>type="checkbox"</code> 与 <code>type="radio"</code> 两种列类型</div>
         </vxe-tip>
       </template>
     </CodeLight>

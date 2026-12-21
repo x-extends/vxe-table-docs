@@ -11,7 +11,7 @@
     <CodeLight path="grid/customEdit/mixing/defaulEdit/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="禁用指定行编辑">
-          <div>禁用指定行编辑</div>
+          <div>通过 <ApiLink name="grid" prop="edit-config" />.<ApiLink name="grid" prop="beforeEditMethod" /> 禁用指定行的编辑</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -14,7 +14,7 @@
     <CodeLight path="grid/other/scrollTo/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="虚拟滚动启用后">
-          <div>虚拟滚动启用后</div>
+          <div>启用纵向和横向虚拟滚动后，通过 <ApiLink name="grid" prop="scrollToRow" /> 或 <ApiLink name="grid" prop="scrollToColumn" /> 定位到指定行列</div>
         </vxe-tip>
       </template>
     </CodeLight>

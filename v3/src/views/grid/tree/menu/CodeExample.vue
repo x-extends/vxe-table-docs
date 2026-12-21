@@ -3,7 +3,7 @@
     <CodeLight path="grid/tree/menu/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="右键菜单操作">
-          <div>右键菜单操作</div>
+          <div>通过 <ApiLink name="grid" prop="menu-config" /> 配置树节点的右键菜单，支持展开、收缩节点等操作</div>
         </vxe-tip>
       </template>
 

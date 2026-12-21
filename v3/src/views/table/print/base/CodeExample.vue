@@ -3,7 +3,7 @@
     <CodeLight path="table/print/base/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="打印表格">
-          <div>打印当前表格内容</div>
+          <div>通过调用 <ApiLink name="table" prop="print" /> 方法打印当前表格内容</div>
         </vxe-tip>
       </template>
       <vxe-tip status="error" title="按需加载组件">

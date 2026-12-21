@@ -11,7 +11,7 @@
     <CodeLight path="table/expand/basic/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="边框">
-          <div>边框</div>
+          <div>通过 <ApiLink name="table" prop="border" /> 为展开行表格添加边框</div>
         </vxe-tip>
       </template>
     </CodeLight>

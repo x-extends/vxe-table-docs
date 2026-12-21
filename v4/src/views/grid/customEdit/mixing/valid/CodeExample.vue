@@ -14,7 +14,7 @@
     <CodeLight path="grid/customEdit/mixing/valid/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="禁用指定行编辑">
-          <div>禁用指定行编辑</div>
+          <div>禁用指定行编辑，并在自定义编辑插槽中配合 <ApiLink name="grid" prop="updateStatus" /> 实现数据校验</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -11,7 +11,7 @@
     <CodeLight path="grid/scrollbar/useScrollbar/position/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="表尾数据">
-          <div>表尾数据</div>
+          <div>设置滚动条显示位置的同时，通过 <ApiLink name="grid" prop="showFooter" /> 和 <ApiLink name="grid" prop="footerData" /> 显示表尾数据</div>
         </vxe-tip>
       </template>
     </CodeLight>

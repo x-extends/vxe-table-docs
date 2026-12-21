@@ -14,7 +14,7 @@
     <CodeLight path="table/edit/handleTemp/pending/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="树节点标记为待删除状态">
-          <div>树节点标记为待删除状态</div>
+          <div>树结构下支持将节点标记为待删除状态，并通过 <ApiLink name="table" prop="getPendingRecords" /> 获取</div>
         </vxe-tip>
       </template>
     </CodeLight>

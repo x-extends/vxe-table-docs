@@ -14,7 +14,7 @@
     <CodeLight path="table/template/title/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="分组列">
-          <div>分组列</div>
+          <div>分组列头使用 <code>#title</code> 插槽自定义标题内容</div>
         </vxe-tip>
       </template>
     </CodeLight>

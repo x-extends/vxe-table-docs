@@ -11,7 +11,7 @@
     <CodeLight path="table/custom/customBtn/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="弹窗模式">
-          <div>弹窗模式</div>
+          <div>通过 <ApiLink name="table" prop="custom-config" />.<ApiLink name="table" prop="mode" />='modal' 以弹窗模式打开个性化设置</div>
         </vxe-tip>
       </template>
     </CodeLight>
@@ -19,7 +19,7 @@
     <CodeLight path="table/custom/customBtn/Demo3">
       <template #tip>
         <vxe-tip status="primary" title="抽屉模式">
-          <div>抽屉模式</div>
+          <div>通过 <ApiLink name="table" prop="custom-config" />.<ApiLink name="table" prop="mode" />='drawer' 以抽屉模式打开个性化设置</div>
         </vxe-tip>
       </template>
     </CodeLight>

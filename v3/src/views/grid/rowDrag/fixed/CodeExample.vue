@@ -10,16 +10,16 @@
 
     <CodeLight path="grid/rowDrag/fixed/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="拖拽按钮冻结在在左侧">
-          <div>拖拽按钮冻结在在左侧</div>
+        <vxe-tip status="primary" title="拖拽按钮冻结在左侧">
+          <div>将拖拽列固定在左侧，拖拽按钮随列一并冻结在左侧</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="grid/rowDrag/fixed/Demo3">
       <template #tip>
-        <vxe-tip status="primary" title="拖拽按钮冻结在在右侧">
-          <div>拖拽按钮冻结在在右侧</div>
+        <vxe-tip status="primary" title="拖拽按钮冻结在右侧">
+          <div>将拖拽列固定在右侧，拖拽按钮随列一并冻结在右侧</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -3,7 +3,7 @@
     <CodeLight path="table/sort/setSort/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="手动操作排序">
-          <div>手动操作本地排序</div>
+          <div>通过调用 <ApiLink name="table" prop="setSort" /> 等方法手动操作本地排序</div>
         </vxe-tip>
         <vxe-tip status="error" title="注意调用 方法是不会触发任何事件">
           <div>需要注意调用 <ApiLink name="table" prop="setSort" /> 方法是不会触发任何事件的</div>

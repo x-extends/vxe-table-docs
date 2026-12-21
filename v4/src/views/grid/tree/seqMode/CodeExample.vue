@@ -3,7 +3,7 @@
     <CodeLight path="grid/tree/seqMode/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="序号">
-          <div>树形结构默认的序号是按层级的</div>
+          <div>树形结构默认的序号显示模式为层级序号，即按树节点的层级依次编号</div>
         </vxe-tip>
       </template>
     </CodeLight>

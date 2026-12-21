@@ -25,7 +25,7 @@
     <CodeLight path="grid/edit/beforeEdit/Demo3">
       <template #tip>
         <vxe-tip status="primary" title="实现异步编辑拦截">
-          <div>实现异步编辑拦截</div>
+          <div>在单元格点击事件中模拟异步校验，校验不通过时阻止编辑，通过后调用 <ApiLink name="grid" prop="setEditCell" /> 打开编辑</div>
         </vxe-tip>
       </template>
     </CodeLight>
@@ -33,7 +33,7 @@
     <CodeLight path="grid/edit/beforeEdit/Demo4">
       <template #tip>
         <vxe-tip status="primary" title="实现异步编辑禁用">
-          <div>实现异步编辑禁用</div>
+          <div>在单元格点击事件中模拟异步校验，根据结果动态禁用编辑插槽中的输入控件</div>
         </vxe-tip>
       </template>
     </CodeLight>

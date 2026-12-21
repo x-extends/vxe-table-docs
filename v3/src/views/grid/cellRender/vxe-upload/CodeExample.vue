@@ -11,7 +11,7 @@
     <CodeLight path="grid/cellRender/vxe-upload/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="上传图片">
-          <div>上传图片</div>
+          <div>通过 <code>cell-render</code> 使用 <ApiLink name="upload" redirect /> 组件渲染图片列表与图片上传</div>
         </vxe-tip>
       </template>
     </CodeLight>

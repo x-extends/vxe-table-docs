@@ -14,7 +14,7 @@
     <CodeLight path="grid/edit/handleTemp/insert/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="树节点插入临时数据">
-          <div>树节点插入临时数据</div>
+          <div>树结构下支持插入临时数据，包括顶部、尾部及指定节点位置的插入</div>
         </vxe-tip>
         <vxe-tip status="error" title="小提示">
           <div>平级结构：全功能支持</div>

@@ -14,7 +14,7 @@
     <CodeLight path="grid/customEdit/rewrite/clickEdit/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="通过条件控制是否允许编辑">
-          <div>通过条件控制是否允许编辑</div>
+          <div>放弃内置编辑后，在自定义编辑逻辑中通过条件控制是否允许某行编辑</div>
         </vxe-tip>
         <vxe-tip status="error" title="小提示">
           <div>放弃内置的编辑功能后，将不能使用内置的 CRUD 相关的所有方法及数据校验等功能</div>

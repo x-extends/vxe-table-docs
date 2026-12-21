@@ -11,7 +11,7 @@
     <CodeLight path="table/base/loading/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="加载中图标及文字">
-          <div>修改加载中图标及文字</div>
+          <div>通过 <ApiLink name="table" prop="loading-config" /> 的 <code>icon</code>、<code>text</code> 自定义加载中的图标和提示文字</div>
         </vxe-tip>
       </template>
     </CodeLight>
@@ -19,7 +19,7 @@
     <CodeLight path="table/base/loading/Demo3">
       <template #tip>
         <vxe-tip status="primary" title="加载中插槽">
-          <div>自定义加载中插槽</div>
+          <div>通过 <code>#loading</code> 插槽自定义加载中的展示内容</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -3,7 +3,7 @@
     <CodeLight path="grid/template/layout/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="自定义插槽模板">
-          <div>使用自定义插槽模板</div>
+          <div>通过自定义插槽模板自由组合表格各区域的内容，支持 form、toolbar、top、bottom、left、right、asideLeft、asideRight、pager 等插槽</div>
         </vxe-tip>
         <vxe-tip status="success" title="补充说明">
           <div><ApiLink name="grid" prop="form" />：自定义表单模板</div>
@@ -33,7 +33,7 @@
     <CodeLight path="grid/template/layout/Demo3">
       <template #tip>
         <vxe-tip status="primary" title="自定义布局模板">
-          <div>左右两侧，中间内容区</div>
+          <div>通过 <ApiLink name="grid" prop="layouts" /> 自定义布局，将区域分为左右两侧和中间内容区</div>
         </vxe-tip>
       </template>
     </CodeLight>
@@ -41,7 +41,7 @@
     <CodeLight path="grid/template/layout/Demo4">
       <template #tip>
         <vxe-tip status="primary" title="去掉左右两侧">
-          <div>去掉左右两侧</div>
+          <div>通过 <ApiLink name="grid" prop="layouts" /> 自定义布局，去掉左右两侧区域</div>
         </vxe-tip>
       </template>
     </CodeLight>

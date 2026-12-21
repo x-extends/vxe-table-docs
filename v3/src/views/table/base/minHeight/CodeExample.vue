@@ -11,7 +11,7 @@
     <CodeLight path="table/base/minHeight/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="最小高与最大高">
-          <div>也可以同时设置最小高与最大高</div>
+          <div>同时设置 <ApiLink name="table" prop="min-height" /> 与 <ApiLink name="table" prop="max-height" />，表格会随数据量在最小高度与最大高度之间自适应</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -11,7 +11,7 @@
     <CodeLight path="grid/tree/line/showLine/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="单选框与连接线">
-          <div>单选框与连接线</div>
+          <div>开启树节点连接线，同时配置单选框列进行选择</div>
         </vxe-tip>
       </template>
     </CodeLight>
@@ -19,7 +19,7 @@
     <CodeLight path="grid/tree/line/showLine/Demo3">
       <template #tip>
         <vxe-tip status="primary" title="复选框与连接线">
-          <div>复选框与连接线</div>
+          <div>开启树节点连接线，同时配置复选框列进行选择</div>
         </vxe-tip>
       </template>
     </CodeLight>
@@ -27,7 +27,7 @@
     <CodeLight path="grid/tree/line/showLine/Demo4">
       <template #tip>
         <vxe-tip status="primary" title="筛选与排序">
-          <div>筛选与排序</div>
+          <div>开启树节点连接线，同时使用列筛选和排序功能</div>
         </vxe-tip>
       </template>
     </CodeLight>

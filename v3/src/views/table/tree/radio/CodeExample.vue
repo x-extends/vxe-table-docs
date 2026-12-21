@@ -19,7 +19,7 @@
     <CodeLight path="table/tree/radio/Demo3">
       <template #tip>
         <vxe-tip status="primary" title="两种方式同时使用">
-          <div>当然也可以两种方式同时使用</div>
+          <div>同时使用 <code>radio</code> 列与 <code>row-config.isCurrent</code> 两种方式，并可通过 <ApiLink name="table" prop="radio-config" />.<ApiLink name="table" prop="trigger" />='row' 设置点击行选中</div>
         </vxe-tip>
       </template>
     </CodeLight>

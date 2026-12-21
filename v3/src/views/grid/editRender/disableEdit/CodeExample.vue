@@ -11,7 +11,7 @@
     <CodeLight path="grid/editRender/disableEdit/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="行模式">
-          <div>行模式</div>
+          <div>行模式下通过编辑渲染的 disabled 属性禁用控件</div>
         </vxe-tip>
       </template>
     </CodeLight>

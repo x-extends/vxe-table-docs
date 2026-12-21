@@ -15,7 +15,7 @@
     <CodeLight path="table/base/fixed/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="冻结分组表头">
-          <div>冻结分组表头</div>
+          <div>通过给分组内所有列设置 <ApiLink name="column" prop="fixed" /> 实现冻结分组表头，冻结分组时需按组整体设置</div>
         </vxe-tip>
         <vxe-tip status="error" title="冻结分组">
           <div>冻结分组时，必须按照每一组进行冻结</div>

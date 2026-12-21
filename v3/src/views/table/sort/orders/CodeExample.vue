@@ -11,7 +11,7 @@
     <CodeLight path="table/sort/orders/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="升降序限制">
-          <div>设置只能升序和倒序</div>
+          <div>通过 <ApiLink name="table" prop="sort-config" />.<ApiLink name="table" prop="orders" />=['desc', 'asc'] 设置只能降序和升序</div>
         </vxe-tip>
       </template>
     </CodeLight>

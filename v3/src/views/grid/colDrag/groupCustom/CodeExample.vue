@@ -3,7 +3,7 @@
     <CodeLight path="grid/colDrag/groupCustom/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="自定义列">
-          <div>分组列头</div>
+          <div>通过 <ApiLink name="grid" prop="column-config" />.<ApiLink name="grid" prop="drag" /> 启用列头拖拽排序，支持分组列头的同级与跨级拖拽</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -3,7 +3,7 @@
     <CodeLight path="grid/filter/floating/vxe-date-range-picker/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="vxe-date-range-picker">
-          <div>日期范围选择</div>
+          <div>通过 <ApiLink name="grid" prop="floating-filter-config" /> 开启浮动筛选，使用 <code>vxe-date-range-picker</code> 作为筛选输入组件</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -11,7 +11,7 @@
     <CodeLight path="grid/checkbox/batch/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="树表格">
-          <div>树表格</div>
+          <div>树表格场景下通过 <ApiLink name="grid" prop="checkbox-config" />.<ApiLink name="grid" prop="isShiftKey" /> 启用批量范围选择</div>
         </vxe-tip>
       </template>
     </CodeLight>

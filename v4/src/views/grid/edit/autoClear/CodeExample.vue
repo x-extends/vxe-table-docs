@@ -11,7 +11,7 @@
     <CodeLight path="grid/edit/autoClear/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="设置表格高度">
-          <div>设置表格高度</div>
+          <div>设置表格高度，并通过 <ApiLink name="grid" prop="edit-config" />.<ApiLink name="grid" prop="autoClear" /> 关闭自动清除编辑状态，需要手动调用 <ApiLink name="grid" prop="clearEdit" /> 才能关闭编辑</div>
         </vxe-tip>
       </template>
     </CodeLight>

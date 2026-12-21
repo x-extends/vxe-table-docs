@@ -11,7 +11,7 @@
     <CodeLight path="grid/proxy/manualPager/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="直接修改绑定的数据">
-          <div>直接修改绑定的数据</div>
+          <div>直接修改 <ApiLink name="grid" prop="pager-config" /> 中的 currentPage、pageSize，然后调用 <ApiLink name="grid" prop="commitProxy" /> 重新查询</div>
         </vxe-tip>
       </template>
     </CodeLight>

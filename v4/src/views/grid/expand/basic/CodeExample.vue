@@ -11,7 +11,7 @@
     <CodeLight path="grid/expand/basic/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="边框">
-          <div>边框</div>
+          <div>开启表格边框，展示带边框的展开行效果</div>
         </vxe-tip>
       </template>
     </CodeLight>

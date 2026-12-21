@@ -11,7 +11,7 @@
     <CodeLight path="grid/base/columns/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="增加、删除列配置">
-          <div>增加、删除列配置</div>
+          <div>动态向 <ApiLink name="grid" prop="columns" /> 中增加或删除列配置</div>
         </vxe-tip>
       </template>
     </CodeLight>

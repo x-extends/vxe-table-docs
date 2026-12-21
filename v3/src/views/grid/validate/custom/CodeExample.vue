@@ -14,7 +14,7 @@
     <CodeLight path="grid/validate/custom/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="单元格编辑">
-          <div>单元格编辑</div>
+          <div>单元格编辑模式下使用自定义校验方法，支持同步或异步校验</div>
         </vxe-tip>
       </template>
     </CodeLight>

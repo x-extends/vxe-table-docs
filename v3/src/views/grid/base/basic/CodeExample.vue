@@ -11,7 +11,7 @@
     <CodeLight path="grid/base/basic/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="动态列控制">
-          <div>动态列控制</div>
+          <div>通过动态修改 <ApiLink name="grid" prop="columns" /> 控制列的显示与隐藏</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -30,7 +30,7 @@
     <CodeLight path="table/base/radio/Demo5">
       <template #tip>
         <vxe-tip status="primary" title="两种方式混合使用">
-          <div>两种方式混合使用</div>
+          <div>单选框列可通过 <code>type="radio"</code> 结合 <ApiLink name="table" prop="radio-config" />.<ApiLink name="table" prop="labelField" /> 在单选框内直接显示字段内容，并配合 <ApiLink name="table" prop="row-config" />.<ApiLink name="table" prop="isCurrent" /> 高亮当前行</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -11,7 +11,7 @@
     <CodeLight path="grid/base/resizableHeight/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="纵向滚动条">
-          <div>纵向滚动条</div>
+          <div>行高拖动调整后超出容器高度时会出现纵向滚动条</div>
         </vxe-tip>
       </template>
     </CodeLight>

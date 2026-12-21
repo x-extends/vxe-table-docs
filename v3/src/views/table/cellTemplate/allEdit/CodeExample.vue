@@ -14,7 +14,7 @@
     <CodeLight path="table/cellTemplate/allEdit/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="虚拟滚动">
-          <div>虚拟滚动，大数据量使用</div>
+          <div>开启 <ApiLink name="table" prop="virtual-y-config" /> 虚拟滚动，适用于大数据量下的全部单元格可编辑场景</div>
         </vxe-tip>
       </template>
     </CodeLight>

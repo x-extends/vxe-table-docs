@@ -11,7 +11,7 @@
     <CodeLight path="grid/footer/footerMethod/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="多行表尾数据">
-          <div>多行表尾数据</div>
+          <div>通过 <ApiLink name="grid" prop="footer-method" /> 返回二维数组，支持多行表尾数据</div>
         </vxe-tip>
       </template>
     </CodeLight>

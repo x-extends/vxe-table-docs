@@ -11,7 +11,7 @@
     <CodeLight path="table/base/header/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="头部">
-          <div>显示/隐藏头部</div>
+          <div>通过动态修改 <ApiLink name="table" prop="show-header" /> 控制表头的显示或隐藏</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -11,7 +11,7 @@
     <CodeLight path="grid/editTemplate/beforeEdit/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="行模式">
-          <div>行模式</div>
+          <div>行模式下同样通过 <ApiLink name="grid" prop="edit-config" />.<ApiLink name="grid" prop="beforeEditMethod" /> 阻止激活编辑</div>
         </vxe-tip>
       </template>
     </CodeLight>

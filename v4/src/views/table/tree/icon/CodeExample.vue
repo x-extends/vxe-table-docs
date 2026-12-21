@@ -11,7 +11,7 @@
     <CodeLight path="table/tree/icon/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="更多自定义">
-          <div>更多自定义</div>
+          <div>通过自定义单元格插槽渲染树节点图标，可完全自定义展开/收起图标的样式</div>
         </vxe-tip>
       </template>
     </CodeLight>

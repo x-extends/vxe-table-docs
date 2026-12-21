@@ -14,7 +14,7 @@
     <CodeLight path="grid/tree/basic/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="树层级列表">
-          <div>树层级列表，带有树层级的结构</div>
+          <div>树层级列表，数据本身已带有树层级结构，无需开启 <ApiLink name="grid" prop="transform" />，通过 <ApiLink name="grid" prop="tree-config" /> 和列 <ApiLink name="column" prop="tree-node" /> 属性即可开启树表格</div>
         </vxe-tip>
       </template>
     </CodeLight>

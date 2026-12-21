@@ -22,7 +22,7 @@
     <CodeLight path="grid/rowDrag/sort/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="还可以同时配置多个触发按钮">
-          <div>还可以同时配置多个触发按钮</div>
+          <div>除了拖拽按钮外，还可以同时配置多个列作为拖拽触发按钮</div>
         </vxe-tip>
       </template>
     </CodeLight>

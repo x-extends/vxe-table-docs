@@ -11,7 +11,7 @@
     <CodeLight path="grid/scrollbar/useScrollbar/fluentOverlay/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="配合自动隐藏">
-          <div>配合自动隐藏</div>
+          <div>通过 <ApiLink name="grid" prop="scrollbar-config" />.<ApiLink name="grid" prop="fluentOverlay" /> 启用悬浮叠加滚动条，并结合 <ApiLink name="grid" prop="autoHide" /> 实现自动隐藏</div>
         </vxe-tip>
       </template>
     </CodeLight>

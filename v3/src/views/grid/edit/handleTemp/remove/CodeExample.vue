@@ -14,7 +14,7 @@
     <CodeLight path="grid/edit/handleTemp/remove/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="树节点移除临时数据">
-          <div>树节点移除临时数据</div>
+          <div>树结构下支持移除临时数据节点，通过 <ApiLink name="grid" prop="remove" /> 方法移除</div>
         </vxe-tip>
       </template>
     </CodeLight>

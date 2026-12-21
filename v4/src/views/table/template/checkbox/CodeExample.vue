@@ -11,7 +11,7 @@
     <CodeLight path="table/template/checkbox/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="放弃自带功能">
-          <div>放弃自带功能，自定义实现</div>
+          <div>放弃内置复选框功能，通过插槽自行实现勾选逻辑</div>
         </vxe-tip>
       </template>
     </CodeLight>

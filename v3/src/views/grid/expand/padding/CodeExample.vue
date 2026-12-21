@@ -11,7 +11,7 @@
     <CodeLight path="grid/expand/padding/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="通过样式设置内间距">
-          <div>通过样式设置内间距</div>
+          <div>直接在展开内容模板中通过样式设置内间距</div>
         </vxe-tip>
       </template>
     </CodeLight>

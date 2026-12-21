@@ -11,7 +11,7 @@
     <CodeLight path="grid/cell/padding/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="也可以单独设置上下左右的边距">
-          <div>也可以单独设置上下左右的边距</div>
+          <div>通过 <ApiLink name="grid" prop="cell-config" />.<ApiLink name="grid" prop="padding" /> 单独设置上下左右的边距</div>
         </vxe-tip>
         <vxe-tip status="error" title="注意事项">
           <div>当单元格高度被修改低于标准行高时，需要去掉内边距的场景就可以用到</div>

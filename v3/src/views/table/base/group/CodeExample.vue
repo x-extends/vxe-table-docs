@@ -11,7 +11,7 @@
     <CodeLight path="table/base/group/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="分组表头与固定列">
-          <div>分组表头与固定列</div>
+          <div>通过 <ApiLink name="column" prop="fixed" /> 将分组列头整组固定在左右两侧，示例可切换各分组列的冻结位置</div>
         </vxe-tip>
       </template>
     </CodeLight>

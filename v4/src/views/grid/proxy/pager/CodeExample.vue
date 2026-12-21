@@ -11,7 +11,7 @@
     <CodeLight path="grid/proxy/pager/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="同时加载表尾数据">
-          <div>同时加载表尾数据</div>
+          <div>分页查询的同时加载表尾数据，接口响应中通过 <code>footerData</code> 字段返回表尾数据</div>
         </vxe-tip>
       </template>
     </CodeLight>

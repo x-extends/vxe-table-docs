@@ -3,7 +3,7 @@
     <CodeLight path="table/tree/checkbox/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="多选树表格">
-          <div>多选树表格</div>
+          <div>树结构表格结合复选框实现多选，勾选父节点会自动关联子节点</div>
         </vxe-tip>
       </template>
     </CodeLight>
