@@ -476,6 +476,8 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.tableCustomModal', routerLink: { name: 'ComponentTableCustomModal' } },
             // 抽屉模式
             { i18nKey: 'app.compMenu.tableCustomDrawer', routerLink: { name: 'ComponentTableCustomDrawer' } },
+            // 弹出层展示模式
+            { i18nKey: 'app.compMenu.tableCustomMaxHeight', routerLink: { name: 'ComponentTableCustomMaxHeight' } },
             // 实现显示/隐藏列
             { i18nKey: 'app.compMenu.tableCustomManual', routerLink: { name: 'ComponentTableCustomManual' } },
             // 默认隐藏列

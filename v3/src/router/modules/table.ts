@@ -296,6 +296,7 @@ export const tableRouteConfig: RouteRecordConfig = {
         { path: 'toolbar', name: 'ComponentTableCustomToolbar', component: () => import('@/views/table/custom/toolbar/CodeExample.vue') },
         { path: 'modal', name: 'ComponentTableCustomModal', component: () => import('@/views/table/custom/modal/CodeExample.vue') },
         { path: 'drawer', name: 'ComponentTableCustomDrawer', component: () => import('@/views/table/custom/drawer/CodeExample.vue') },
+        { path: 'maxHeight', name: 'ComponentTableCustomMaxHeight', component: () => import('@/views/table/custom/maxHeight/CodeExample.vue') },
         { path: 'defHide', name: 'ComponentTableCustomDefHide', component: () => import('@/views/table/custom/defHide/CodeExample.vue') },
         { path: 'checkMethod', name: 'ComponentTableCustomCheckMethod', component: () => import('@/views/table/custom/checkMethod/CodeExample.vue') },
         { path: 'visibleMethod', name: 'ComponentTableCustomVisibleMethod', component: () => import('@/views/table/custom/visibleMethod/CodeExample.vue') },
