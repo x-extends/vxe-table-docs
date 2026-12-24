@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="global/formats/table/base/Demo1" :extraImports="['./demo1.table.formats.ts']">
       <template #tip>
-        <vxe-tip status="primary" title="Table 使用方法">
+        <!--单元格-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.globalFormatsTableBase')">
           <div>演示在 <ApiLink name="table" /> 中的使用方式</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="global/formats/table/base/Demo2" :extraImports="['./demo1.table.formats.ts']">
       <template #tip>
-        <vxe-tip status="primary" title="Grid 使用方式">
+        <!--Grid 使用方式-->
+        <vxe-tip status="primary" :title="$t('app.compTips.globalFormatsTableBaseD21')">
           <div>演示在 <ApiLink name="grid" /> 中的使用方式</div>
         </vxe-tip>
       </template>

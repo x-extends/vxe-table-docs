@@ -2,10 +2,12 @@
   <div>
     <CodeLight path="table/base/seq/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="序号列">
+        <!--序号-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableBaseSeq')">
           <div>设置 <ApiLink name="column" prop="type" />=<ApiLink name="column" prop="seq" /> 开启序号列</div>
         </vxe-tip>
-        <vxe-tip status="success" title="行索引说明">
+        <!--行索引说明-->
+        <vxe-tip status="success" :title="$t('app.compTips.tableBaseSeqD12')">
           <div>行数据对象索引说明：</div>
           <div> rowIndex：指向 <ApiLink name="table" prop="data" /> 中的索引，对应方法 <ApiLink name="table" prop="getRowIndex" /></div>
           <div>$rowIndex：指向 Element dom 渲染中的实际行索引，对应方法 <ApiLink name="table" prop="getVMRowIndex" /></div>
@@ -20,7 +22,8 @@
 
     <CodeLight path="table/base/seq/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="起始序号">
+        <!--起始序号-->
+        <vxe-tip status="primary" :title="$t('app.compTips.tableBaseSeqD21')">
           <div>使用 <ApiLink name="table" prop="seq-config" />.<ApiLink name="table" prop="startIndex" /> 自定义起始序号</div>
         </vxe-tip>
       </template>
@@ -28,7 +31,8 @@
 
     <CodeLight path="table/base/seq/Demo3">
       <template #tip>
-        <vxe-tip status="primary" title="自定义序号方法">
+        <!--自定义序号方法-->
+        <vxe-tip status="primary" :title="$t('app.compTips.tableBaseSeqD31')">
           <div>使用 <ApiLink name="table" prop="seq-config" />.<ApiLink name="table" prop="seqMethod" /> 自定义方法</div>
         </vxe-tip>
       </template>

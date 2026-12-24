@@ -2,14 +2,16 @@
   <div>
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary" title="NPM 方式">
+        <!--全局安装 - 全量导入-->
+        <vxe-tip status="primary" :title="$t('app.aside.menu.globalInstall')">
           <div>可以配合 <vxe-link href="https://webpack.js.org/" target="_blank">webpack</vxe-link>、<vxe-link href="https://vitejs.dev/" target="_blank">vite</vxe-link> 等打包工具配合使用。</div>
           <div>依赖库： <vxe-link href="https://util.vxeui.com" target="_blank">xe-utils 4.0+</vxe-link>、<vxe-link href="https://cn.vuejs.org/" target="_blank">vue 3.2+</vxe-link></div>
         </vxe-tip>
       </template>
 
       <template #use>
-        <vxe-tip status="success" title="安装设计器">
+        <!--安装设计器-->
+        <vxe-tip status="success" :title="$t('app.compTips.startUseDesignInstallD12')">
           <div>设计器可以使用内置 UI 基础库，也可以使用第三方 UI 组件库自行实现扩展控件。</div>
         </vxe-tip>
         <pre>
@@ -47,7 +49,8 @@
 >
           </pre-code>
         </pre>
-        <vxe-tip status="error" title="建议版本号">
+        <!--建议版本号-->
+        <vxe-tip status="error" :title="$t('app.compTips.startUseDesignInstallD13')">
           <div>检查并修改 package.json 文件，将 <span class="bold red">^</span> 改成 <span class="bold red">~</span>，避免版本自动升级新功能影响旧功能</div>
         </vxe-tip>
         <pre>

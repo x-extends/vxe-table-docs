@@ -5,7 +5,8 @@
       :extra-imports="['./demoFormDesignUploadFileWidget.ts', './DemoFormDesignUploadFileWidgetView.vue', './DemoFormDesignUploadFileWidgetProps.vue', './demo1.form-design.renderer.tsx']"
     >
       <template #tip>
-        <vxe-tip status="primary" title="上传附件控件">
+        <!--上传附件-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.globalRendererFormDesignWidgetMyUploadFileWidget')">
           <div>演示 <ApiLink name="form-design" /> 的上传附件控件</div>
         </vxe-tip>
       </template>

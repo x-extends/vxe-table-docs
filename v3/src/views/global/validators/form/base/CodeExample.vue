@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="global/validators/form/base/Demo1" :extraImports="['./demo1.form.validators.ts']">
       <template #tip>
-        <vxe-tip status="primary" title="实现一个输入框">
+        <!--表单项校验-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.globalValidatorsFormBase')">
           <div>基础使用</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="global/validators/form/base/Demo2" :extraImports="['./demo1.form.validators.ts']">
       <template #tip>
-        <vxe-tip status="primary" title="配置式使用">
+        <!--配置式使用-->
+        <vxe-tip status="primary" :title="$t('app.compTips.globalValidatorsFormBaseD21')">
           <div>演示 <ApiLink name="form" /> 的配置式使用</div>
         </vxe-tip>
       </template>

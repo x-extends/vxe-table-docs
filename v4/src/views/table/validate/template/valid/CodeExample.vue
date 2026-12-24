@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="table/validate/template/valid/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="自定义校验提示模板">
+        <!--自定义错误提示模板-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableValidateTemplateValid')">
           <div>通过插槽自定义校验错误提示的模板</div>
         </vxe-tip>
       </template>

@@ -1,9 +1,11 @@
 <template>
   <div>
-    <vxe-tip status="primary" title="全局拦截器">
+    <!--全局拦截器-->
+    <vxe-tip status="primary" :title="$t('app.compTips.globalInterceptorTableApiD11')">
       <div>通过内置事件拦截器可以很容易的处理表格事件行为与第三方组件的兼容性</div>
     </vxe-tip>
-    <vxe-tip status="success" title="调用方式">
+    <!--调用方式-->
+    <vxe-tip status="success" :title="$t('app.compTips.globalInterceptorTableApiD12')">
       <div>调用方式： VxeUI.interceptor.add(code, options)</div>
     </vxe-tip>
 

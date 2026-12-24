@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="table/keyboard/editMethod/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="实现追加方式编辑">
+        <!--设置为追加式编辑-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableKeyboardEditMethod')">
           <div>通过 <ApiLink name="table" prop="keyboard-config" />.<ApiLink name="table" prop="editMode" /> 设置按键编辑方式</div>
         </vxe-tip>
       </template>
@@ -33,7 +34,8 @@
 
     <CodeLight path="table/keyboard/editMethod/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="实现追加式编辑">
+        <!--实现追加式编辑-->
+        <vxe-tip status="primary" :title="$t('app.compTips.tableKeyboardEditMethodD21')">
           <div>通过 <ApiLink name="table" prop="keyboard-config" />.<ApiLink name="table" prop="editMethod" /> 自定义实现追加式编辑</div>
         </vxe-tip>
       </template>

@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="table/keyboard/keyboard/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="按键导航">
+        <!--按键操作-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableKeyboardKeyboard')">
           <div>通过设置 <ApiLink name="table" prop="keyboard-config" />.<ApiLink name="table" prop="isArrow" /> 配置按键功能</div>
         </vxe-tip>
       </template>

@@ -2,10 +2,12 @@
   <div>
     <CodeLight path="table/keyboard/treeEdit/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="树结构编辑按键操作">
+        <!--树结构可编辑-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableKeyboardTreeEdit')">
           <div>树结构表格中通过键盘按键操作单元格编辑与树节点展开收起</div>
         </vxe-tip>
-        <vxe-tip status="error" title="同时使用树编辑与按键功能">
+        <!--同时使用树编辑与按键功能-->
+        <vxe-tip status="error" :title="$t('app.compTips.tableKeyboardTreeEditD12')">
           <div>当同时使用树编辑与按键功能时，冲突按键将被编辑功能覆盖</div>
         </vxe-tip>
       </template>

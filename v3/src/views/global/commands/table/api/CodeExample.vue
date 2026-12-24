@@ -1,9 +1,11 @@
 <template>
   <div>
-    <vxe-tip status="primary" title="全局指令">
+    <!--全局指令-->
+    <vxe-tip status="primary" :title="$t('app.compTips.globalCommandsTableApiD11')">
       <div>将工具栏按钮或数据代理中常用的指令注册成全局可复用</div>
     </vxe-tip>
-    <vxe-tip status="success" title="调用方式">
+    <!--调用方式-->
+    <vxe-tip status="success" :title="$t('app.compTips.globalCommandsTableApiD12')">
       <div>调用方式： VxeUI.commands.add(code, options)</div>
     </vxe-tip>
 

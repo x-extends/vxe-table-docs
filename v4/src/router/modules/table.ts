@@ -89,6 +89,7 @@ export const tableRouteConfig: RouteRecordConfig = {
         { path: 'checkMethod', name: 'ComponentTableCheckboxCheckMethod', component: () => import('@/views/table/checkbox/checkMethod/CodeExample.vue') },
         { path: 'visibleMethod', name: 'ComponentTableCheckboxVisibleMethod', component: () => import('@/views/table/checkbox/visibleMethod/CodeExample.vue') },
         { path: 'range', name: 'ComponentTableCheckboxRange', component: () => import('@/views/table/checkbox/range/CodeExample.vue') },
+        { path: 'batch', name: 'ComponentTableCheckboxBatch', component: () => import('@/views/table/checkbox/batch/CodeExample.vue') },
         { path: 'template', name: 'ComponentTableCheckboxTemplate', component: () => import('@/views/table/checkbox/template/CodeExample.vue') }
       ]
     },
@@ -391,6 +392,7 @@ export const tableRouteConfig: RouteRecordConfig = {
         { path: 'click', name: 'ComponentTableEditClick', component: () => import('@/views/table/edit/click/CodeExample.vue') },
         { path: 'dblclick', name: 'ComponentTableEditDblclick', component: () => import('@/views/table/edit/dblclick/CodeExample.vue') },
         { path: 'autoFocus', name: 'ComponentTableEditAutoFocus', component: () => import('@/views/table/edit/autoFocus/CodeExample.vue') },
+        { path: 'select', name: 'ComponentTableEditSelect', component: () => import('@/views/table/edit/select/CodeExample.vue') },
         { path: 'autoClear', name: 'ComponentTableEditAutoClear', component: () => import('@/views/table/edit/autoClear/CodeExample.vue') },
         { path: 'status', name: 'ComponentTableEditStatus', component: () => import('@/views/table/edit/status/CodeExample.vue') },
         { path: 'cellPlaceholder', name: 'ComponentTableEditCellPlaceholder', component: () => import('@/views/table/edit/cellPlaceholder/CodeExample.vue') },

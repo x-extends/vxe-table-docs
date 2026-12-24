@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="table/base/border/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="默认边框">
+        <!--边框-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableBaseBorder')">
           <div>通过设置 <ApiLink name="table" prop="border" />=false|default 显示默认边框</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="table/base/border/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="完整边框">
+        <!--完整边框-->
+        <vxe-tip status="primary" :title="$t('app.compTips.tableBaseBorderD21')">
           <div>通过设置 <ApiLink name="table" prop="border" />=true|full 显示完整边框</div>
         </vxe-tip>
       </template>
@@ -18,7 +20,8 @@
 
     <CodeLight path="table/base/border/Demo3">
       <template #tip>
-        <vxe-tip status="primary" title="外边框">
+        <!--外边框-->
+        <vxe-tip status="primary" :title="$t('app.compTips.tableBaseBorderD31')">
           <div>通过设置 <ApiLink name="table" prop="border" />=outer 显示外边框</div>
         </vxe-tip>
       </template>
@@ -26,7 +29,8 @@
 
     <CodeLight path="table/base/border/Demo4">
       <template #tip>
-        <vxe-tip status="primary" title="内边框">
+        <!--内边框-->
+        <vxe-tip status="primary" :title="$t('app.compTips.tableBaseBorderD41')">
           <div>通过设置 <ApiLink name="table" prop="border" />=inner 显示内边框</div>
         </vxe-tip>
       </template>
@@ -34,7 +38,8 @@
 
     <CodeLight path="table/base/border/Demo5">
       <template #tip>
-        <vxe-tip status="primary" title="边框">
+        <!--边框-->
+        <vxe-tip status="primary" :title="$t('app.compTips.tableBaseBorderD51')">
           <div>通过设置 <ApiLink name="table" prop="border" />=none 隐藏边框</div>
         </vxe-tip>
       </template>

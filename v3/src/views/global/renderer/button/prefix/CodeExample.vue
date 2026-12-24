@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="global/renderer/button/prefix/Demo1" :extraImports="['./demo1.button.renderer.tsx']">
       <template #tip>
-        <vxe-tip status="primary" title="前缀图标">
+        <!--前缀图标-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.globalRendererButtonPrefix')">
           <div>演示 <ApiLink name="button" /> 的前缀图标</div>
         </vxe-tip>
       </template>

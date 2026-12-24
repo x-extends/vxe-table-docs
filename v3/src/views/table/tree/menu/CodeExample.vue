@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="table/tree/menu/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="右键菜单操作">
+        <!--右键菜单-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableTreeMenu')">
           <div>通过 <ApiLink name="table" prop="menu-config" /> 在树结构表格中使用右键菜单操作</div>
         </vxe-tip>
       </template>

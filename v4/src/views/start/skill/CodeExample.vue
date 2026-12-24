@@ -2,7 +2,8 @@
   <div>
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary" title="AI Skill">
+        <!--AI Skill-->
+        <vxe-tip status="primary" :title="$t('app.aside.menu.globalSkill')">
           <div>官方提供 AI Skill 技能包，可以通过 npx 直接在项目中局部或全局导入</div>
         </vxe-tip>
       </template>

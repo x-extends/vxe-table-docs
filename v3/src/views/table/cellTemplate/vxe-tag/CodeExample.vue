@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="table/cellTemplate/vxe-tag/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="标签">
+        <!--VxeTag 标签-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableCellTemplateVxeTag')">
           <div>查看 <ApiLink name="tag" redirect /> 文档 API</div>
         </vxe-tip>
       </template>

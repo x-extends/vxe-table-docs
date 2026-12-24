@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="table/cellRender/vxe-radio-group/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="单选组">
+        <!--VxeRadioGroup 单选组-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableCellRenderVxeRadioGroup')">
           <div>查看 <ApiLink name="radio-group" redirect /> 文档 API</div>
         </vxe-tip>
       </template>

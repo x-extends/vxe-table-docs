@@ -1,9 +1,11 @@
 <template>
   <div>
-    <vxe-tip status="primary" title="表格-右键菜单">
+    <!--表格-右键菜单-->
+    <vxe-tip status="primary" :title="$t('app.compTips.globalMenusTableApiD11')">
       <div>将右键菜单的处理逻辑注册成全局可复用</div>
     </vxe-tip>
-    <vxe-tip status="success" title="调用方式">
+    <!--调用方式-->
+    <vxe-tip status="success" :title="$t('app.compTips.globalMenusTableApiD12')">
       <div>调用方式： VxeUI.menus.add(code, options)</div>
     </vxe-tip>
 

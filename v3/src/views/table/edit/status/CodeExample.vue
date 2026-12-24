@@ -2,16 +2,19 @@
   <div>
     <CodeLight path="table/edit/status/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="编辑状态">
+        <!--编辑状态-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableEditStatus')">
           <div>开启 <ApiLink name="table" prop="keep-source" /> 保存原始数据，并设置 <ApiLink name="table" prop="edit-config" />.<ApiLink name="table" prop="showStatus" /> 显示单元格或行的编辑状态标记。</div>
           <div>不管是否使用自定义模板，列只要配置了 <ApiLink name="column" prop="edit-render" /> 或 <ApiLink name="column" prop="cell-render" />，默认都会自动监听数据变化并更新编辑状态。</div>
           <div>局部保存成功后，可以调用 <ApiLink name="table" prop="reloadRow" /> 重新加载该行数据，将编辑状态恢复为初始状态。</div>
         </vxe-tip>
-        <vxe-tip status="warning" title="小提示">
+        <!--小提示-->
+        <vxe-tip status="warning" :title="$t('app.compTips.tableEditStatusD12')">
           <div>示例中点击「修改 nickname（无效）」不会改变编辑状态，因为 nickname 未配置 <ApiLink name="column" prop="edit-render" /> 或 <ApiLink name="column" prop="cell-render" />，也未加入脏数据检查字段。</div>
           <div>使用自定义模板并开启校验时，需要在值发生变化后调用 <ApiLink name="table" prop="updateStatus" /> 手动更新校验状态；如果列未配置 <ApiLink name="column" prop="edit-render" /> 或 <ApiLink name="column" prop="cell-render" />，但又希望监听其数据变化，可以通过 <ApiLink name="table" prop="edit-dirty-config" /> 指定需要监听的字段。</div>
         </vxe-tip>
-        <vxe-tip status="error" title="无效场景">
+        <!--无效场景-->
+        <vxe-tip status="error" :title="$t('app.compTips.tableEditStatusD13')">
           <div><ApiLink name="table" prop="reloadRow" /> 仅适用于已存在的编辑行，对新增的临时行无效；新增场景直接更新本地数据即可。</div>
         </vxe-tip>
       </template>
@@ -19,7 +22,8 @@
 
     <CodeLight path="table/edit/status/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="编辑状态">
+        <!--编辑状态-->
+        <vxe-tip status="primary" :title="$t('app.compTips.tableEditStatusD21')">
           <div>默认情况下，只有配置了 <ApiLink name="column" prop="edit-render" /> 或 <ApiLink name="column" prop="cell-render" /> 的字段会自动监听数据变化并参与脏数据检查；修改其他字段（如 nickname）不会更新编辑状态。</div>
           <div>示例通过 <ApiLink name="table" prop="edit-dirty-config" />.<ApiLink name="table" prop="extraFields" /> 将 nickname 加入检查，使该字段修改后也能触发编辑状态；也可使用 <ApiLink name="table" prop="edit-dirty-config" />.<ApiLink name="table" prop="includeFields" /> 指定检查范围，或使用 <ApiLink name="table" prop="edit-dirty-config" />.<ApiLink name="table" prop="excludeFields" /> 排除字段。</div>
         </vxe-tip>

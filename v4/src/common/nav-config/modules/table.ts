@@ -175,6 +175,8 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.tableCheckboxVisibleMethod', routerLink: { name: 'ComponentTableCheckboxVisibleMethod' } },
             // 鼠标滑动范围选择
             { i18nKey: 'app.compMenu.tableCheckboxRange', routerLink: { name: 'ComponentTableCheckboxRange' } },
+            // 按键批量范围选择
+            { i18nKey: 'app.compMenu.tableCheckboxBatch', routerLink: { name: 'ComponentTableCheckboxBatch' } },
             // 自定义模板
             { i18nKey: 'app.compMenu.tableCheckboxTemplate', routerLink: { name: 'ComponentTableCheckboxTemplate' } },
             // 单元格选择-复选框
@@ -696,6 +698,8 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.tableEditDblclick', routerLink: { name: 'ComponentTableEditDblclick' } },
             // 编辑与聚焦
             { i18nKey: 'app.compMenu.tableEditAutoFocus', routerLink: { name: 'ComponentTableEditAutoFocus' } },
+            // 自动选中
+            { i18nKey: 'app.compMenu.tableEditSelect', routerLink: { name: 'ComponentTableEditSelect' } },
             // 关闭自动清除编辑状态
             { i18nKey: 'app.compMenu.tableEditAutoClear', routerLink: { name: 'ComponentTableEditAutoClear' } },
             // 编辑状态
