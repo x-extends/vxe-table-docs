@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="grid/print/margin/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="设置边距">
+        <!--设置边距-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridPrintMargin')">
           <div>通过 print-config 设置打印边距</div>
         </vxe-tip>
       </template>

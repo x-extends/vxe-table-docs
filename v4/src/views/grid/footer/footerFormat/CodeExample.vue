@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="grid/footer/footerFormat/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="格式化表尾内容">
+        <!--格式化表尾内容-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridFooterFooterFormat')">
           <div>局部自定义 <ApiLink name="grid" prop="footer-formatter" /> 格式化表尾内容</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="grid/footer/footerFormat/Demo2" :extra-imports="['./demo2.footerFormat.ts']">
       <template #tip>
-        <vxe-tip status="primary" title="格式化表尾内容">
+        <!--格式化表尾内容-->
+        <vxe-tip status="primary" :title="$t('app.compTips.gridFooterFooterFormatD21')">
           <div>全局格式化内容，使用 <ApiLink name="grid" prop="footer-formatter" /> 添加格式函数，会在渲染的时候自动调用</div>
         </vxe-tip>
       </template>

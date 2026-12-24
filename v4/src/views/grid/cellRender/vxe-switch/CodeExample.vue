@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="grid/cellRender/vxe-switch/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="开关">
+        <!--VxeSwitch 开关-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridCellRenderVxeSwitch')">
           <div>查看 <ApiLink name="switch" redirect /> 文档 API</div>
         </vxe-tip>
       </template>

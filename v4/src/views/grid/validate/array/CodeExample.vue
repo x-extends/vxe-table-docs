@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="grid/validate/array/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="数组校验">
+        <!--数组校验规则-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridValidateArray')">
           <div>支持数组类型的校验，可以用于校验数组的长度</div>
         </vxe-tip>
       </template>

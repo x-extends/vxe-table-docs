@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="grid/menu/body/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="单元格右键菜单">
+        <!--单元格菜单-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridMenuBody')">
           <div>通过 menu-config.body 来配置</div>
         </vxe-tip>
       </template>

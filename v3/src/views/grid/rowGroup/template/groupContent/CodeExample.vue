@@ -2,8 +2,9 @@
   <div>
     <CodeLight path="grid/rowGroup/template/groupContent/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="自定义分组内容模版">
-          <div>通过 <ApiLink name="grid" prop="group-content" /> 来自定义分组内容模版</div>
+        <!--自定义分组列内容模板-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridRowGroupTemplateGroupContent')">
+          <div>通过 group-content 来自定义分组内容模版</div>
         </vxe-tip>
       </template>
     </CodeLight>

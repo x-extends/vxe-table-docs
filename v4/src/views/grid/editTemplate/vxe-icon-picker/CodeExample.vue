@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="grid/editTemplate/vxe-icon-picker/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="图标选择">
+        <!--VxeIconPicker 图标选择-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridEditTemplateVxeIconPicker')">
           <div>查看 <ApiLink name="icon-picker" redirect /> 文档 API</div>
         </vxe-tip>
       </template>

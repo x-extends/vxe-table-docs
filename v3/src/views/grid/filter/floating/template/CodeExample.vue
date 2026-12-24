@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="grid/filter/floating/template/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="自定义插槽模板">
+        <!--自定义插槽模板-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridFilterFloatingTemplate')">
           <div>通过插槽自定义筛选面板的内容模板</div>
         </vxe-tip>
       </template>

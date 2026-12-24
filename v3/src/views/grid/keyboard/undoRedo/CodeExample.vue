@@ -2,10 +2,12 @@
   <div>
     <CodeLight path="grid/keyboard/undoRedo/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="撤销与重做">
+        <!--撤销与重做-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridKeyboardUndoRedo')">
           <div>通过设置 <ApiLink name="grid" prop="keyboard-config" />.<ApiLink name="grid" prop="isUndoRedo" /> 启用撤销与重做功能</div>
         </vxe-tip>
-        <vxe-tip status="error" title="支持场景">
+        <!--支持场景-->
+        <vxe-tip status="error" :title="$t('app.compTips.gridKeyboardUndoRedoD12')">
           <div>✔️支持设置最大栈的历史步数</div>
           <div>✔️支持单元格编辑</div>
           <div>✔️支持新增行</div>

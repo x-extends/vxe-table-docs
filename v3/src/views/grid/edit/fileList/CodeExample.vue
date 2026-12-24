@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="grid/edit/fileList/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="附件列表">
+        <!--实现附件列表-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridEditFileList')">
           <div>实现附件列表，可以通过调用 <ApiLink name="grid" prop="readFile" /> 读取本地文件</div>
         </vxe-tip>
       </template>

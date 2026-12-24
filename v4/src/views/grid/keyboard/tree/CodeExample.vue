@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="grid/keyboard/tree/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="树结构按键操作">
+        <!--树结构按键操作-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridKeyboardTree')">
           <div>通过 <ApiLink name="grid" prop="row-config" />.<ApiLink name="grid" prop="isCurrent" /> 和 <ApiLink name="grid" prop="keyboard-config" /> 来启用按键功能</div>
         </vxe-tip>
       </template>

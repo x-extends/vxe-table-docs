@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="grid/cellTemplate/vxe-modal/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="弹窗">
+        <!--VxeModal 弹窗-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridCellTemplateVxeModal')">
           <div>查看 <ApiLink name="modal" redirect /> 文档 API</div>
         </vxe-tip>
       </template>

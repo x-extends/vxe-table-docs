@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="grid/base/full/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="完整示例">
+        <!--完整案例-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.gridBaseFull')">
           <div>综合演示常用功能：边框、斑马纹、加载中、列宽拖动、悬浮行高亮、复选框范围选择、列筛选、排序及格式化等</div>
         </vxe-tip>
       </template>
