@@ -167,7 +167,7 @@ export const gridNavConfig: NavVO = {
         // 使用合并列来展示分类
         { i18nKey: 'app.compMenu.gridMergeVnGroup', routerLink: { name: 'ComponentGridMergeVnGroup' } },
         // 快捷键合并
-        { i18nKey: 'app.compMenu.gridShortcutMerge', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_merge' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2FareaMerge' } } }
+        { i18nKey: 'app.compMenu.gridShortcutMerge', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_merge' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2Fbase%2Fmerge' } } }
       ]
     },
     {
@@ -235,7 +235,7 @@ export const gridNavConfig: NavVO = {
         // 自定义实现复选框
         { i18nKey: 'app.compMenu.gridCheckboxCustomChecked', routerLink: { name: 'ComponentGridCheckboxCustomChecked' } },
         // 单元格选择-复选框
-        { i18nKey: 'app.compMenu.gridCellSelectCheckbox', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_checkbox' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2FareaCheckbox' } } }
+        { i18nKey: 'app.compMenu.gridCellSelectCheckbox', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_checkbox' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2Fbase%2Fcheckbox' } } }
       ]
     },
     {
@@ -1210,7 +1210,7 @@ export const gridNavConfig: NavVO = {
         // 复制与粘贴
         { i18nKey: 'app.compMenu.gridCopyAndPaste', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'areaClip' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2Fclip%2Fbase' } } },
         // 渲染图表
-        { i18nKey: 'app.compMenu.gridRenderChart', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'areaBasicsEcharts' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2Fecharts%2FareaBasicsEcharts' } } }
+        { i18nKey: 'app.compMenu.gridRenderChart', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'areaBasicsEcharts' }, query: { previewPath: '%2FextendCellArea%2Fplugin%2Fplugin-render-echarts%2Fgrid%2FareaBase' } } }
       ]
     },
     {
@@ -1442,9 +1442,9 @@ export const gridNavConfig: NavVO = {
         // 撤销与重做
         { i18nKey: 'app.compMenu.gridKeyboardUndoRedo', routerLink: { name: 'ComponentGridKeyboardUndoRedo' } },
         // 右键菜单-全键盘
-        { i18nKey: 'app.compMenu.gridContextMenuFullKeyboard', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_menu' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2FareaMenu' } } },
+        { i18nKey: 'app.compMenu.gridContextMenuFullKeyboard', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_menu' }, query: { previewPath: '%2FextendCellArea%2Fplugin%2Fplugin-menu%2Fgrid%2FareaBase' } } },
         // 单元格选择-全键盘
-        { i18nKey: 'app.compMenu.gridCellSelectFullKeyboard', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_keypad' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2FareaKeypad%2Fkeypad' } } }
+        { i18nKey: 'app.compMenu.gridCellSelectFullKeyboard', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_keypad' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2Fkeypad%2Fkeypad' } } }
       ]
     },
     {
@@ -1720,7 +1720,7 @@ export const gridNavConfig: NavVO = {
         // 实现树形表格搜索
         { i18nKey: 'app.compMenu.gridSearchTree', routerLink: { name: 'ComponentGridSearchTree' } },
         // 查找与替换
-        { i18nKey: 'app.compMenu.gridFindAndReplace', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_fnr' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2FareaFNR' } } }
+        { i18nKey: 'app.compMenu.gridFindAndReplace', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_fnr' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2Fexcel%2Ffnr' } } }
       ]
     },
     {

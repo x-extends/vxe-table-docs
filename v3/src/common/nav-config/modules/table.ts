@@ -128,7 +128,7 @@ export const tableNavConfig: NavVO = {
             // 实现横向合并树
             { i18nKey: 'app.compMenu.tableMergeHorizontal', routerLink: { name: 'ComponentTableMergeHorizontal' } },
             // 快捷键合并
-            { i18nKey: 'app.compMenu.tableShortcutMerge', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_merge' }, query: { previewPath: '%2FextendCellArea%2Ftable%2FareaMerge' } } }
+            { i18nKey: 'app.compMenu.tableShortcutMerge', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_merge' }, query: { previewPath: '%2FextendCellArea%2Ftable%2Fbase%2Fmerge' } } }
           ]
         },
         {
@@ -180,7 +180,7 @@ export const tableNavConfig: NavVO = {
             // 自定义模板
             { i18nKey: 'app.compMenu.tableCheckboxTemplate', routerLink: { name: 'ComponentTableCheckboxTemplate' } },
             // 单元格选择-复选框
-            { i18nKey: 'app.compMenu.tableCellSelectCheckbox', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_checkbox' }, query: { previewPath: '%2FextendCellArea%2Ftable%2FareaCheckbox' } } }
+            { i18nKey: 'app.compMenu.tableCellSelectCheckbox', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_checkbox' }, query: { previewPath: '%2FextendCellArea%2Ftable%2Fbase%2Fcheckbox' } } }
           ]
         },
         {
@@ -788,7 +788,7 @@ export const tableNavConfig: NavVO = {
             // 复制与粘贴
             { i18nKey: 'app.compMenu.tableCopyAndPaste', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'areaClip' }, query: { previewPath: '%2FextendCellArea%2Ftable%2Fclip%2Fbase' } } },
             // 渲染图表
-            { i18nKey: 'app.compMenu.tableRenderChart', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'areaBasicsEcharts' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2Fecharts%2FareaBasicsEcharts' } } }
+            { i18nKey: 'app.compMenu.tableRenderChart', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'areaBasicsEcharts' }, query: { previewPath: '%2FextendCellArea%2Fplugin%2Fplugin-render-echarts%2Ftable%2FareaBase' } } }
           ]
         },
         {
@@ -942,9 +942,9 @@ export const tableNavConfig: NavVO = {
             // 撤销与重做
             { i18nKey: 'app.compMenu.tableKeyboardUndoRedo', routerLink: { name: 'ComponentTableKeyboardUndoRedo' } },
             // 右键菜单-全键盘
-            { i18nKey: 'app.compMenu.tableContextMenuFullKeyboard', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_menu' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2FareaMenu' } } },
+            { i18nKey: 'app.compMenu.tableContextMenuFullKeyboard', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_menu' }, query: { previewPath: '%2FextendCellArea%2Fplugin%2Fplugin-menu%2Ftable%2FareaBase' } } },
             // 单元格选择-全键盘
-            { i18nKey: 'app.compMenu.tableCellSelectFullKeyboard', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_keypad' }, query: { previewPath: '%2FextendCellArea%2Ftable%2FareaKeypad%2Fkeypad' } } }
+            { i18nKey: 'app.compMenu.tableCellSelectFullKeyboard', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_keypad' }, query: { previewPath: '%2FextendCellArea%2Ftable%2Fkeypad%2Fkeypad' } } }
           ]
         },
         {
@@ -1051,7 +1051,7 @@ export const tableNavConfig: NavVO = {
             // 实现树形表格搜索
             { i18nKey: 'app.compMenu.tableSearchTree', routerLink: { name: 'ComponentTableSearchTree' } },
             // 查找与替换
-            { i18nKey: 'app.compMenu.tableFindAndReplace', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_fnr' }, query: { previewPath: '%2FextendCellArea%2Ftable%2FareaFNR' } } }
+            { i18nKey: 'app.compMenu.tableFindAndReplace', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_fnr' }, query: { previewPath: '%2FextendCellArea%2Ftable%2Fexcel%2Ffnr' } } }
           ]
         },
         {
