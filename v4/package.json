@@ -28,7 +28,7 @@
     "vxe-design": "~4.1.15",
     "vxe-pc-ui": "~4.22.0",
     "vxe-table": "~4.24.17",
-    "xe-utils": "^4.4.1"
+    "xe-utils": "^4.4.2"
   },
   "devDependencies": {
     "@eslint/css": "^2.0.1",
