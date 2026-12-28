@@ -54,7 +54,7 @@ export default Vue.extend({
       columns: [
         { type: 'checkbox', width: 60 },
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名', editRender: { name: 'VxeInput' }, slots: { default: 'name_default' } },
+        { field: 'name', title: '姓名', editRender: { name: 'VxeInput' }, slots: { edit: 'name_default' } },
         { field: 'role', title: '岗位', editRender: { name: 'VxeInput' } },
         { field: 'sex', title: '性别', editRender: { name: 'VxeInput' } },
         { field: 'age', title: '年龄', editRender: { name: 'VxeInput' } },

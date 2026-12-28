@@ -879,6 +879,8 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.tableValidateMode', routerLink: { name: 'ComponentTableValidateMode' } },
             // 错误提示样式
             { i18nKey: 'app.compMenu.tableValidateTheme', routerLink: { name: 'ComponentTableValidateTheme' } },
+            // 自动清除校验
+            { i18nKey: 'app.compMenu.tableValidateAutoClear', routerLink: { name: 'ComponentTableValidateAutoClear' } },
             // 复制粘贴与数据校验
             { i18nKey: 'app.compMenu.tableCopyPasteAndValidation', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_edit_valid' }, query: { previewPath: '%2FextendCellArea%2Ftable%2Fedit%2Fvalid' } } },
             {

@@ -478,6 +478,7 @@ export const tableRouteConfig: RouteRecordConfig = {
         { path: 'custom', name: 'ComponentTableValidateCustom', component: () => import('@/views/table/validate/custom/CodeExample.vue') },
         { path: 'mode', name: 'ComponentTableValidateMode', component: () => import('@/views/table/validate/mode/CodeExample.vue') },
         { path: 'theme', name: 'ComponentTableValidateTheme', component: () => import('@/views/table/validate/theme/CodeExample.vue') },
+        { path: 'autoClear', name: 'ComponentTableValidateAutoClear', component: () => import('@/views/table/validate/autoClear/CodeExample.vue') },
         {
           path: 'template',
           component: RouteLayout,

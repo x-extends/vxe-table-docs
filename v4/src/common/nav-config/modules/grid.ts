@@ -1331,6 +1331,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridValidateValidateField', routerLink: { name: 'ComponentGridValidateValidateField' } },
         // 错误提示样式
         { i18nKey: 'app.compMenu.gridValidateTheme', routerLink: { name: 'ComponentGridValidateTheme' } },
+        // 自动清除校验
+        { i18nKey: 'app.compMenu.gridValidateAutoClear', routerLink: { name: 'ComponentGridValidateAutoClear' } },
         // 复制粘贴与数据校验
         { i18nKey: 'app.compMenu.gridCopyPasteAndValidation', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_edit_valid' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2Fedit%2Fvalid' } } },
         {

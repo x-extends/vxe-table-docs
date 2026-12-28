@@ -625,6 +625,7 @@ export const gridRouteConfig: RouteRecordConfig = {
         { path: 'mode', name: 'ComponentGridValidateMode', component: () => import('@/views/grid/validate/mode/CodeExample.vue') },
         { path: 'validateField', name: 'ComponentGridValidateValidateField', component: () => import('@/views/grid/validate/validateField/CodeExample.vue') },
         { path: 'theme', name: 'ComponentGridValidateTheme', component: () => import('@/views/grid/validate/theme/CodeExample.vue') },
+        { path: 'autoClear', name: 'ComponentGridValidateAutoClear', component: () => import('@/views/grid/validate/autoClear/CodeExample.vue') },
         {
           path: 'template',
           component: RouteLayout,
