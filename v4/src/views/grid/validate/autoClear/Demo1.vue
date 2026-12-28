@@ -78,7 +78,8 @@ const addEvent = async () => {
     date12: '2021-01-01'
   }
   const { row: newRow } = await $grid.insertAt(record)
-  await $grid.setEditCell(newRow, 'name')
+  await $grid.setEditRow(newRow)
+  await $grid.validate(newRow)
 }
 
 const saveEvent = async () => {

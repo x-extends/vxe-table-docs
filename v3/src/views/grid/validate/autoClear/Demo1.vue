@@ -83,7 +83,8 @@ export default Vue.extend({
         date12: '2021-01-01'
       }
       const { row: newRow } = await $grid.insertAt(record)
-      await $grid.setEditCell(newRow, 'name')
+      await $grid.setEditRow(newRow)
+      await $grid.validate(newRow)
     },
     async saveEvent () {
       const $grid = this.$refs.gridRef as VxeGridInstance<RowVO>

@@ -82,7 +82,8 @@ export default Vue.extend({
         date12: '2021-01-01'
       }
       const { row: newRow } = await $table.insertAt(record)
-      await $table.setEditCell(newRow, 'name')
+      await $table.setEditRow(newRow)
+      await $table.validate(newRow)
     },
     async saveEvent () {
       const $table = this.$refs.tableRef as VxeTableInstance<RowVO>
