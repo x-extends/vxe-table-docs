@@ -4,7 +4,16 @@
       <template #tip>
         <!--自动清除校验-->
         <vxe-tip status="primary" :title="$t('app.compMenu.gridValidateAutoClear')">
-          <div>当点击表格之外时，默认会自动清除校验状态，可以通过 autoClear 关闭自动清除校验状态</div>
+          <div>当点击表格之外时，默认会自动清除校验状态，可以通过 <ApiLink name="grid" prop="valid-config" />.<ApiLink name="grid" prop="autoClear" /> 关闭自动清除校验状态</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
+
+    <CodeLight path="grid/validate/autoClear/Demo2">
+      <template #tip>
+        <!--实现强制编辑-->
+        <vxe-tip status="primary" :title="$t('app.compTips.gridValidateAutoClearD21')">
+          <div>默认是不强制用户编辑，如果希望校验不通过强制用户必须编辑完成，可以通过 <ApiLink name="grid" prop="edit-config" />.<ApiLink name="grid" prop="trigger" />=manual 手动编辑模式配合 <ApiLink name="grid" prop="edit-config" />.<ApiLink name="grid" prop="autoClear" /> 关闭自动清除来实现来实现</div>
         </vxe-tip>
       </template>
     </CodeLight>

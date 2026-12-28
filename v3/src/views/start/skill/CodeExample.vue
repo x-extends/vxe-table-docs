@@ -9,7 +9,18 @@
       </template>
 
       <template #use>
-        <CodeRender language="shell" code="npx skills add https://github.com/x-extends/vxe-skills --skill vxe-ui-v4" show-copy-button></CodeRender>
+        <pre>
+          <pre-code language="shell">
+            // 安装 Skill
+            npx skills add https://github.com/x-extends/vxe-skills --skill vxe-ui-v3
+          </pre-code>
+        </pre>
+        <pre>
+          <pre-code language="shell">
+            // 更新 Skill
+            npx skills update vxe-ui-v3
+          </pre-code>
+        </pre>
       </template>
     </CodeLight>
   </div>

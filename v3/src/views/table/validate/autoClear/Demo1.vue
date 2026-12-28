@@ -93,9 +93,9 @@ export default Vue.extend({
       const errMap = await $table.fullValidate(true)
       if (errMap) {
         VxeUI.modal.message({ status: 'error', content: '校验不通过！' })
-      } else {
-        VxeUI.modal.message({ status: 'success', content: '校验成功！' })
+        return
       }
+      VxeUI.modal.message({ status: 'success', content: '校验成功！' })
     }
   }
 })
