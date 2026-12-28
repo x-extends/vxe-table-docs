@@ -6,8 +6,8 @@
         <vxe-radio-button checked-value="beautify" content="高亮"></vxe-radio-button>
       </vxe-radio-group>
 
-      <vxe-button @click="validEvent">校验变动数据</vxe-button>
-      <vxe-button @click="fullValidEvent">校验全量数据</vxe-button>
+      <vxe-button @click="validEvent">多个校验变动数据</vxe-button>
+      <vxe-button @click="fullValidEvent">多个校验全量数据</vxe-button>
     </div>
 
     <vxe-table

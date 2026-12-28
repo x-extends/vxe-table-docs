@@ -17,7 +17,11 @@
       :edit-config="{trigger: 'click', mode: 'row', showStatus: true}">
       <vxe-column type="checkbox" width="60"></vxe-column>
       <vxe-column type="seq" width="70"></vxe-column>
-      <vxe-column field="name" title="姓名" :edit-render="{name: 'VxeInput'}"></vxe-column>
+      <vxe-column field="name" title="姓名" :edit-render="{}">
+        <template #edit="{ row }">
+          <vxe-input v-model="row.name"></vxe-input>
+        </template>
+      </vxe-column>
       <vxe-column field="role" title="岗位" :edit-render="{name: 'VxeInput'}"></vxe-column>
       <vxe-column field="sex" title="性别" :edit-render="{name: 'VxeInput'}"></vxe-column>
       <vxe-column field="age" title="年龄" :edit-render="{name: 'VxeInput'}"></vxe-column>

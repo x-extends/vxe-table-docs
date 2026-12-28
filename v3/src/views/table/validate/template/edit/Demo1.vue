@@ -8,7 +8,7 @@
       border
       show-overflow
       keep-source
-      height="300"
+      height="400"
       ref="tableRef"
       :data="tableData"
       :edit-rules="validRules"

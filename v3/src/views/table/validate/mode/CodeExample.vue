@@ -13,7 +13,7 @@
       <template #tip>
         <!--同时多个错误提示模式-->
         <vxe-tip status="primary" :title="$t('app.compTips.tableValidateModeD21')">
-          <div>通过设置 <ApiLink name="table" prop="valid-config" />.<ApiLink name="table" prop="mode" />='full' 设置为同时多个错误提示模式，调用 fullValidate 方法校验，用法是一样的。</div>
+          <div>通过设置 <ApiLink name="table" prop="valid-config" />.<ApiLink name="table" prop="msgMode" />='full' 设置为同时多个错误提示模式，调用 fullValidate 方法校验，用法是一样的。</div>
         </vxe-tip>
       </template>
     </CodeLight>

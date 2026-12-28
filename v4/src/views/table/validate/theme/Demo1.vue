@@ -6,8 +6,8 @@
         <vxe-radio-button checked-value="beautify" content="高亮"></vxe-radio-button>
       </vxe-radio-group>
 
-      <vxe-button @click="validEvent">校验变动数据</vxe-button>
-      <vxe-button @click="fullValidEvent">校验全量数据</vxe-button>
+      <vxe-button @click="validEvent">单个校验变动数据</vxe-button>
+      <vxe-button @click="fullValidEvent">单个校验全量数据</vxe-button>
     </div>
 
     <vxe-table
@@ -84,7 +84,7 @@ const validEvent = async () => {
 const fullValidEvent = async () => {
   const $table = tableRef.value
   if ($table) {
-    const errMap = await $table.fullValidate(true)
+    const errMap = await $table.validate(true)
     if (errMap) {
       VxeUI.modal.message({ status: 'error', content: '校验不通过！' })
     } else {

@@ -13,7 +13,7 @@
       ref="tableRef"
       :data="tableData"
       :edit-rules="validRules"
-      :edit-config="{trigger: 'click', mode: 'cell', showStatus: true}">
+      :edit-config="{trigger: 'click', mode: 'row', showStatus: true}">
       <vxe-column type="checkbox" width="60"></vxe-column>
       <vxe-column type="seq" width="70"></vxe-column>
       <vxe-column field="name" title="姓名" :edit-render="{name: 'VxeInput'}"></vxe-column>
@@ -53,7 +53,8 @@ export default Vue.extend({
       name: [
         { required: true, content: '必须填写' },
         {
-          validator ({ cellValue }) {
+          validator ({ row, column, cellValue }) {
+            console.log(row.id + '触发校验：' + column.field)
             if (cellValue && (cellValue.length < 3 || cellValue.length > 50)) {
               return new Error('名称长度在 3 到 50 个字符之间')
             }
@@ -62,7 +63,8 @@ export default Vue.extend({
       ],
       role: [
         {
-          validator ({ row }) {
+          validator ({ column, row }) {
+            console.log(row.id + '触发校验：' + column.field)
             const cellValue = row.role
             // 模拟服务端校验
             return new Promise((resolve, reject) => {

@@ -475,8 +475,10 @@ export const tableRouteConfig: RouteRecordConfig = {
         { path: 'number', name: 'ComponentTableValidateNumber', component: () => import('@/views/table/validate/number/CodeExample.vue') },
         { path: 'regexp', name: 'ComponentTableValidateRegexp', component: () => import('@/views/table/validate/regexp/CodeExample.vue') },
         { path: 'array', name: 'ComponentTableValidateArray', component: () => import('@/views/table/validate/array/CodeExample.vue') },
+        { path: 'field', name: 'ComponentTableValidateField', component: () => import('@/views/table/validate/field/CodeExample.vue') },
         { path: 'custom', name: 'ComponentTableValidateCustom', component: () => import('@/views/table/validate/custom/CodeExample.vue') },
         { path: 'mode', name: 'ComponentTableValidateMode', component: () => import('@/views/table/validate/mode/CodeExample.vue') },
+        { path: 'validateField', name: 'ComponentTableValidateValidateField', component: () => import('@/views/table/validate/validateField/CodeExample.vue') },
         { path: 'theme', name: 'ComponentTableValidateTheme', component: () => import('@/views/table/validate/theme/CodeExample.vue') },
         { path: 'autoClear', name: 'ComponentTableValidateAutoClear', component: () => import('@/views/table/validate/autoClear/CodeExample.vue') },
         {

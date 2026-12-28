@@ -9,7 +9,7 @@
       border
       show-overflow
       keep-source
-      height="300"
+      height="400"
       :data="tableData"
       :edit-rules="validRules"
       :edit-config="{trigger: 'click', mode: 'row', showStatus: true}"

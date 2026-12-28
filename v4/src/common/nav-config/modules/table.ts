@@ -873,10 +873,14 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.tableValidateRegexp', routerLink: { name: 'ComponentTableValidateRegexp' } },
             // 数组校验规则
             { i18nKey: 'app.compMenu.tableValidateArray', routerLink: { name: 'ComponentTableValidateArray' } },
+            // 多关联字段校验规则
+            { i18nKey: 'app.compMenu.tableValidateField', routerLink: { name: 'ComponentTableValidateField' } },
             // 自定义校验规则
             { i18nKey: 'app.compMenu.tableValidateCustom', routerLink: { name: 'ComponentTableValidateCustom' } },
             // 校验模式
             { i18nKey: 'app.compMenu.tableValidateMode', routerLink: { name: 'ComponentTableValidateMode' } },
+            // 校验指定单元格
+            { i18nKey: 'app.compMenu.tableValidateValidateField', routerLink: { name: 'ComponentTableValidateValidateField' } },
             // 错误提示样式
             { i18nKey: 'app.compMenu.tableValidateTheme', routerLink: { name: 'ComponentTableValidateTheme' } },
             // 自动清除校验
