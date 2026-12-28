@@ -17,7 +17,7 @@
         </pre>
         <pre>
           <pre-code language="shell">
-            // 更新 Skill
+            // 更新 Skill 到最新版本
             npx skills update vxe-ui-v4
           </pre-code>
         </pre>

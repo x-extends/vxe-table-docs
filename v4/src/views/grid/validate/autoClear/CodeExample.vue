@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="grid/validate/autoClear/Demo1">
+    <CodeLight path="grid/validate/autoClear/Demo1" preview-path="/resource/docsImg/table_validate_autoClear1.gif">
       <template #tip>
         <!--自动清除校验-->
         <vxe-tip status="primary" :title="$t('app.compMenu.gridValidateAutoClear')">
@@ -9,7 +9,7 @@
       </template>
     </CodeLight>
 
-    <CodeLight path="grid/validate/autoClear/Demo2">
+    <CodeLight path="grid/validate/autoClear/Demo2" preview-path="/resource/docsImg/table_validate_autoClear2.gif">
       <template #tip>
         <!--实现强制编辑-->
         <vxe-tip status="primary" :title="$t('app.compTips.gridValidateAutoClearD21')">
