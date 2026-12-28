@@ -9,11 +9,7 @@
       </template>
 
       <template #use>
-        <pre>
-          <pre-code language="shell">
-            npx skills add https://github.com/x-extends/vxe-skills --skill vxe-ui-v4
-          </pre-code>
-        </pre>
+        <CodeRender language="shell" code="npx skills add https://github.com/x-extends/vxe-skills --skill vxe-ui-v4" show-copy-button></CodeRender>
       </template>
     </CodeLight>
   </div>
