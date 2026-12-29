@@ -580,7 +580,8 @@ export const gridRouteConfig: RouteRecordConfig = {
             { path: 'defaultCheck', name: 'ComponentGridTreeCheckboxDefaultCheck', component: () => import('@/views/grid/tree/checkbox/defaultCheck/CodeExample.vue') },
             { path: 'labelField', name: 'ComponentGridTreeCheckboxLabelField', component: () => import('@/views/grid/tree/checkbox/labelField/CodeExample.vue') },
             { path: 'checkStrictly', name: 'ComponentGridTreeCheckboxCheckStrictly', component: () => import('@/views/grid/tree/checkbox/checkStrictly/CodeExample.vue') },
-            { path: 'strictlyHeader', name: 'ComponentGridTreeCheckboxStrictlyHeader', component: () => import('@/views/grid/tree/checkbox/strictlyHeader/CodeExample.vue') }
+            { path: 'strictlyHeader', name: 'ComponentGridTreeCheckboxStrictlyHeader', component: () => import('@/views/grid/tree/checkbox/strictlyHeader/CodeExample.vue') },
+            { path: 'cascadeChild', name: 'ComponentGridTreeCheckboxCascadeChild', component: () => import('@/views/grid/tree/checkbox/cascadeChild/CodeExample.vue') }
           ]
         },
         { path: 'fixed', name: 'ComponentGridTreeFixed', component: () => import('@/views/grid/tree/fixed/CodeExample.vue') },

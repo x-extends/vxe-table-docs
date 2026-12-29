@@ -956,7 +956,9 @@ export const gridNavConfig: NavVO = {
             // 父子不关联
             { i18nKey: 'app.compMenu.gridTreeCheckboxCheckStrictly', routerLink: { name: 'ComponentGridTreeCheckboxCheckStrictly' } },
             // 父子不关联与全选
-            { i18nKey: 'app.compMenu.gridTreeCheckboxStrictlyHeader', routerLink: { name: 'ComponentGridTreeCheckboxStrictlyHeader' } }
+            { i18nKey: 'app.compMenu.gridTreeCheckboxStrictlyHeader', routerLink: { name: 'ComponentGridTreeCheckboxStrictlyHeader' } },
+            // 父子不关联与单向联动
+            { i18nKey: 'app.compMenu.gridTreeCheckboxCascadeChild', routerLink: { name: 'ComponentGridTreeCheckboxCascadeChild' } }
           ]
         },
         // 排序
