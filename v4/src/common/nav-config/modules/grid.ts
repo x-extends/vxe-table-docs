@@ -1665,10 +1665,10 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridScrollEdit', routerLink: { name: 'ComponentGridScrollEdit' } },
         // 可编辑 + 纵向和横向
         { i18nKey: 'app.compMenu.gridScrollHVEdit', routerLink: { name: 'ComponentGridScrollHVEdit' } },
-        // 百万级数据量
-        { i18nKey: 'app.compMenu.gridScrollBigData', routerLink: { name: 'ComponentGridScrollBigData' }, keywords: 'big' },
         // 按键导航
-        { i18nKey: 'app.compMenu.gridScrollKeyboard', routerLink: { name: 'ComponentGridScrollKeyboard' } }
+        { i18nKey: 'app.compMenu.gridScrollKeyboard', routerLink: { name: 'ComponentGridScrollKeyboard' } },
+        // 百万级数据量
+        { i18nKey: 'app.compMenu.gridScrollBigData', routerLink: { name: 'ComponentGridScrollBigData' }, keywords: 'big' }
       ]
     },
     {
