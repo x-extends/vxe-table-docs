@@ -25,28 +25,6 @@ interface RowVO {
 
 const gridRef = ref<VxeGridInstance<RowVO>>()
 
-const getTreeExpansionEvent = () => {
-  const $grid = gridRef.value
-  if ($grid) {
-    const treeExpandRecords = $grid.getTreeExpandRecords()
-    VxeUI.modal.alert(treeExpandRecords.length)
-  }
-}
-
-const expandAllEvent = () => {
-  const $grid = gridRef.value
-  if ($grid) {
-    $grid.setAllTreeExpand(true)
-  }
-}
-
-const clearExpandEvent = () => {
-  const $grid = gridRef.value
-  if ($grid) {
-    $grid.clearTreeExpand()
-  }
-}
-
 const gridOptions = reactive<VxeGridProps<RowVO>>({
   border: 'inner',
   columnConfig: {
@@ -84,6 +62,28 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     { id: 24577, parentId: 24555, name: '李四18', type: 'js', size: 1024, date: '2021-06-01' }
   ]
 })
+
+const getTreeExpansionEvent = () => {
+  const $grid = gridRef.value
+  if ($grid) {
+    const treeExpandRecords = $grid.getTreeExpandRecords()
+    VxeUI.modal.alert(treeExpandRecords.length)
+  }
+}
+
+const expandAllEvent = () => {
+  const $grid = gridRef.value
+  if ($grid) {
+    $grid.setAllTreeExpand(true)
+  }
+}
+
+const clearExpandEvent = () => {
+  const $grid = gridRef.value
+  if ($grid) {
+    $grid.clearTreeExpand()
+  }
+}
 
 const gridEvents: VxeGridListeners<RowVO> = {
   toggleTreeExpand (params) {

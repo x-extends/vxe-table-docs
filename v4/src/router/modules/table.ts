@@ -359,7 +359,8 @@ export const tableRouteConfig: RouteRecordConfig = {
         { path: 'lazyEdit', name: 'ComponentTableTreeLazyEdit', component: () => import('@/views/table/tree/lazyEdit/CodeExample.vue') },
         { path: 'expand', name: 'ComponentTableTreeExpand', component: () => import('@/views/table/tree/expand/CodeExample.vue') },
         { path: 'expandLazy', name: 'ComponentTableTreeExpandLazy', component: () => import('@/views/table/tree/expandLazy/CodeExample.vue') },
-        { path: 'group', name: 'ComponentTableTreeGroup', component: () => import('@/views/table/tree/group/CodeExample.vue') }
+        { path: 'group', name: 'ComponentTableTreeGroup', component: () => import('@/views/table/tree/group/CodeExample.vue') },
+        { path: 'multiNode', name: 'ComponentTableTreeMultiNode', component: () => import('@/views/table/tree/multiNode/CodeExample.vue') }
       ]
     },
     {

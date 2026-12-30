@@ -591,6 +591,8 @@ export const tableNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.tableTreeExpand', routerLink: { name: 'ComponentTableTreeExpand' } },
             // 同时使用展开行 - 懒加载
             { i18nKey: 'app.compMenu.tableTreeExpandLazy', routerLink: { name: 'ComponentTableTreeExpandLazy' } },
+            // 多树节点列表
+            { i18nKey: 'app.compMenu.tableTreeMultiNode', routerLink: { name: 'ComponentTableTreeMultiNode' } },
             // { i18nKey: 'app.aside.menu.tableImplementDataGrouping', routerLink: { name: 'ComponentTableTreeGroup' } },
             // 单元格选取
             { i18nKey: 'app.compMenu.tableCellSelection', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_tree' }, query: { previewPath: '%2FextendCellArea%2Ftable%2Ftree%2FareaTree' } } }

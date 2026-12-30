@@ -989,6 +989,8 @@ export const gridNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.gridTreeMenu', routerLink: { name: 'ComponentGridTreeMenu' } },
         // 实现产品列表带明细
         { i18nKey: 'app.compMenu.gridTreeProduct1', routerLink: { name: 'ComponentGridTreeProduct1' } },
+        // 多树节点列表
+        { i18nKey: 'app.compMenu.gridTreeMultiNode', routerLink: { name: 'ComponentGridTreeMultiNode' } },
         // 单元格选取
         { i18nKey: 'app.compMenu.gridCellSelection', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'table_extend_cell_area_tree' }, query: { previewPath: '%2FextendCellArea%2Fgrid%2Ftree%2FareaTree' } } }
       ]

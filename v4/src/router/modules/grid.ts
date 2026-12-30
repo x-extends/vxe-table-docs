@@ -601,7 +601,8 @@ export const gridRouteConfig: RouteRecordConfig = {
         { path: 'maxHeight', name: 'ComponentGridTreeMaxHeight', component: () => import('@/views/grid/tree/maxHeight/CodeExample.vue') },
         { path: 'expand', name: 'ComponentGridTreeExpand', component: () => import('@/views/grid/tree/expand/CodeExample.vue') },
         { path: 'expandLazy', name: 'ComponentGridTreeExpandLazy', component: () => import('@/views/grid/tree/expandLazy/CodeExample.vue') },
-        { path: 'lazyEdit', name: 'ComponentGridTreeLazyEdit', component: () => import('@/views/grid/tree/lazyEdit/CodeExample.vue') }
+        { path: 'lazyEdit', name: 'ComponentGridTreeLazyEdit', component: () => import('@/views/grid/tree/lazyEdit/CodeExample.vue') },
+        { path: 'multiNode', name: 'ComponentGridTreeMultiNode', component: () => import('@/views/grid/tree/multiNode/CodeExample.vue') }
       ]
     },
     {
