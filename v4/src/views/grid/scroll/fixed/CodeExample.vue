@@ -7,8 +7,15 @@
           <div>冻结列是影响卡顿的最大因素，建议避免同时开启左右两边冻结列</div>
         </vxe-tip>
         <!--注意事项-->
-        <vxe-tip status="error" :title="$t('app.compTips.gridScrollFixedD12')">
-          <div>渲染的流畅度取决于渲染量，当渲染量太多复杂时就会卡，具体由单元格渲染。计算逻辑等因素影响</div>
+        <vxe-tip status="warning" :title="$t('app.compTips.gridScrollFixedD12')">
+          <div>理论上限：纵向最大可以支持 30w 行，当 <ApiLink name="grid" prop="gt" /> 为 0 时为总是启用。</div>
+          <div>可视区数量是指实际渲染的单元格数量（行*列=单元格数量）。</div>
+          <div>流畅度说明：</div>
+          <div>小于160（极致流畅）</div>
+          <div>小于400（流畅）</div>
+          <div>大于400（影响流畅度）</div>
+          <div>大于600（影响卡顿）</div>
+          <div>大于1400（严重卡顿）</div>
         </vxe-tip>
       </template>
     </CodeLight>
