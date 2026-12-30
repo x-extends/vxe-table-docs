@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="grid/tree/checkbox/cascadeChild/Demo1">
+    <CodeLight path="grid/tree/checkbox/cascadeChild/Demo1" preview-path="/resource/docsImg/table_tree_checkbox_cascade_child.gif">
       <template #tip>
         <!--父子不关联与单向联动-->
         <vxe-tip status="primary" :title="$t('app.compMenu.gridTreeCheckboxCascadeChild')">
