@@ -3,5 +3,5 @@
 </template>
 
 <script lang="ts" setup>
-import PageApi from '@/components/PageApi'
+import PageApi from '@/components/PageApi.vue'
 </script>
