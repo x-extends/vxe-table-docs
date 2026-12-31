@@ -4,9 +4,7 @@ A PC-end table component based on Vxe UI, supporting copy-paste, data pivot tabl
 
 ## Table of Contents
 
-- [vxe-table API](/#/vxe-table/api)
-- [vxe-colgroup API](/#/vxe-colgroup/api)
-- [vxe-column API](/#/vxe-column/api)
-- [vxe-grid API](/#/vxe-grid/api)
-- [vxe-toolbar API](/#/vxe-toolbar/api)
+- [vxe-table](/v4/references/table.md): Table 表格：数据表格、列定义、排序/筛选/编辑/树/展开
+- [vxe-grid](/v4/references/grid.md): Grid 配置式表格：配置式数据网格（表单/工具栏/代理/分页/导出集成）
+- [vxe-toolbar](/v4/references/toolbar.md): Toolbar 工具栏：表格工具栏（vxe-table 内置按钮/工具）
 
