@@ -2,7 +2,6 @@
   <div>
     <vxe-table
       border
-      ref="tableRef"
       :row-config="rowConfig"
       :data="tableData">
       <vxe-column field="name" title="姓名" drag-sort></vxe-column>
