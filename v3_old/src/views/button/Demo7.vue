@@ -45,12 +45,14 @@
 <script>
 export default {
   data () {
+    const btnList = [
+      { content: '按钮1', status: 'warning', name: 1 },
+      { content: '按钮1', status: 'success', name: 2 },
+      { content: '按钮1', status: 'danger', name: 3 }
+    ]
+
     return {
-      btnList: [
-        { content: '配置式按钮1', status: 'warning', name: 1 },
-        { content: '配置式按钮1', status: 'success', name: 2 },
-        { content: '配置式按钮1', status: 'danger', name: 3 }
-      ]
+      btnList
     }
   }
 }
