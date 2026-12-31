@@ -35,6 +35,7 @@ export const cssVarRouteConfig: RouteRecordConfig = {
         { path: 'rowColHover', name: 'CssVarTableRowColHover', component: () => import('@/views/vars/table/rowColHover/CodeExample.vue') },
         { path: 'rowColCurrent', name: 'CssVarTableRowColCurrent', component: () => import('@/views/vars/table/rowColCurrent/CodeExample.vue') },
         { path: 'rowHeight', name: 'CssVarTableRowHeight', component: () => import('@/views/vars/table/rowHeight/CodeExample.vue') },
+        { path: 'scrollbar', name: 'CssVarTableScrollbar', component: () => import('@/views/vars/table/scrollbar/CodeExample.vue') },
         { path: 'valid', name: 'CssVarTableValid', component: () => import('@/views/vars/table/valid/CodeExample.vue') }
       ]
     }

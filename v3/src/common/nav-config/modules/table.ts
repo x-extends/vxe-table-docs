@@ -1171,6 +1171,8 @@ export const tableNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.cssVarTableRowColCurrent', routerLink: { name: 'CssVarTableRowColCurrent' } },
         // 单元格默认高度
         { i18nKey: 'app.compMenu.cssVarTableRowHeight', routerLink: { name: 'CssVarTableRowHeight' } },
+        // 滚动条样式
+        { i18nKey: 'app.compMenu.cssVarTableScrollbar', routerLink: { name: 'CssVarTableScrollbar' } },
         // 校验提示框
         { i18nKey: 'app.compMenu.cssVarTableValid', routerLink: { name: 'CssVarTableValid' } }
       ]
