@@ -7,7 +7,7 @@
     "update": "pnpm install --no-frozen-lockfile",
     "serve": "vite",
     "typecheck": "node --max-old-space-size=8192 ./node_modules/vue-tsc/bin/vue-tsc.js -b --noEmit",
-    "build": "npm run typecheck && vite build",
+    "build": "vite build",
     "lint:es": "npm run typecheck && eslint src",
     "lint:ox": "npm run typecheck && oxfmt --check src/**",
     "esfix": "eslint --fix src",
