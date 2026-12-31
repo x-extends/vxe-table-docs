@@ -6,9 +6,10 @@
   "scripts": {
     "update": "pnpm install --no-frozen-lockfile",
     "serve": "vite",
-    "build": "vue-tsc && vite build",
-    "lint:es": "eslint src",
-    "lint:ox": "oxfmt --check src/**",
+    "typecheck": "node --max-old-space-size=8192 ./node_modules/vue-tsc/bin/vue-tsc.js -b --noEmit",
+    "build": "npm run npm run typecheck && vite build",
+    "lint:es": "npm run npm run typecheck && eslint src",
+    "lint:ox": "npm run npm run typecheck && oxfmt --check src/**",
     "esfix": "eslint --fix src",
     "oxfix": "oxfmt src/** --write",
     "pack:old": "npm run build && gulp build_examples && npm run oxfix:examples",

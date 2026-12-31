@@ -5,7 +5,8 @@
   "scripts": {
     "update": "pnpm install --no-frozen-lockfile",
     "serve": "vite",
-    "build": "vue-tsc && vite build",
+    "typecheck": "node --max-old-space-size=8192 ./node_modules/vue-tsc/bin/vue-tsc.js -b --noEmit",
+    "build": "npm run npm run typecheck && vite build",
     "pack": "npm run build && gulp build_examples && npm run oxfix:examples",
     "esfix:examples": "eslint --fix --cache --ext .js,.jsx,.ts,.tsx,.vue dist/example/js/**",
     "oxfix:examples": "oxfmt dist/example/js/ --write",

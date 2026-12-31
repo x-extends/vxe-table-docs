@@ -1,7 +1,6 @@
 <template>
   <div>
     <vxe-table
-      ref="tableRef"
       border
       :row-config="rowConfig"
       :data="tableData"
@@ -17,7 +16,7 @@
 
 <script lang="ts" setup>
 import { ref, reactive } from 'vue'
-import type { VxeTablePropTypes, VxeTableInstance } from 'vxe-table'
+import type { VxeTablePropTypes } from 'vxe-table'
 
 interface RowVO {
   id: number
@@ -27,8 +26,6 @@ interface RowVO {
   age: number
   address: string
 }
-
-const tableRef = ref<VxeTableInstance<RowVO>>()
 
 const tableData = ref<RowVO[]>([
   { id: 10001, name: '张三1', role: '开发工程师', sex: '男', age: 28, address: '上海市浦东新区' },
