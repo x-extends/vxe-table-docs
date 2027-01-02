@@ -1133,7 +1133,7 @@ export const tableNavConfig: NavVO = {
       icon: 'vxe-icon-more',
       children: [
         // 单元格图表插件
-        { i18nKey: 'app.compMenu.tableCellChartPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-chart/grid/bar`, linkTarget: '_blank' },
+        { i18nKey: 'app.compMenu.tableCellChartPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-chart/table/bar`, linkTarget: '_blank' },
         // 右键菜单插件
         { i18nKey: 'app.compMenu.tableContextMenuPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-menu/table/full`, linkTarget: '_blank' },
         // 数据校验插件
